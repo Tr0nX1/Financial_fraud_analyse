@@ -1,0 +1,4280 @@
+{
+  "name": "Victim",
+  "attributes": {
+    "layer": 0,
+    "accountNumber": "",
+    "totalAmount": "0.00",
+    "totalRecovered": "0.00",
+    "transactions": []
+  },
+  "children": [
+    {
+      "name": "HDFC Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "5020010204604",
+        "totalAmount": "39,999.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5020010204604",
+            "txnType": "IMPS",
+            "txnAmount": "39,999.00",
+            "disputedAmount": "39,999.00",
+            "txnDate": "01/09/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Equitas Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "200002922454",
+        "totalAmount": "1,00,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "200002922454",
+            "txnType": "IMPS",
+            "txnAmount": "1,00,000.00",
+            "disputedAmount": "1,00,000.00",
+            "txnDate": "01/09/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "38820619787",
+        "totalAmount": "50,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "524402150938",
+            "txnType": "IMPS",
+            "txnAmount": "50,000.00",
+            "disputedAmount": "36,060.52",
+            "txnDate": "01/09/2025 12:00:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Maharashtra",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "60528910649",
+        "totalAmount": "35,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "522004505817",
+            "txnType": "IMPS",
+            "txnAmount": "35,000.00",
+            "disputedAmount": "35,000.00",
+            "txnDate": "08/08/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "UCO Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "2007021000312",
+        "totalAmount": "41,500.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "2007021000312",
+            "txnType": "UPI",
+            "txnAmount": "22,000.00",
+            "disputedAmount": "22,000.00",
+            "txnDate": "25/07/2025 12:00:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "2007021000312",
+            "txnType": "Transfer",
+            "txnAmount": "19,500.00",
+            "disputedAmount": "19,500.00",
+            "txnDate": "26/07/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "0000003900662",
+        "totalAmount": "50,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000003900662",
+            "txnType": "Transfer",
+            "txnAmount": "50,000.00",
+            "disputedAmount": "35,730.87",
+            "txnDate": "01/09/2025 01:56:11 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "IDBI Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "1960104000172",
+        "totalAmount": "62,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "1960104000172",
+            "txnType": "UPI",
+            "txnAmount": "62,000.00",
+            "disputedAmount": "62,000.00",
+            "txnDate": "25/07/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Axis Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "9240200602386",
+        "totalAmount": "77,998.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9240200602386",
+            "txnType": "UPI",
+            "txnAmount": "16,000.00",
+            "disputedAmount": "16,000.00",
+            "txnDate": "15/07/2025 12:00:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "9240200602386",
+            "txnType": "IMPS",
+            "txnAmount": "9,100.00",
+            "disputedAmount": "9,100.00",
+            "txnDate": "13/06/2025 12:00:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "9240200602386",
+            "txnType": "Transfer",
+            "txnAmount": "2,900.00",
+            "disputedAmount": "2,900.00",
+            "txnDate": "03/08/2025 12:00:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "9240200602386",
+            "txnType": "IMPS",
+            "txnAmount": "49,998.00",
+            "disputedAmount": "49,998.00",
+            "txnDate": "25/03/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Kotak Mahindra Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "7056528179",
+        "totalAmount": "20,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "386208582503",
+            "txnType": "UPI",
+            "txnAmount": "20,000.00",
+            "disputedAmount": "20,000.00",
+            "txnDate": "07/07/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Yes Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "211071614",
+        "totalAmount": "47,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "290924147846",
+            "txnType": "UPI",
+            "txnAmount": "47,000.00",
+            "disputedAmount": "28,578.92",
+            "txnDate": "01/09/2025 02:00:09 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Paytm",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "211071614",
+        "totalAmount": "47,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "290924147846",
+            "txnType": "Transfer",
+            "txnAmount": "47,000.00",
+            "disputedAmount": "28,578.92",
+            "txnDate": "01/09/2025 02:00:09 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Date 13/09/2025",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "60537626860",
+        "totalAmount": "15,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "518703506447",
+            "txnType": "IMPS",
+            "txnAmount": "15,000.00",
+            "disputedAmount": "15,000.00",
+            "txnDate": "24/07/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Maharashtra",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "60538740695",
+        "totalAmount": "50,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "519663081710",
+            "txnType": "Transfer",
+            "txnAmount": "50,000.00",
+            "disputedAmount": "16,000.00",
+            "txnDate": "15/07/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "HDFC Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "5020008225421",
+        "totalAmount": "30,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5020008225421",
+            "txnType": "IMPS",
+            "txnAmount": "30,000.00",
+            "disputedAmount": "16,000.00",
+            "txnDate": "15/07/2025 06:46:35 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "0000003268046",
+        "totalAmount": "2,850.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000003268046",
+            "txnType": "UPI",
+            "txnAmount": "2,850.00",
+            "disputedAmount": "2,850.00",
+            "txnDate": "15/07/2025 12:00:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "31139209880",
+        "totalAmount": "20,600.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "519609397571",
+            "txnType": "IMPS",
+            "txnAmount": "20,600.00",
+            "disputedAmount": "1,283.57",
+            "txnDate": "15/07/2025 12:00:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Yes Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "1482690000026",
+        "totalAmount": "1,00,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "1482690000026",
+            "txnType": "Transfer",
+            "txnAmount": "1,00,000.00",
+            "disputedAmount": "1,00,000.00",
+            "txnDate": "01/09/2025 03:58:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "31428590152",
+        "totalAmount": "30,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "423160284388",
+            "txnType": "Transfer",
+            "txnAmount": "30,000.00",
+            "disputedAmount": "07.48",
+            "txnDate": "15/07/2025 02:09:53 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "HDFC Bank",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "5020007067961",
+        "totalAmount": "17,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5020007067961",
+            "txnType": "Transfer",
+            "txnAmount": "17,000.00",
+            "disputedAmount": "1,176.70",
+            "txnDate": "15/07/2025 02:36:51 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Vikas Bank",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "0000007319764",
+        "totalAmount": "50.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000007319764",
+            "txnType": "Transfer",
+            "txnAmount": "50.00",
+            "disputedAmount": "50.00",
+            "txnDate": "15/07/2025 10:49:58 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "DCB Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "2811110000863",
+        "totalAmount": "24,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "2811110000863",
+            "txnType": "IMPS",
+            "txnAmount": "24,000.00",
+            "disputedAmount": "24,000.00",
+            "txnDate": "16/06/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Tamilnad Mercantile Bank Ltd.",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "2115393199972",
+        "totalAmount": "49,999.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "2115393199972",
+            "txnType": "IMPS",
+            "txnAmount": "49,999.00",
+            "disputedAmount": "49,999.00",
+            "txnDate": "16/06/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Union Bank of India",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "2651111000039",
+        "totalAmount": "49,999.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "2651111000039",
+            "txnType": "IMPS",
+            "txnAmount": "49,999.00",
+            "disputedAmount": "49,999.00",
+            "txnDate": "16/06/2024 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "IndusInd Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "159780821936",
+        "totalAmount": "50,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "159780821936",
+            "txnType": "Transfer",
+            "txnAmount": "50,000.00",
+            "disputedAmount": "24,000.00",
+            "txnDate": "16/06/2025 01:14:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "India Post Payments Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "029310194513",
+        "totalAmount": "7,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "029310194513",
+            "txnType": "UPI",
+            "txnAmount": "7,000.00",
+            "disputedAmount": "7,000.00",
+            "txnDate": "13/06/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Maharashtra",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "60396342184",
+        "totalAmount": "2,26,764.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "TMBLR52025061600276521",
+            "txnType": "Transfer",
+            "txnAmount": "2,26,764.00",
+            "disputedAmount": "49,999.00",
+            "txnDate": "16/06/2025 08:59:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Canara Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "2593101009579",
+        "totalAmount": "2,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "2593101009579",
+            "txnType": "UPI",
+            "txnAmount": "2,000.00",
+            "disputedAmount": "2,000.00",
+            "txnDate": "13/06/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "0000003831679",
+        "totalAmount": "51,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000003831679",
+            "txnType": "UPI",
+            "txnAmount": "51,000.00",
+            "disputedAmount": "49,996.66",
+            "txnDate": "16/06/2025 09:05:37 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "HDFC Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "5020008569630",
+        "totalAmount": "12,100.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5020008569630",
+            "txnType": "IMPS",
+            "txnAmount": "3,100.00",
+            "disputedAmount": "3,100.00",
+            "txnDate": "11/06/2025 12:00:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "5020008569630",
+            "txnType": "IMPS",
+            "txnAmount": "9,000.00",
+            "disputedAmount": "9,000.00",
+            "txnDate": "31/05/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Axis Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "9180201108720",
+        "totalAmount": "1,290.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9180201108720",
+            "txnType": "UPI",
+            "txnAmount": "1,290.00",
+            "disputedAmount": "1,290.00",
+            "txnDate": "14/07/2025 07:43:19 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Google Pay",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "9180201108720",
+        "totalAmount": "1,290.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9180201108720",
+            "txnType": "UPI",
+            "txnAmount": "1,290.00",
+            "disputedAmount": "1,290.00",
+            "txnDate": "14/07/2025 07:43:19 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Canara Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "110239900242",
+        "totalAmount": "50,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "110239900242",
+            "txnType": "IMPS",
+            "txnAmount": "50,000.00",
+            "disputedAmount": "3,100.00",
+            "txnDate": "11/06/2025 12:00:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "HDFC Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "5010066222022",
+        "totalAmount": "1,540.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5010066222022",
+            "txnType": "Transfer",
+            "txnAmount": "1,540.00",
+            "disputedAmount": "1,290.00",
+            "txnDate": "15/07/2025 02:58:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Punjab National Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "0108000102437",
+        "totalAmount": "9,500.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0108000102437",
+            "txnType": "UPI",
+            "txnAmount": "9,500.00",
+            "disputedAmount": "9,500.00",
+            "txnDate": "17/05/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Axis Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "9180201108720",
+        "totalAmount": "9,240.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9180201108720",
+            "txnType": "UPI",
+            "txnAmount": "9,240.00",
+            "disputedAmount": "9,240.00",
+            "txnDate": "18/06/2025 04:33:47 PM",
+            "remarks": ""
+          },
+          {
+            "txnId": "9180201108720",
+            "txnType": "UPI",
+            "txnAmount": "00.00",
+            "disputedAmount": "00.00",
+            "txnDate": "01/09/2025 09:00:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "9180201108720",
+            "txnType": "UPI",
+            "txnAmount": "00.00",
+            "disputedAmount": "00.00",
+            "txnDate": "01/09/2025 09:02:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Yes Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "0014250000000",
+        "totalAmount": "4,022.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0014250000000",
+            "txnType": "UPI",
+            "txnAmount": "2,549.00",
+            "disputedAmount": "2,549.00",
+            "txnDate": "17/06/2025 11:51:11 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "0014250000000",
+            "txnType": "UPI",
+            "txnAmount": "1,458.00",
+            "disputedAmount": "1,458.00",
+            "txnDate": "18/06/2025 11:22:23 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "0014250000000",
+            "txnType": "UPI",
+            "txnAmount": "15.00",
+            "disputedAmount": "15.00",
+            "txnDate": "17/06/2025 02:35:09 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "ICICI Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "685559279819",
+        "totalAmount": "25.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0103SL00IPAY",
+            "txnType": "Transfer",
+            "txnAmount": "25.00",
+            "disputedAmount": "25.00",
+            "txnDate": "17/06/2025 03:21:42 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Maharashtra",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "60396342184",
+        "totalAmount": "16,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "644023847894",
+            "txnType": "Transfer",
+            "txnAmount": "16,000.00",
+            "disputedAmount": "16,000.00",
+            "txnDate": "18/06/2025 06:05:44 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Indian Overseas Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "2230010000033",
+        "totalAmount": "6,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "2230010000033",
+            "txnType": "Transfer",
+            "txnAmount": "6,000.00",
+            "disputedAmount": "6,000.00",
+            "txnDate": "19/06/2025 12:19:51 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Punjab National Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "0293201700105",
+        "totalAmount": "4,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0293201700105",
+            "txnType": "Transfer",
+            "txnAmount": "4,000.00",
+            "disputedAmount": "4,000.00",
+            "txnDate": "20/06/2025 03:51:41 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "ICICI Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "835029550625",
+        "totalAmount": "3,510.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0103SL00IPAY",
+            "txnType": "Transfer",
+            "txnAmount": "3,510.00",
+            "disputedAmount": "3,510.00",
+            "txnDate": "20/06/2025 10:37:25 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of India",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "4347101100013",
+        "totalAmount": "5,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "4347101100013",
+            "txnType": "UPI",
+            "txnAmount": "5,000.00",
+            "disputedAmount": "4,575.64",
+            "txnDate": "21/06/2025 10:08:25 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Google Pay",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "9180201108720",
+        "totalAmount": "9,240.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9180201108720",
+            "txnType": "Transfer",
+            "txnAmount": "9,240.00",
+            "disputedAmount": "9,240.00",
+            "txnDate": "18/06/2025 04:33:47 PM",
+            "remarks": ""
+          },
+          {
+            "txnId": "9180201108720",
+            "txnType": "UPI",
+            "txnAmount": "00.00",
+            "disputedAmount": "00.00",
+            "txnDate": "01/09/2025 09:00:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "9180201108720",
+            "txnType": "UPI",
+            "txnAmount": "00.00",
+            "disputedAmount": "00.00",
+            "txnDate": "01/09/2025 09:02:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Paytm",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "0014250000000",
+        "totalAmount": "4,022.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0014250000000",
+            "txnType": "Transfer",
+            "txnAmount": "15.00",
+            "disputedAmount": "15.00",
+            "txnDate": "17/06/2025 02:35:09 PM",
+            "remarks": ""
+          },
+          {
+            "txnId": "0014250000000",
+            "txnType": "Transfer",
+            "txnAmount": "2,549.00",
+            "disputedAmount": "2,549.00",
+            "txnDate": "17/06/2025 11:51:11 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "0014250000000",
+            "txnType": "Transfer",
+            "txnAmount": "1,458.00",
+            "disputedAmount": "1,458.00",
+            "txnDate": "18/06/2025 11:22:23 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Maharashtra",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "60519636712",
+        "totalAmount": "50,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000003192310",
+            "txnType": "Transfer",
+            "txnAmount": "50,000.00",
+            "disputedAmount": "16,000.00",
+            "txnDate": "18/06/2025 06:07:41 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 6,
+        "accountNumber": "0000003192310",
+        "totalAmount": "1,47,379.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000003192310",
+            "txnType": "Transfer",
+            "txnAmount": "1,47,379.00",
+            "disputedAmount": "9,240.00",
+            "txnDate": "19/06/2025 02:01:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Yes Bank",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "0022611000000",
+        "totalAmount": "90.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0022611000000",
+            "txnType": "UPI",
+            "txnAmount": "90.00",
+            "disputedAmount": "90.00",
+            "txnDate": "20/06/2025 04:57:47 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Maharashtra",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "60534084590",
+        "totalAmount": "99.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "553884285969",
+            "txnType": "UPI",
+            "txnAmount": "99.00",
+            "disputedAmount": "99.00",
+            "txnDate": "21/06/2025 10:23:32 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Union Bank of India",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "5496020100134",
+        "totalAmount": "00.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5496020100134",
+            "txnType": "UPI",
+            "txnAmount": "00.00",
+            "disputedAmount": "00.00",
+            "txnDate": "24/06/2025 01:07:41 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Axis Bank",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "9170100542268",
+        "totalAmount": "1,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9170100542268",
+            "txnType": "UPI",
+            "txnAmount": "1,000.00",
+            "disputedAmount": "52.99",
+            "txnDate": "24/06/2025 02:46:08 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "0000003831679",
+        "totalAmount": "1,500.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000003831679",
+            "txnType": "UPI",
+            "txnAmount": "1,500.00",
+            "disputedAmount": "1,427.37",
+            "txnDate": "20/06/2025 03:55:24 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "PhonePe",
+      "attributes": {
+        "layer": 6,
+        "accountNumber": "0022611000000",
+        "totalAmount": "90.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0022611000000",
+            "txnType": "UPI",
+            "txnAmount": "90.00",
+            "disputedAmount": "90.00",
+            "txnDate": "20/06/2025 04:57:47 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Yes Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "0022611000000",
+        "totalAmount": "132.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0022611000000",
+            "txnType": "UPI",
+            "txnAmount": "82.00",
+            "disputedAmount": "65.56",
+            "txnDate": "17/05/2025 05:00:57 PM",
+            "remarks": ""
+          },
+          {
+            "txnId": "0022611000000",
+            "txnType": "UPI",
+            "txnAmount": "50.00",
+            "disputedAmount": "50.00",
+            "txnDate": "19/05/2025 12:21:05 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Fino Payments Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "20355329498",
+        "totalAmount": "1,870.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "093169829732",
+            "txnType": "UPI",
+            "txnAmount": "1,870.00",
+            "disputedAmount": "1,870.00",
+            "txnDate": "17/05/2025 07:01:12 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "IDBI Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "1836104000039",
+        "totalAmount": "2,300.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "1836104000039",
+            "txnType": "UPI",
+            "txnAmount": "2,300.00",
+            "disputedAmount": "13.70",
+            "txnDate": "20/05/2025 06:56:33 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "0000004146704",
+        "totalAmount": "00.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000004146704",
+            "txnType": "UPI",
+            "txnAmount": "00.00",
+            "disputedAmount": "00.00",
+            "txnDate": "18/05/2025 10:09:37 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Indian Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "50489613065",
+        "totalAmount": "00.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "148377156761",
+            "txnType": "UPI",
+            "txnAmount": "00.00",
+            "disputedAmount": "00.00",
+            "txnDate": "19/05/2025 11:50:58 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "HDFC Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "5010080901499",
+        "totalAmount": "1,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5010080901499",
+            "txnType": "UPI",
+            "txnAmount": "1,000.00",
+            "disputedAmount": "1,000.00",
+            "txnDate": "17/05/2025 11:11:50 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Central Bank of India",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "0000000351158",
+        "totalAmount": "00.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000000351158",
+            "txnType": "UPI",
+            "txnAmount": "00.00",
+            "disputedAmount": "00.00",
+            "txnDate": "17/05/2025 11:18:37 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Canara Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "110210301603",
+        "totalAmount": "30.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "110210301603",
+            "txnType": "UPI",
+            "txnAmount": "30.00",
+            "disputedAmount": "30.00",
+            "txnDate": "20/05/2025 11:05:27 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Airtel Payments Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "9266334738",
+        "totalAmount": "1,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "524039918550",
+            "txnType": "UPI",
+            "txnAmount": "1,000.00",
+            "disputedAmount": "1,000.00",
+            "txnDate": "18/05/2025 10:56:14 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Maharashtra",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "60407797256",
+        "totalAmount": "299,998.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "139236101391",
+            "txnType": "UPI",
+            "txnAmount": "99,999.00",
+            "disputedAmount": "99,999.00",
+            "txnDate": "29/04/2025 12:00:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "511605954362",
+            "txnType": "IMPS",
+            "txnAmount": "1,99,999.00",
+            "disputedAmount": "1,99,999.00",
+            "txnDate": "26/04/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "PhonePe",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "0022611000000",
+        "totalAmount": "132.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0022611000000",
+            "txnType": "UPI",
+            "txnAmount": "50.00",
+            "disputedAmount": "50.00",
+            "txnDate": "19/05/2025 12:21:05 PM",
+            "remarks": ""
+          },
+          {
+            "txnId": "0022611000000",
+            "txnType": "UPI",
+            "txnAmount": "82.00",
+            "disputedAmount": "65.56",
+            "txnDate": "17/05/2025 05:00:57 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Canara Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "110042032744",
+        "totalAmount": "3,200.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "110042032744",
+            "txnType": "Transfer",
+            "txnAmount": "1,600.00",
+            "disputedAmount": "1,000.00",
+            "txnDate": "31/05/2025 10:31:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "110042032744",
+            "txnType": "Transfer",
+            "txnAmount": "1,600.00",
+            "disputedAmount": "50.00",
+            "txnDate": "31/05/2025 10:31:03 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 6,
+        "accountNumber": "0000004172263",
+        "totalAmount": "1,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000004172263",
+            "txnType": "Transfer",
+            "txnAmount": "1,000.00",
+            "disputedAmount": "52.99",
+            "txnDate": "24/06/2025 02:51:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "0000003755595",
+        "totalAmount": "9,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000003755595",
+            "txnType": "UPI",
+            "txnAmount": "9,000.00",
+            "disputedAmount": "30.00",
+            "txnDate": "22/05/2025 01:46:06 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Kotak Mahindra Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "4346517406",
+        "totalAmount": "50.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "YESPH51401705542",
+            "txnType": "Transfer",
+            "txnAmount": "50.00",
+            "disputedAmount": "50.00",
+            "txnDate": "20/05/2025 05:29:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Airtel Payments Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "1000955658",
+        "totalAmount": "9,800.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "921858860497",
+            "txnType": "Transfer",
+            "txnAmount": "9,800.00",
+            "disputedAmount": "1,781.32",
+            "txnDate": "18/05/2025 01:34:50 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "PINE LABS",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "685559279819",
+        "totalAmount": "25.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0103SL00IPAY",
+            "txnType": "Transfer",
+            "txnAmount": "25.00",
+            "disputedAmount": "25.00",
+            "txnDate": "17/06/2025 12:23:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "IndusInd Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "159963813234",
+        "totalAmount": "64,205.90",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "159963813234",
+            "txnType": "Transfer",
+            "txnAmount": "32,100.00",
+            "disputedAmount": "9,100.00",
+            "txnDate": "13/06/2025 07:48:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "159963813234",
+            "txnType": "Transfer",
+            "txnAmount": "32,105.90",
+            "disputedAmount": "9,100.00",
+            "txnDate": "13/06/2025 07:48:57 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Canara Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "7586231000163",
+        "totalAmount": "3,10,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "7586231000163",
+            "txnType": "NEFT",
+            "txnAmount": "3,10,000.00",
+            "disputedAmount": "99,985.14",
+            "txnDate": "29/04/2025 06:18:53 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 6,
+        "accountNumber": "11719988640",
+        "totalAmount": "28,300.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "MAHBN72025061816220358",
+            "txnType": "NEFT",
+            "txnAmount": "28,300.00",
+            "disputedAmount": "16,000.00",
+            "txnDate": "18/06/2025 06:09:46 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "0000003289577",
+        "totalAmount": "85.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000003289577",
+            "txnType": "UPI",
+            "txnAmount": "85.00",
+            "disputedAmount": "05.60",
+            "txnDate": "20/05/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "PINE LABS",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "835029550625",
+        "totalAmount": "3,510.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0103SL00IPAY",
+            "txnType": "Transfer",
+            "txnAmount": "3,510.00",
+            "disputedAmount": "3,510.00",
+            "txnDate": "20/06/2025 12:25:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of India",
+      "attributes": {
+        "layer": 6,
+        "accountNumber": "4347101100013",
+        "totalAmount": "5,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "4347101100013",
+            "txnType": "Transfer",
+            "txnAmount": "5,000.00",
+            "disputedAmount": "1,427.37",
+            "txnDate": "21/06/2025 10:08:25 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Canara Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "110042301785",
+        "totalAmount": "7,785.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "110042301785",
+            "txnType": "UPI",
+            "txnAmount": "7,785.00",
+            "disputedAmount": "19.49",
+            "txnDate": "27/06/2025 03:47:27 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "HDFC Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "1343193001325",
+        "totalAmount": "50,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "1343193001325",
+            "txnType": "Transfer",
+            "txnAmount": "50,000.00",
+            "disputedAmount": "50,000.00",
+            "txnDate": "02/04/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "ICICI Bank",
+      "attributes": {
+        "layer": 7,
+        "accountNumber": "554092627338",
+        "totalAmount": "1,890.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0103SL00IPAY",
+            "txnType": "UPI",
+            "txnAmount": "1,890.00",
+            "disputedAmount": "1,890.00",
+            "txnDate": "23/06/2025 07:06:21 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "ICICI Bank",
+      "attributes": {
+        "layer": 7,
+        "accountNumber": "554048705304",
+        "totalAmount": "1,782.90",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0103SL00IPAY",
+            "txnType": "UPI",
+            "txnAmount": "1,782.90",
+            "disputedAmount": "1,782.90",
+            "txnDate": "23/06/2025 05:06:43 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Indian Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "50286047382",
+        "totalAmount": "15,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "287656731900",
+            "txnType": "UPI",
+            "txnAmount": "15,000.00",
+            "disputedAmount": "10,000.00",
+            "txnDate": "04/07/2025 12:42:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "0000003790505",
+        "totalAmount": "40,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000003790505",
+            "txnType": "UPI",
+            "txnAmount": "40,000.00",
+            "disputedAmount": "40,000.00",
+            "txnDate": "09/07/2025 12:41:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Maharashtra",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "60446069934",
+        "totalAmount": "61,110.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "786247034398",
+            "txnType": "UPI",
+            "txnAmount": "11,111.00",
+            "disputedAmount": "11,111.00",
+            "txnDate": "15/03/2025 12:00:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "506201267977",
+            "txnType": "IMPS",
+            "txnAmount": "49,999.00",
+            "disputedAmount": "49,999.00",
+            "txnDate": "03/03/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Kotak Mahindra Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "1349570179",
+        "totalAmount": "115,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "782052499431",
+            "txnType": "UPI",
+            "txnAmount": "85,000.00",
+            "disputedAmount": "85,000.00",
+            "txnDate": "24/02/2025 12:00:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "505504747287",
+            "txnType": "IMPS",
+            "txnAmount": "30,000.00",
+            "disputedAmount": "30,000.00",
+            "txnDate": "24/02/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Airtel Payments Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "8810357517",
+        "totalAmount": "5,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "287675959842",
+            "txnType": "Transfer",
+            "txnAmount": "5,000.00",
+            "disputedAmount": "5,000.00",
+            "txnDate": "05/07/2025 12:32:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "61042261288",
+        "totalAmount": "25,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "507404018522",
+            "txnType": "IMPS",
+            "txnAmount": "25,000.00",
+            "disputedAmount": "11,111.00",
+            "txnDate": "15/03/2025 04:41:25 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Axis Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "9180201108720",
+        "totalAmount": "50,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9180201108720",
+            "txnType": "UPI",
+            "txnAmount": "50,000.00",
+            "disputedAmount": "50,000.00",
+            "txnDate": "20/02/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Google Pay",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "9180201108720",
+        "totalAmount": "50,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9180201108720",
+            "txnType": "UPI",
+            "txnAmount": "50,000.00",
+            "disputedAmount": "50,000.00",
+            "txnDate": "20/02/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank Ltd.",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "0107122000000",
+        "totalAmount": "50.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0107122000000",
+            "txnType": "UPI",
+            "txnAmount": "50.00",
+            "disputedAmount": "50.00",
+            "txnDate": "02/08/2025 10:26:52 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Yes Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "0022611000000",
+        "totalAmount": "00.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0022611000000",
+            "txnType": "UPI",
+            "txnAmount": "00.00",
+            "disputedAmount": "00.00",
+            "txnDate": "01/08/2025 06:38:18 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Others",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "100038288418",
+        "totalAmount": "6,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "100038288418",
+            "txnType": "Transfer",
+            "txnAmount": "6,000.00",
+            "disputedAmount": "6,000.00",
+            "txnDate": "03/08/2025 11:29:32 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Date 13/09/2025",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "5010078025510",
+        "totalAmount": "2,200.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5010078025510",
+            "txnType": "Transfer",
+            "txnAmount": "1,100.00",
+            "disputedAmount": "1,100.00",
+            "txnDate": "03/08/2025 11:56:32 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "5010078025510",
+            "txnType": "Transfer",
+            "txnAmount": "1,100.00",
+            "disputedAmount": "1,100.00",
+            "txnDate": "03/08/2025 11:57:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Punjab National Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "7328001700079",
+        "totalAmount": "5,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "7328001700079",
+            "txnType": "Transfer",
+            "txnAmount": "5,000.00",
+            "disputedAmount": "5,000.00",
+            "txnDate": "02/08/2025 08:52:11 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Punjab National Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "7328000100089",
+        "totalAmount": "4,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "7328000100089",
+            "txnType": "Transfer",
+            "txnAmount": "4,000.00",
+            "disputedAmount": "4,000.00",
+            "txnDate": "01/08/2025 07:27:36 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Punjab National Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "7769000100034",
+        "totalAmount": "2,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "7769000100034",
+            "txnType": "Transfer",
+            "txnAmount": "2,000.00",
+            "disputedAmount": "2,000.00",
+            "txnDate": "02/08/2025 04:25:13 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "HDFC Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "5020009199206",
+        "totalAmount": "1,100.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5020009199206",
+            "txnType": "Transfer",
+            "txnAmount": "1,100.00",
+            "disputedAmount": "1,100.00",
+            "txnDate": "03/08/2025 11:57:30 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Kotak Mahindra Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "8546845246",
+        "totalAmount": "10,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "558489444064",
+            "txnType": "Transfer",
+            "txnAmount": "10,000.00",
+            "disputedAmount": "8,231.73",
+            "txnDate": "06/08/2025 08:51:26 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "0000004358638",
+        "totalAmount": "2,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000004358638",
+            "txnType": "Transfer",
+            "txnAmount": "2,000.00",
+            "disputedAmount": "2,000.00",
+            "txnDate": "03/08/2025 08:01:51 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "AbhiBus",
+      "attributes": {
+        "layer": 8,
+        "accountNumber": "554048705304",
+        "totalAmount": "1,782.90",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0103SL00IPAY",
+            "txnType": "Transfer",
+            "txnAmount": "1,782.90",
+            "disputedAmount": "1,782.90",
+            "txnDate": "23/06/2025 12:56:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "PhonePe",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "0022611000000",
+        "totalAmount": "00.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0022611000000",
+            "txnType": "Transfer",
+            "txnAmount": "00.00",
+            "disputedAmount": "00.00",
+            "txnDate": "01/08/2025 06:38:18 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "AbhiBus",
+      "attributes": {
+        "layer": 8,
+        "accountNumber": "554092627338",
+        "totalAmount": "1,890.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0103SL00IPAY",
+            "txnType": "Transfer",
+            "txnAmount": "1,890.00",
+            "disputedAmount": "1,890.00",
+            "txnDate": "23/06/2025 12:58:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Ltd",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "1102110120069",
+        "totalAmount": "52,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "1102110120069",
+            "txnType": "Transfer",
+            "txnAmount": "52,000.00",
+            "disputedAmount": "50,000.00",
+            "txnDate": "21/02/2025 01:57:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Baroda",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "4524010000347",
+        "totalAmount": "4,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "4524010000347",
+            "txnType": "Transfer",
+            "txnAmount": "4,000.00",
+            "disputedAmount": "4,000.00",
+            "txnDate": "05/07/2025 01:35:33 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Canara Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "3679101001246",
+        "totalAmount": "18,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "3679101001246",
+            "txnType": "UPI",
+            "txnAmount": "18,000.00",
+            "disputedAmount": "3,813.86",
+            "txnDate": "02/08/2025 12:57:54 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Kotak Mahindra Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "4050424878",
+        "totalAmount": "00.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "687679665154",
+            "txnType": "Transfer",
+            "txnAmount": "00.00",
+            "disputedAmount": "00.00",
+            "txnDate": "12/07/2025 06:02:27 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "0000004413528",
+        "totalAmount": "00.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000004413528",
+            "txnType": "UPI",
+            "txnAmount": "00.00",
+            "disputedAmount": "00.00",
+            "txnDate": "05/07/2025 02:29:28 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Yes Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "0022611000000",
+        "totalAmount": "00.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0022611000000",
+            "txnType": "UPI",
+            "txnAmount": "00.00",
+            "disputedAmount": "89.29",
+            "txnDate": "06/08/2025 10:34:18 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "PhonePe",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "0022611000000",
+        "totalAmount": "00.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0022611000000",
+            "txnType": "UPI",
+            "txnAmount": "00.00",
+            "disputedAmount": "89.29",
+            "txnDate": "06/08/2025 10:34:18 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Axis Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "9180201108720",
+        "totalAmount": "4,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9180201108720",
+            "txnType": "Transfer",
+            "txnAmount": "1,000.00",
+            "disputedAmount": "1,000.00",
+            "txnDate": "25/04/2025 10:54:16 PM",
+            "remarks": ""
+          },
+          {
+            "txnId": "9180201108720",
+            "txnType": "Transfer",
+            "txnAmount": "00.00",
+            "disputedAmount": "00.00",
+            "txnDate": "26/04/2025 05:13:03 PM",
+            "remarks": ""
+          },
+          {
+            "txnId": "9180201108720",
+            "txnType": "Transfer",
+            "txnAmount": "2,000.00",
+            "disputedAmount": "2,000.00",
+            "txnDate": "25/04/2025 03:16:00 PM",
+            "remarks": ""
+          },
+          {
+            "txnId": "9180201108720",
+            "txnType": "UPI",
+            "txnAmount": "1,000.00",
+            "disputedAmount": "1,000.00",
+            "txnDate": "25/04/2025 11:41:22 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "9180201108720",
+            "txnType": "Transfer",
+            "txnAmount": "00.00",
+            "disputedAmount": "00.00",
+            "txnDate": "25/04/2025 05:01:48 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Date 13/09/2025",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "211074071",
+        "totalAmount": "2,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "507430137588",
+            "txnType": "UPI",
+            "txnAmount": "2,000.00",
+            "disputedAmount": "43.13",
+            "txnDate": "15/03/2025 11:33:02 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "HDFC Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "5010064520808",
+        "totalAmount": "10,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5010064520808",
+            "txnType": "UPI",
+            "txnAmount": "10,000.00",
+            "disputedAmount": "10,000.00",
+            "txnDate": "16/06/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Federal Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "1382020007013",
+        "totalAmount": "22,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "1382020007013",
+            "txnType": "UPI",
+            "txnAmount": "18,000.00",
+            "disputedAmount": "12,000.00",
+            "txnDate": "17/06/2025 12:00:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "1382020007013",
+            "txnType": "UPI",
+            "txnAmount": "2,000.00",
+            "disputedAmount": "2,000.00",
+            "txnDate": "17/06/2025 12:00:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "1382020007013",
+            "txnType": "Transfer",
+            "txnAmount": "2,000.00",
+            "disputedAmount": "2,000.00",
+            "txnDate": "10/04/2025 06:38:29 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Jammu and Kashmir Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "1009041300000",
+        "totalAmount": "31,195.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "1009041300000",
+            "txnType": "IMPS",
+            "txnAmount": "31,195.00",
+            "disputedAmount": "15,800.00",
+            "txnDate": "22/02/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bandhan Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "5020002297363",
+        "totalAmount": "19,200.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5020002297363",
+            "txnType": "UPI",
+            "txnAmount": "19,200.00",
+            "disputedAmount": "19,200.00",
+            "txnDate": "21/02/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "ICICI Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "777701196382",
+        "totalAmount": "15,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "777701196382",
+            "txnType": "UPI",
+            "txnAmount": "15,000.00",
+            "disputedAmount": "15,000.00",
+            "txnDate": "21/02/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Google Pay",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "9180201108720",
+        "totalAmount": "4,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9180201108720",
+            "txnType": "Transfer",
+            "txnAmount": "2,000.00",
+            "disputedAmount": "2,000.00",
+            "txnDate": "25/04/2025 03:16:00 PM",
+            "remarks": ""
+          },
+          {
+            "txnId": "9180201108720",
+            "txnType": "Transfer",
+            "txnAmount": "1,000.00",
+            "disputedAmount": "1,000.00",
+            "txnDate": "25/04/2025 11:41:22 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "9180201108720",
+            "txnType": "Transfer",
+            "txnAmount": "1,000.00",
+            "disputedAmount": "1,000.00",
+            "txnDate": "25/04/2025 10:54:16 PM",
+            "remarks": ""
+          },
+          {
+            "txnId": "9180201108720",
+            "txnType": "Transfer",
+            "txnAmount": "00.00",
+            "disputedAmount": "00.00",
+            "txnDate": "26/04/2025 05:13:03 PM",
+            "remarks": ""
+          },
+          {
+            "txnId": "9180201108720",
+            "txnType": "Transfer",
+            "txnAmount": "00.00",
+            "disputedAmount": "00.00",
+            "txnDate": "25/04/2025 05:01:48 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "PVT LTD",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "1382020007013",
+        "totalAmount": "22,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "1382020007013",
+            "txnType": "UPI",
+            "txnAmount": "18,000.00",
+            "disputedAmount": "12,000.00",
+            "txnDate": "17/06/2025 12:00:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "1382020007013",
+            "txnType": "UPI",
+            "txnAmount": "2,000.00",
+            "disputedAmount": "2,000.00",
+            "txnDate": "17/06/2025 12:00:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "1382020007013",
+            "txnType": "Transfer",
+            "txnAmount": "2,000.00",
+            "disputedAmount": "2,000.00",
+            "txnDate": "10/04/2025 06:38:29 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Axis Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "9230100479266",
+        "totalAmount": "56,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9230100479266",
+            "txnType": "UPI",
+            "txnAmount": "56,000.00",
+            "disputedAmount": "9,100.00",
+            "txnDate": "13/06/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Maharashtra",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "60518506863",
+        "totalAmount": "8,499.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "686537479087",
+            "txnType": "UPI",
+            "txnAmount": "8,499.00",
+            "disputedAmount": "8,499.00",
+            "txnDate": "16/06/2025 12:00:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "0000003865147",
+        "totalAmount": "6,400.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000003865147",
+            "txnType": "UPI",
+            "txnAmount": "6,400.00",
+            "disputedAmount": "93.05",
+            "txnDate": "16/06/2025 12:00:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "IDBI Bank",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "1500102000005",
+        "totalAmount": "1,90,058.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "1500102000005",
+            "txnType": "Transfer",
+            "txnAmount": "1,90,058.00",
+            "disputedAmount": "1,000.00",
+            "txnDate": "25/04/2025 11:48:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "DCB Bank",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "12611100011158",
+        "totalAmount": "1,453,398.80",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "12611100011158",
+            "txnType": "Transfer",
+            "txnAmount": "2,57,111.00",
+            "disputedAmount": "00.00",
+            "txnDate": "26/04/2025 05:36:00 PM",
+            "remarks": ""
+          },
+          {
+            "txnId": "12611100011158",
+            "txnType": "Transfer",
+            "txnAmount": "4,54,149.40",
+            "disputedAmount": "2,000.00",
+            "txnDate": "25/04/2025 04:26:00 PM",
+            "remarks": ""
+          },
+          {
+            "txnId": "12611100011158",
+            "txnType": "Transfer",
+            "txnAmount": "4,54,149.40",
+            "disputedAmount": "1,000.00",
+            "txnDate": "25/04/2025 04:26:00 PM",
+            "remarks": "25/04/2025 04:26:00 PM 4,54,149.40 1,000.00 new Merc hant IN Fu llAccNum_ Given Sett lementAm ount_Provi ded Settle ment"
+          },
+          {
+            "txnId": "12611100011158",
+            "txnType": "Transfer",
+            "txnAmount": "2,87,989.00",
+            "disputedAmount": "00.00",
+            "txnDate": "25/04/2025 09:43:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Merchant : Others",
+      "attributes": {
+        "layer": 6,
+        "accountNumber": "",
+        "totalAmount": "47,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "",
+            "txnType": "Transfer",
+            "txnAmount": "47,000.00",
+            "disputedAmount": "28,578.92",
+            "txnDate": "01/09/2025 01:58:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "PhonePe",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "0014250000000",
+        "totalAmount": "7,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0014250000000",
+            "txnType": "UPI",
+            "txnAmount": "5,000.00",
+            "disputedAmount": "5,000.00",
+            "txnDate": "24/02/2025 07:16:00 PM",
+            "remarks": ""
+          },
+          {
+            "txnId": "0014250000000",
+            "txnType": "UPI",
+            "txnAmount": "2,000.00",
+            "disputedAmount": "00.00",
+            "txnDate": "21/02/2025 07:30:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bandhan Bank",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "2010003516363",
+        "totalAmount": "5,500.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "2010003516363",
+            "txnType": "UPI",
+            "txnAmount": "5,500.00",
+            "disputedAmount": "5,500.00",
+            "txnDate": "25/02/2025 07:31:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Merchant : Others",
+      "attributes": {
+        "layer": 6,
+        "accountNumber": "",
+        "totalAmount": "4,822.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "",
+            "txnType": "Transfer",
+            "txnAmount": "4,822.00",
+            "disputedAmount": "4,822.00",
+            "txnDate": "16/08/2025 08:20:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Canara Bank",
+      "attributes": {
+        "layer": 6,
+        "accountNumber": "9320201004312",
+        "totalAmount": "90,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9320201004312",
+            "txnType": "UPI",
+            "txnAmount": "90,000.00",
+            "disputedAmount": "5,500.00",
+            "txnDate": "25/02/2025 10:37:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Axis Bank",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "9220100459233",
+        "totalAmount": "4,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9220100459233",
+            "txnType": "UPI",
+            "txnAmount": "4,000.00",
+            "disputedAmount": "4,000.00",
+            "txnDate": "23/02/2025 02:19:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Maharashtra",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "60528940936",
+        "totalAmount": "13,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "INDBH01052171881",
+            "txnType": "Transfer",
+            "txnAmount": "13,000.00",
+            "disputedAmount": "13,000.00",
+            "txnDate": "01/05/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 7,
+        "accountNumber": "43767232838",
+        "totalAmount": "20,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "505793655253",
+            "txnType": "UPI",
+            "txnAmount": "20,000.00",
+            "disputedAmount": "70.02",
+            "txnDate": "26/02/2025 06:42:06 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 7,
+        "accountNumber": "0000003148032",
+        "totalAmount": "30,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000003148032",
+            "txnType": "UPI",
+            "txnAmount": "30,000.00",
+            "disputedAmount": "3,419.98",
+            "txnDate": "25/02/2025 10:45:19 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Maharashtra",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "60539453826",
+        "totalAmount": "74,999.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "INDBH14086794537",
+            "txnType": "Transfer",
+            "txnAmount": "74,999.00",
+            "disputedAmount": "74,999.00",
+            "txnDate": "14/08/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "43887374885",
+        "totalAmount": "2,00,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "MAHBN72025050111706511",
+            "txnType": "NEFT",
+            "txnAmount": "2,00,000.00",
+            "disputedAmount": "13,000.00",
+            "txnDate": "01/05/2025 05:51:05 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Canara Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "110216608184",
+        "totalAmount": "41,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "110216608184",
+            "txnType": "IMPS",
+            "txnAmount": "41,000.00",
+            "disputedAmount": "41,000.00",
+            "txnDate": "24/02/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Maharashtra",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "60526233500",
+        "totalAmount": "99,997.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "505605989532",
+            "txnType": "IMPS",
+            "txnAmount": "49,999.00",
+            "disputedAmount": "49,999.00",
+            "txnDate": "25/02/2025 12:00:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "505605989566",
+            "txnType": "IMPS",
+            "txnAmount": "49,998.00",
+            "disputedAmount": "49,998.00",
+            "txnDate": "25/02/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "32443166862",
+        "totalAmount": "17,500.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "522609367397",
+            "txnType": "IMPS",
+            "txnAmount": "9,000.00",
+            "disputedAmount": "5,794.49",
+            "txnDate": "14/08/2025 09:01:33 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "522607363294",
+            "txnType": "IMPS",
+            "txnAmount": "8,500.00",
+            "disputedAmount": "8,500.00",
+            "txnDate": "14/08/2025 07:33:10 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "DCB Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "1261110001175",
+        "totalAmount": "38,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "1261110001175",
+            "txnType": "IMPS",
+            "txnAmount": "38,000.00",
+            "disputedAmount": "38,000.00",
+            "txnDate": "27/02/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Indian Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "6558826154",
+        "totalAmount": "16,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "524490763027",
+            "txnType": "Transfer",
+            "txnAmount": "16,000.00",
+            "disputedAmount": "16,000.00",
+            "txnDate": "01/09/2025 04:02:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "HDFC Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "5020010204604",
+        "totalAmount": "1,50,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5020010204604",
+            "txnType": "Transfer",
+            "txnAmount": "1,50,000.00",
+            "disputedAmount": "65,693.00",
+            "txnDate": "01/09/2025 08:39:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Union Bank of India",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "3045021200025",
+        "totalAmount": "10,200.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "3045021200025",
+            "txnType": "IMPS",
+            "txnAmount": "10,200.00",
+            "disputedAmount": "10,200.00",
+            "txnDate": "25/02/2025 09:53:10 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Indian Overseas Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "0145010000762",
+        "totalAmount": "4,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0145010000762",
+            "txnType": "IMPS",
+            "txnAmount": "1,500.00",
+            "disputedAmount": "1,500.00",
+            "txnDate": "25/02/2025 08:51:06 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "0145010000762",
+            "txnType": "IMPS",
+            "txnAmount": "2,500.00",
+            "disputedAmount": "2,500.00",
+            "txnDate": "25/02/2025 10:01:46 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "HDFC Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "5010054651262",
+        "totalAmount": "14,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5010054651262",
+            "txnType": "IMPS",
+            "txnAmount": "14,000.00",
+            "disputedAmount": "14,000.00",
+            "txnDate": "25/02/2025 10:41:58 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "40820503424",
+        "totalAmount": "2,981.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "505609363353",
+            "txnType": "IMPS",
+            "txnAmount": "2,981.00",
+            "disputedAmount": "2,981.00",
+            "txnDate": "25/02/2025 09:18:36 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "35501592055",
+        "totalAmount": "4,170.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "505609363643",
+            "txnType": "IMPS",
+            "txnAmount": "4,170.00",
+            "disputedAmount": "4,170.00",
+            "txnDate": "25/02/2025 09:20:33 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "38008587420",
+        "totalAmount": "22,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "505610371767",
+            "txnType": "IMPS",
+            "txnAmount": "11,000.00",
+            "disputedAmount": "2,448.00",
+            "txnDate": "25/02/2025 10:48:41 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "505610371767",
+            "txnType": "IMPS",
+            "txnAmount": "11,000.00",
+            "disputedAmount": "2,447.00",
+            "txnDate": "25/02/2025 10:48:41 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "IndusInd Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "189738907080",
+        "totalAmount": "12,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "189738907080",
+            "txnType": "IMPS",
+            "txnAmount": "12,000.00",
+            "disputedAmount": "12,000.00",
+            "txnDate": "25/02/2025 06:53:13 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Maharashtra",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "60111824630",
+        "totalAmount": "49,999.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "505901578942",
+            "txnType": "IMPS",
+            "txnAmount": "49,999.00",
+            "disputedAmount": "49,999.00",
+            "txnDate": "28/02/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Karnataka Bank Ltd",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "1862500101100",
+        "totalAmount": "15,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "1862500101100",
+            "txnType": "Transfer",
+            "txnAmount": "15,000.00",
+            "disputedAmount": "12,000.00",
+            "txnDate": "25/02/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Equitas Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "200002922454",
+        "totalAmount": "8,985.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "200002922454",
+            "txnType": "UPI",
+            "txnAmount": "2,995.00",
+            "disputedAmount": "54.55",
+            "txnDate": "02/09/2025 12:01:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "200002922454",
+            "txnType": "UPI",
+            "txnAmount": "2,995.00",
+            "disputedAmount": "2,995.00",
+            "txnDate": "01/09/2025 04:19:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "200002922454",
+            "txnType": "UPI",
+            "txnAmount": "2,995.00",
+            "disputedAmount": "2,995.00",
+            "txnDate": "01/09/2025 08:02:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Baroda",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "0067010003772",
+        "totalAmount": "10,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0067010003772",
+            "txnType": "UPI",
+            "txnAmount": "10,000.00",
+            "disputedAmount": "9,887.41",
+            "txnDate": "25/02/2025 09:56:24 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "42348054584",
+        "totalAmount": "1,900.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "689972970137",
+            "txnType": "UPI",
+            "txnAmount": "1,900.00",
+            "disputedAmount": "1,900.00",
+            "txnDate": "01/09/2025 05:28:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Axis Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "9240200073309",
+        "totalAmount": "2,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9240200073309",
+            "txnType": "UPI",
+            "txnAmount": "2,000.00",
+            "disputedAmount": "2,000.00",
+            "txnDate": "01/09/2025 02:50:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of India",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "1113101100125",
+        "totalAmount": "3,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "1113101100125",
+            "txnType": "UPI",
+            "txnAmount": "3,000.00",
+            "disputedAmount": "3,000.00",
+            "txnDate": "01/09/2025 05:13:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Paytm",
+      "attributes": {
+        "layer": 5,
+        "accountNumber": "9240200073309",
+        "totalAmount": "2,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9240200073309",
+            "txnType": "UPI",
+            "txnAmount": "2,000.00",
+            "disputedAmount": "2,000.00",
+            "txnDate": "01/09/2025 02:50:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Indian Overseas Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "3216010000091",
+        "totalAmount": "49,999.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "3216010000091",
+            "txnType": "IMPS",
+            "txnAmount": "49,999.00",
+            "disputedAmount": "49,999.00",
+            "txnDate": "01/03/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Union Bank of India",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "5915020100144",
+        "totalAmount": "2,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5915020100144",
+            "txnType": "Transfer",
+            "txnAmount": "2,000.00",
+            "disputedAmount": "1,439.62",
+            "txnDate": "11/03/2025 08:46:39 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "0000004366535",
+        "totalAmount": "81.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000004366535",
+            "txnType": "Transfer",
+            "txnAmount": "81.00",
+            "disputedAmount": "29.00",
+            "txnDate": "20/03/2025 11:38:06 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Date 13/09/2025",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "2310001619509",
+        "totalAmount": "2,615.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "2310001619509",
+            "txnType": "UPI",
+            "txnAmount": "2,615.00",
+            "disputedAmount": "70.54",
+            "txnDate": "11/03/2025 11:50:11 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bandhan Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "5018001835160",
+        "totalAmount": "1,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5018001835160",
+            "txnType": "Transfer",
+            "txnAmount": "1,000.00",
+            "disputedAmount": "1,000.00",
+            "txnDate": "11/03/2025 11:43:23 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of India",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "6056201100011",
+        "totalAmount": "49,999.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "6056201100011",
+            "txnType": "IMPS",
+            "txnAmount": "49,999.00",
+            "disputedAmount": "49,999.00",
+            "txnDate": "25/03/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Axis Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "9240200731870",
+        "totalAmount": "22,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9240200731870",
+            "txnType": "IMPS",
+            "txnAmount": "22,000.00",
+            "disputedAmount": "22,000.00",
+            "txnDate": "06/04/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Tamilnad Mercantile Bank Ltd.",
+      "attributes": {
+        "layer": 6,
+        "accountNumber": "1621503108752",
+        "totalAmount": "407,508.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "1621503108752",
+            "txnType": "IMPS",
+            "txnAmount": "2,03,754.00",
+            "disputedAmount": "00.00",
+            "txnDate": "01/09/2025 11:10:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "1621503108752",
+            "txnType": "Transfer",
+            "txnAmount": "2,03,754.00",
+            "disputedAmount": "00.00",
+            "txnDate": "01/09/2025 11:10:00 AM",
+            "remarks": "01/09/2025 11:10:00 AM 2,03,754.00 500.00 new Merc hant IN Fu llAccNum_ Given Sett lementAm ount_Provi ded Settle mentRR"
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "AU Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "2502415264941",
+        "totalAmount": "15,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "2502415264941",
+            "txnType": "IMPS",
+            "txnAmount": "15,000.00",
+            "disputedAmount": "15,000.00",
+            "txnDate": "09/04/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Kotak Mahindra Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "5949540440",
+        "totalAmount": "56,999.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "511604953894",
+            "txnType": "IMPS",
+            "txnAmount": "49,999.00",
+            "disputedAmount": "49,999.00",
+            "txnDate": "26/04/2025 12:00:00 AM",
+            "remarks": ""
+          },
+          {
+            "txnId": "511803513041",
+            "txnType": "IMPS",
+            "txnAmount": "7,000.00",
+            "disputedAmount": "7,000.00",
+            "txnDate": "28/04/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "ICICI Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "726505000742",
+        "totalAmount": "75,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "726505000742",
+            "txnType": "IMPS",
+            "txnAmount": "75,000.00",
+            "disputedAmount": "49,999.00",
+            "txnDate": "03/03/2025 03:36:47 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Kotak Mahindra Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "4650842393",
+        "totalAmount": "49,651.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "511606958699",
+            "txnType": "IMPS",
+            "txnAmount": "49,651.00",
+            "disputedAmount": "49,651.00",
+            "txnDate": "26/04/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "HDFC Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "5020009757629",
+        "totalAmount": "49,998.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5020009757629",
+            "txnType": "IMPS",
+            "txnAmount": "49,998.00",
+            "disputedAmount": "49,998.00",
+            "txnDate": "30/04/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "ICICI Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "789501000094",
+        "totalAmount": "6,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "789501000094",
+            "txnType": "UPI",
+            "txnAmount": "6,000.00",
+            "disputedAmount": "1,000.00",
+            "txnDate": "14/06/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "0000004323316",
+        "totalAmount": "6,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "0000004323316",
+            "txnType": "UPI",
+            "txnAmount": "6,000.00",
+            "disputedAmount": "6,000.00",
+            "txnDate": "14/06/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bandhan Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "2020008017076",
+        "totalAmount": "49,994.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "2020008017076",
+            "txnType": "IMPS",
+            "txnAmount": "49,994.00",
+            "disputedAmount": "49,994.00",
+            "txnDate": "08/05/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Axis Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "9250200127049",
+        "totalAmount": "4,88,888.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9250200127049",
+            "txnType": "IMPS",
+            "txnAmount": "4,88,888.00",
+            "disputedAmount": "49,999.00",
+            "txnDate": "26/04/2025 05:54:53 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "HDFC Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "5010063971921",
+        "totalAmount": "90,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5010063971921",
+            "txnType": "IMPS",
+            "txnAmount": "90,000.00",
+            "disputedAmount": "90,000.00",
+            "txnDate": "26/04/2025 06:01:07 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "506210474520",
+        "totalAmount": "2,00,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "SVPL86L33704",
+            "txnType": "Transfer",
+            "txnAmount": "2,00,000.00",
+            "disputedAmount": "47,652.75",
+            "txnDate": "03/03/2025 10:03:05 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "HDFC Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "5010075769732",
+        "totalAmount": "51,600.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5010075769732",
+            "txnType": "IMPS",
+            "txnAmount": "51,600.00",
+            "disputedAmount": "9,999.00",
+            "txnDate": "26/04/2025 06:04:01 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "State Bank of India",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "38779348097",
+        "totalAmount": "1,00,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "511605550970",
+            "txnType": "IMPS",
+            "txnAmount": "1,00,000.00",
+            "disputedAmount": "1,00,000.00",
+            "txnDate": "26/04/2025 05:20:48 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Indian Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "8018913399",
+        "totalAmount": "49,856.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "512806083778",
+            "txnType": "IMPS",
+            "txnAmount": "49,856.00",
+            "disputedAmount": "49,856.00",
+            "txnDate": "08/05/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "IDBI Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "1296104000195",
+        "totalAmount": "1,00,019.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "1296104000195",
+            "txnType": "IMPS",
+            "txnAmount": "1,00,019.00",
+            "disputedAmount": "49,799.21",
+            "txnDate": "08/05/2025 06:58:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "103836333959-Pay",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "5020002786407",
+        "totalAmount": "45,600.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5020002786407",
+            "txnType": "UPI",
+            "txnAmount": "45,600.00",
+            "disputedAmount": "34.70",
+            "txnDate": "27/04/2025 12:00:00 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Axis Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "9250200107525",
+        "totalAmount": "49,998.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9250200107525",
+            "txnType": "IMPS",
+            "txnAmount": "49,998.00",
+            "disputedAmount": "49,998.00",
+            "txnDate": "15/05/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Maharashtra",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "60531894723",
+        "totalAmount": "1,85,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "514307321405",
+            "txnType": "IMPS",
+            "txnAmount": "1,85,000.00",
+            "disputedAmount": "1,85,000.00",
+            "txnDate": "23/05/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Maharashtra",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "60531445836",
+        "totalAmount": "5,555.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "514404781268",
+            "txnType": "IMPS",
+            "txnAmount": "5,555.00",
+            "disputedAmount": "5,555.00",
+            "txnDate": "24/05/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "City Union Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "5001010139905",
+        "totalAmount": "50,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "5001010139905",
+            "txnType": "Transfer",
+            "txnAmount": "20,000.00",
+            "disputedAmount": "20,000.00",
+            "txnDate": "01/05/2025 05:29:56 PM",
+            "remarks": ""
+          },
+          {
+            "txnId": "5001010139905",
+            "txnType": "Transfer",
+            "txnAmount": "30,000.00",
+            "disputedAmount": "30,000.00",
+            "txnDate": "01/05/2025 05:20:17 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Axis Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "9220200592019",
+        "totalAmount": "1,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9220200592019",
+            "txnType": "Transfer",
+            "txnAmount": "1,000.00",
+            "disputedAmount": "1,000.00",
+            "txnDate": "01/05/2025 08:19:16 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Union Bank of India",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "2841101000081",
+        "totalAmount": "00.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "2841101000081",
+            "txnType": "Transfer",
+            "txnAmount": "00.00",
+            "disputedAmount": "00.00",
+            "txnDate": "01/05/2025 06:26:09 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Canara Bank",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "110224430897",
+        "totalAmount": "50,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "110224430897",
+            "txnType": "Transfer",
+            "txnAmount": "50,000.00",
+            "disputedAmount": "48,104.59",
+            "txnDate": "01/05/2025 08:40:58 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bandhan Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "2010004406220",
+        "totalAmount": "9,700.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "2010004406220",
+            "txnType": "IMPS",
+            "txnAmount": "9,700.00",
+            "disputedAmount": "9,700.00",
+            "txnDate": "25/05/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Axis Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "9140100067766",
+        "totalAmount": "15,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9140100067766",
+            "txnType": "IMPS",
+            "txnAmount": "15,000.00",
+            "disputedAmount": "15,000.00",
+            "txnDate": "30/05/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Baroda",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "4118010001567",
+        "totalAmount": "5,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "4118010001567",
+            "txnType": "IMPS",
+            "txnAmount": "5,000.00",
+            "disputedAmount": "4,820.92",
+            "txnDate": "02/05/2025 10:52:49 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "HDFC Bank",
+      "attributes": {
+        "layer": 4,
+        "accountNumber": "242009000098",
+        "totalAmount": "2,100.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "242009000098",
+            "txnType": "UPI",
+            "txnAmount": "2,100.00",
+            "disputedAmount": "2,100.00",
+            "txnDate": "02/05/2025 10:44:57 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Union Bank of India",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "1668120100015",
+        "totalAmount": "1,83,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "1668120100015",
+            "txnType": "IMPS",
+            "txnAmount": "1,83,000.00",
+            "disputedAmount": "1,45,000.00",
+            "txnDate": "23/05/2025 02:29:23 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Punjab National Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "9819000100105",
+        "totalAmount": "40,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9819000100105",
+            "txnType": "IMPS",
+            "txnAmount": "40,000.00",
+            "disputedAmount": "40,000.00",
+            "txnDate": "23/05/2025 08:53:31 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Bank of Baroda",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "1715010000874",
+        "totalAmount": "35,400.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "1715010000874",
+            "txnType": "IMPS",
+            "txnAmount": "35,400.00",
+            "disputedAmount": "5,509.54",
+            "txnDate": "24/05/2025 06:58:13 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Axis Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "9240200602386",
+        "totalAmount": "4,99,999.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9240200602386",
+            "txnType": "IMPS",
+            "txnAmount": "4,99,999.00",
+            "disputedAmount": "49,999.00",
+            "txnDate": "26/03/2025 12:03:08 PM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Axis Bank",
+      "attributes": {
+        "layer": 2,
+        "accountNumber": "9250200107525",
+        "totalAmount": "4,00,000.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "9250200107525",
+            "txnType": "RTGS",
+            "txnAmount": "4,00,000.00",
+            "disputedAmount": "9,700.00",
+            "txnDate": "26/05/2025 01:07:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Kotak Mahindra Bank",
+      "attributes": {
+        "layer": 1,
+        "accountNumber": "8848091945",
+        "totalAmount": "8,999.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "515403993428",
+            "txnType": "IMPS",
+            "txnAmount": "8,999.00",
+            "disputedAmount": "8,999.00",
+            "txnDate": "03/06/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    },
+    {
+      "name": "Catholic Syrian Bank LTD.",
+      "attributes": {
+        "layer": 3,
+        "accountNumber": "1218050782161",
+        "totalAmount": "1,02,001.00",
+        "totalRecovered": "0.00",
+        "transactions": [
+          {
+            "txnId": "1218050782161",
+            "txnType": "IMPS",
+            "txnAmount": "1,02,001.00",
+            "disputedAmount": "49,799.21",
+            "txnDate": "08/05/2025 12:00:00 AM",
+            "remarks": ""
+          }
+        ]
+      },
+      "children": []
+    }
+  ]
+}

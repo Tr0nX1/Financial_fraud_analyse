@@ -1,0 +1,2171 @@
+[
+  {
+    "layer": 1,
+    "to_bank": "HDFC Bank",
+    "txn_date": "01/09/2025",
+    "txn_amount": "39,999.00",
+    "disputed_amount": "39,999.00",
+    "_raw_forward": "5020010204604 0 HDFC0000001 524404523732 01/09/2025 12:00:00 AM 39,999.00 39,999.00 IMPS/P2 A/524404",
+    "_raw_backward": "ence No / Remarks Actio By 1 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5244045237 32 HDFC Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Equitas Bank",
+    "txn_date": "01/09/2025",
+    "txn_amount": "1,00,000.00",
+    "disputed_amount": "1,00,000.00",
+    "_raw_forward": "200002922454 ESFB0020002 524403522416 01/09/2025 12:00:00 AM 1,00,000.00 1,00,000.00 IMPS/P2 A/52440",
+    "_raw_backward": "32/H DFC/Kreo \uf19c In Bank 2 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5244035224 16 Equitas Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "State Bank of India",
+    "txn_date": "01/09/2025",
+    "txn_amount": "50,000.00",
+    "disputed_amount": "36,060.52",
+    "_raw_forward": "38820619787 SBIN0017634 524402150938 01/09/2025 12:00:00 PM 50,000.00 36,060.52 IMPS-524 40215093 8-",
+    "_raw_backward": "MPS/P2 A/524403 522416/E SFB/KRE OVIAH \uf19c In Bank 3 5020010204 6040 5244045237 32 State Bank of India"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Bank of Maharashtra",
+    "txn_date": "08/08/2025",
+    "txn_amount": "35,000.00",
+    "disputed_amount": "35,000.00",
+    "_raw_forward": "60528910649 MAHB0000262 522004505817 08/08/2025 12:00:00 AM 35,000.00 35,000.00 IMPS/P2 A/522004 505",
+    "_raw_backward": "787 -TT \uf19c H Bank 4 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5220045058 17 Bank of Maharashtra"
+  },
+  {
+    "layer": 1,
+    "to_bank": "UCO Bank",
+    "txn_date": "25/07/2025",
+    "txn_amount": "22,000.00",
+    "disputed_amount": "22,000.00",
+    "_raw_forward": "2007021000312 1 UCBA0000001 891410013158 25/07/2025 12:00:00 AM 22,000.00 22,000.00 UPI/89141 001315",
+    "_raw_backward": "817/M AHB/pradi p \uf19c In Bank 5 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 8914100131 58 UCO Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "State Bank of India",
+    "txn_date": "01/09/2025",
+    "txn_amount": "50,000.00",
+    "disputed_amount": "35,730.87",
+    "_raw_forward": "0000003900662 3374 SBIN0017634 524450356015 01/09/2025 01:56:11 PM 50,000.00 35,730.87 \uf19c St Bank 7 P",
+    "_raw_backward": "1 0013158/ DR/Bank/ UCBA/200 70210003 121 \uf19c In Bank 6 3882061978 7 5244021509 38 State Bank of India"
+  },
+  {
+    "layer": 1,
+    "to_bank": "IDBI Bank",
+    "txn_date": "25/07/2025",
+    "txn_amount": "62,000.00",
+    "disputed_amount": "62,000.00",
+    "_raw_forward": "1960104000172 899 ibkl0000174 520645137099 25/07/2025 12:00:00 AM 62,000.00 62,000.00 UPI/52064 5137",
+    "_raw_backward": "000.00 35,730.87 \uf19c St Bank 7 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5206451370 99 IDBI Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Axis Bank",
+    "txn_date": "15/07/2025",
+    "txn_amount": "16,000.00",
+    "disputed_amount": "16,000.00",
+    "_raw_forward": "9240200602386 77 utib0000004 386573385314 15/07/2025 12:00:00 AM 16,000.00 16,000.00 UPI/38657 33853",
+    "_raw_backward": "6010 40001728 99 \uf19c In Bank 8 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 3865733853 14 Axis Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Kotak Mahindra Bank",
+    "txn_date": "07/07/2025",
+    "txn_amount": "20,000.00",
+    "disputed_amount": "20,000.00",
+    "_raw_forward": "7056528179 kkbk0000261 386208582503 07/07/2025 12:00:00 AM 20,000.00 20,000.00 UPI/38620 8582503/ DR",
+    "_raw_backward": "3867 7 \uf19c In Bank 9 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 3862085825 03 Kotak Mahindra Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Yes Bank",
+    "txn_date": "01/09/2025",
+    "txn_amount": "47,000.00",
+    "disputed_amount": "28,578.92",
+    "_raw_forward": "211071614 YESB0PTMUPI 290924147846 01/09/2025 02:00:09 PM 47,000.00 28,578.92 \uf19c St Bank 11 211071614",
+    "_raw_backward": "000.00 UPI/38620 8582503/ DR/Stee/k kbk/70565 28179 \uf19c In Bank 10 3900662337 4 5244503560 15 Yes Bank"
+  },
+  {
+    "layer": 5,
+    "to_bank": "Paytm",
+    "txn_date": "01/09/2025",
+    "txn_amount": "47,000.00",
+    "disputed_amount": "28,578.92",
+    "_raw_forward": "211071614 290924147846 01/09/2025 02:00:09 PM 47,000.00 28,578.92 \uf19c Ye 12 PHI COMM ERCE PRIV ATE LIM",
+    "_raw_backward": "I 290924147846 01/09/2025 02:00:09 PM 47,000.00 28,578.92 \uf19c St Bank 11 211071614 2909241478 46 Paytm"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Date 13/09/2025",
+    "txn_date": "24/07/2025",
+    "txn_amount": "15,000.00",
+    "disputed_amount": "15,000.00",
+    "_raw_forward": "60537626860 MAHB0001759 518703506447 24/07/2025 12:00:00 AM 15,000.00 15,000.00 IMPS/P2 A/518703 506",
+    "_raw_backward": "E D -:1695993 37971 5187035064 47 Bank of Maharashtra Reassign Back To IndusInd Bank Date 13/09/2025"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Bank of Maharashtra",
+    "txn_date": "15/07/2025",
+    "txn_amount": "50,000.00",
+    "disputed_amount": "16,000.00",
+    "_raw_forward": "60538740695 MAHB0002296 519663081710 15/07/2025 12:00:00 AM 50,000.00 16,000.00 pl marked on amount ",
+    "_raw_backward": "IMPS/P2 A/518703 506447/M AHB/AABI D \uf19c In Bank 13 9240200602 38677 3865733853 14 Bank of Maharashtra"
+  },
+  {
+    "layer": 3,
+    "to_bank": "HDFC Bank",
+    "txn_date": "15/07/2025",
+    "txn_amount": "30,000.00",
+    "disputed_amount": "16,000.00",
+    "_raw_forward": "5020008225421 6 HDFC0002195 519606155553 15/07/2025 06:46:35 AM 30,000.00 16,000.00 IMPS Out wards \uf19c",
+    "_raw_backward": "0:00 AM 50,000.00 16,000.00 pl marked on amount - 16000 \uf19c Ax 14 6053874069 5 5196630817 10 HDFC Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "State Bank of India",
+    "txn_date": "15/07/2025",
+    "txn_amount": "2,850.00",
+    "disputed_amount": "2,850.00",
+    "_raw_forward": "0000003268046 9661 SBIN0002752 108122337652 15/07/2025 12:00:00 PM 2,850.00 2,850.00 UPI-CHIN NARI M",
+    "_raw_backward": "AM 30,000.00 16,000.00 IMPS Out wards \uf19c Ba Maha 15 5020008225 4216 5196061555 53 State Bank of India"
+  },
+  {
+    "layer": 4,
+    "to_bank": "State Bank of India",
+    "txn_date": "15/07/2025",
+    "txn_amount": "20,600.00",
+    "disputed_amount": "1,283.57",
+    "_raw_forward": "31139209880 SBIN0002752 519609397571 15/07/2025 12:00:00 PM 20,600.00 1,283.57 IMPS-519 60939757 1-S",
+    "_raw_backward": "oksb i-SBIN000 2752-1081 22337652- UPI \uf19c H Bank 16 5020008225 4216 5196061555 53 State Bank of India"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Yes Bank",
+    "txn_date": "01/09/2025",
+    "txn_amount": "1,00,000.00",
+    "disputed_amount": "1,00,000.00",
+    "_raw_forward": "1482690000026 3 YESB0000148 524403718964 01/09/2025 03:58:00 AM 1,00,000.00 1,00,000.00 Available Ba",
+    "_raw_backward": "9 60939757 1-Santosh kumar b-S BIN-xxxxx xx9880-Nil \uf19c H Bank 17 2000029224 54 5244035224 16 Yes Bank"
+  },
+  {
+    "layer": 5,
+    "to_bank": "State Bank of India",
+    "txn_date": "15/07/2025",
+    "txn_amount": "30,000.00",
+    "disputed_amount": "07.48",
+    "_raw_forward": "31428590152 SBIN0000001 423160284388 15/07/2025 02:09:53 PM 30,000.00 607.48 \uf19c St Bank 19 3268046966",
+    "_raw_backward": "72 Positive) H old Placed for Rs 100 000 \uf19c Eq Bank 18 3113920988 0 5196093975 71 State Bank of India"
+  },
+  {
+    "layer": 5,
+    "to_bank": "HDFC Bank",
+    "txn_date": "15/07/2025",
+    "txn_amount": "17,000.00",
+    "disputed_amount": "1,176.70",
+    "_raw_forward": "5020007067961 2 HDFC0005138 449572541912 15/07/2025 02:36:51 PM 17,000.00 1,176.70 \uf19c St Bank 20 3268",
+    "_raw_backward": "3160284388 15/07/2025 02:09:53 PM 30,000.00 607.48 \uf19c St Bank 19 3268046966 1 1081223376 52 HDFC Bank"
+  },
+  {
+    "layer": 5,
+    "to_bank": "Vikas Bank",
+    "txn_date": "15/07/2025",
+    "txn_amount": "50.00",
+    "disputed_amount": "50.00",
+    "_raw_forward": "0000007319764 7369 APGV0000001 516763789816 15/07/2025 10:49:58 AM 850.00 850.00 \uf19c St Bank 21 PHI CO",
+    "_raw_backward": ":51 PM 17,000.00 1,176.70 \uf19c St Bank 20 3268046966 1 1081223376 52 Andhra Pradesh Grameena Vikas Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "DCB Bank",
+    "txn_date": "16/06/2025",
+    "txn_amount": "24,000.00",
+    "disputed_amount": "24,000.00",
+    "_raw_forward": "2811110000863 1 DCBL0000281 516709769844 16/06/2025 12:00:00 AM 24,000.00 24,000.00 IMPS/P2 A/516709",
+    "_raw_backward": "AM 850.00 850.00 \uf19c St Bank 21 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5167097698 44 DCB Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Tamilnad Mercantile Bank Ltd.",
+    "txn_date": "16/06/2025",
+    "txn_amount": "49,999.00",
+    "disputed_amount": "49,999.00",
+    "_raw_forward": "2115393199972 33 TMBL0000211 516702755007 16/06/2025 12:00:00 AM 49,999.00 49,999.00 IMPS/P2 A/51670",
+    "_raw_backward": " Bank 22 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5167027550 07 Tamilnad Mercantile Bank Ltd."
+  },
+  {
+    "layer": 1,
+    "to_bank": "Union Bank of India",
+    "txn_date": "16/06/2024",
+    "txn_amount": "49,999.00",
+    "disputed_amount": "49,999.00",
+    "_raw_forward": "2651111000039 25 UBIN0560677 516701754707 16/06/2024 12:00:00 AM 49,999.00 49,999.00 IMPS/P2 A/51670",
+    "_raw_backward": "dh av \uf19c In Bank 23 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5167017547 07 Union Bank of India"
+  },
+  {
+    "layer": 2,
+    "to_bank": "IndusInd Bank",
+    "txn_date": "16/06/2025",
+    "txn_amount": "50,000.00",
+    "disputed_amount": "24,000.00",
+    "_raw_forward": "159780821936 INDB0001369 516709128565 16/06/2025 01:14:00 PM 50,000.00 24,000.00 disputed a mount rs",
+    "_raw_backward": "999.00 IMPS/P2 A/516701 754707/U BIN/jaivik \uf19c In Bank 24 2811110000 8631 5167097698 44 IndusInd Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "India Post Payments Bank",
+    "txn_date": "13/06/2025",
+    "txn_amount": "7,000.00",
+    "disputed_amount": "7,000.00",
+    "_raw_forward": "029310194513 IPOS0000001 373739162906 13/06/2025 12:00:00 AM 7,000.00 7,000.00 UPI/37373 9162906/ DR",
+    "_raw_backward": "(Deve Cred 25 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 3737391629 06 India Post Payments Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Bank of Maharashtra",
+    "txn_date": "16/06/2025",
+    "txn_amount": "2,26,764.00",
+    "disputed_amount": "49,999.00",
+    "_raw_forward": "60396342184 MAHB0002001 TMBLR52025061600276521 16/06/2025 08:59:00 AM 2,26,764.00 49,999.00 TMBLR52 ",
+    "_raw_backward": "2906/ DR/AJAY/I POS/9039 495936@i bl \uf19c In Bank 26 2115393199 97233 5167027550 07 Bank of Maharashtra"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Canara Bank",
+    "txn_date": "13/06/2025",
+    "txn_amount": "2,000.00",
+    "disputed_amount": "2,000.00",
+    "_raw_forward": "2593101009579 CNRB0000033 107978464369 13/06/2025 12:00:00 AM 2,000.00 2,000.00 UPI/10797 8464369/ D",
+    "_raw_backward": " 0276521 \uf19c Ta Merc Bank 27 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 1079784643 69 Canara Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "State Bank of India",
+    "txn_date": "16/06/2025",
+    "txn_amount": "51,000.00",
+    "disputed_amount": "49,996.66",
+    "_raw_forward": "0000003831679 7880 SBIN0005523 521252849773 16/06/2025 09:05:37 AM 51,000.00 49,996.66 UPI Trans act",
+    "_raw_backward": "/JATI/C NRB/3758 61635@pt sbi \uf19c In Bank 28 6039634218 4 TMBLR5202 5061600276 521 State Bank of India"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Axis Bank",
+    "txn_date": "13/06/2025",
+    "txn_amount": "9,100.00",
+    "disputed_amount": "9,100.00",
+    "_raw_forward": "9240200602386 77 UTIB0003288 516405219213 13/06/2025 12:00:00 AM 9,100.00 9,100.00 IMPS/P2 A/516405 ",
+    "_raw_backward": "I Trans actions \uf19c Ba Maha 29 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5164052192 13 Axis Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "HDFC Bank",
+    "txn_date": "11/06/2025",
+    "txn_amount": "3,100.00",
+    "disputed_amount": "3,100.00",
+    "_raw_forward": "5020008569630 1 HDFC0009408 516207814788 11/06/2025 12:00:00 AM 3,100.00 3,100.00 IMPS/P2 A/516207 8",
+    "_raw_backward": "213/U TIB/yadav \uf19c In Bank 30 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5162078147 88 HDFC Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Axis Bank",
+    "txn_date": "14/07/2025",
+    "txn_amount": "1,290.00",
+    "disputed_amount": "1,290.00",
+    "_raw_forward": "9180201108720 63 UTIB0000553 687775809410 14/07/2025 07:43:19 PM 1,290.00 1,290.00 UPI/DR/68 7775809",
+    "_raw_backward": "00 3,100.00 IMPS/P2 A/516207 814788/H DFC/STO RE \uf19c In Bank 31 2593101009 579 1079784643 69 Axis Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Google Pay",
+    "txn_date": "14/07/2025",
+    "txn_amount": "1,290.00",
+    "disputed_amount": "1,290.00",
+    "_raw_forward": "9180201108720 63 687775809410 14/07/2025 07:43:19 PM 1,290.00 1,290.00 UPI/DR/68 77758094 10/SIMRA N",
+    "_raw_backward": "D1B 7E/14/07/ 2025 19:4 3:19 \uf19c Ca Bank (inclu Synd Bank 32 9180201108 72063 6877758094 10 Google Pay"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Canara Bank",
+    "txn_date": "11/06/2025",
+    "txn_amount": "50,000.00",
+    "disputed_amount": "3,100.00",
+    "_raw_forward": "110239900242 CNRB0017134 516213100411 11/06/2025 12:00:00 PM 50,000.00 3,100.00 IMPS-516 21310041 1-",
+    "_raw_backward": " 33A24526 BD9F73C 96AAD1B 7E/14/07/ 2025 19:4 3:19 \uf19c Ax 33 5020008569 6301 5162078147 88 Canara Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "HDFC Bank",
+    "txn_date": "15/07/2025",
+    "txn_amount": "1,540.00",
+    "disputed_amount": "1,290.00",
+    "_raw_forward": "5010066222022 7 hdfc0001348 AXNGG19691445639 15/07/2025 02:58:00 AM 1,540.00 1,290.00 new Merc hant ",
+    "_raw_backward": "516 21310041 1-Shahna waz-CNR B-xxxxxxx x0242-P \uf19c H Bank 34 9180201108 72063 6877758094 10 HDFC Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Punjab National Bank",
+    "txn_date": "17/05/2025",
+    "txn_amount": "9,500.00",
+    "disputed_amount": "9,500.00",
+    "_raw_forward": "0108000102437 420 PUNB0010800 794577872819 17/05/2025 12:00:00 AM 9,500.00 9,500.00 UPI/79457 787281",
+    "_raw_backward": "_N EFT \uf19c G Pay 35 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 7945778728 19 Punjab National Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Axis Bank",
+    "txn_date": "18/06/2025",
+    "txn_amount": "9,240.00",
+    "disputed_amount": "9,240.00",
+    "_raw_forward": "9180201108720 63 UTIB0000553 463085241110 18/06/2025 04:33:47 PM 9,240.00 9,240.00 \uf19c St Bank 37 3831",
+    "_raw_backward": "UPI/79457 7872819/ DR/PRIY/ PUNB/002 591778-2 @ybl \uf19c In Bank 36 3831679788 0 5212528497 73 Axis Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Yes Bank",
+    "txn_date": "17/06/2025",
+    "txn_amount": "2,549.00",
+    "disputed_amount": "2,549.00",
+    "_raw_forward": "0014250000000 51 YESB0PTMUPI 834258111255 17/06/2025 11:51:11 AM 2,549.00 2,549.00 \uf19c St Bank 38 3831",
+    "_raw_backward": "3085241110 18/06/2025 04:33:47 PM 9,240.00 9,240.00 \uf19c St Bank 37 3831679788 0 5212528497 73 Yes Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Yes Bank",
+    "txn_date": "18/06/2025",
+    "txn_amount": "1,458.00",
+    "disputed_amount": "1,458.00",
+    "_raw_forward": "0014250000000 51 YESB0PTMUPI 363461157129 18/06/2025 11:22:23 AM 1,458.00 1,458.00 \uf19c St Bank 39 3831",
+    "_raw_backward": "4258111255 17/06/2025 11:51:11 AM 2,549.00 2,549.00 \uf19c St Bank 38 3831679788 0 5212528497 73 Yes Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "ICICI Bank",
+    "txn_date": "17/06/2025",
+    "txn_amount": "25.00",
+    "disputed_amount": "25.00",
+    "_raw_forward": "0103SL00IPAY ICIC0DC0099 685559279819 17/06/2025 03:21:42 PM 825.00 825.00 \uf19c St Bank 40 3831679788 0",
+    "_raw_backward": "61157129 18/06/2025 11:22:23 AM 1,458.00 1,458.00 \uf19c St Bank 39 3831679788 0 5212528497 73 ICICI Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Bank of Maharashtra",
+    "txn_date": "18/06/2025",
+    "txn_amount": "16,000.00",
+    "disputed_amount": "16,000.00",
+    "_raw_forward": "60396342184 MAHB0002001 644023847894 18/06/2025 06:05:44 PM 16,000.00 16,000.00 \uf19c St Bank 41 3831679",
+    "_raw_backward": "819 17/06/2025 03:21:42 PM 825.00 825.00 \uf19c St Bank 40 3831679788 0 5212528497 73 Bank of Maharashtra"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Indian Overseas Bank",
+    "txn_date": "19/06/2025",
+    "txn_amount": "6,000.00",
+    "disputed_amount": "6,000.00",
+    "_raw_forward": "2230010000033 50 IOBA0002230 094234769244 19/06/2025 12:19:51 PM 6,000.00 6,000.00 \uf19c St Bank 42 3831",
+    "_raw_backward": "06/2025 06:05:44 PM 16,000.00 16,000.00 \uf19c St Bank 41 3831679788 0 5212528497 73 Indian Overseas Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Punjab National Bank",
+    "txn_date": "20/06/2025",
+    "txn_amount": "4,000.00",
+    "disputed_amount": "4,000.00",
+    "_raw_forward": "0293201700105 918 PUNB0029320 760124466220 20/06/2025 03:51:41 PM 4,000.00 4,000.00 \uf19c St Bank 43 383",
+    "_raw_backward": "9/06/2025 12:19:51 PM 6,000.00 6,000.00 \uf19c St Bank 42 3831679788 0 5212528497 73 Punjab National Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "ICICI Bank",
+    "txn_date": "20/06/2025",
+    "txn_amount": "3,510.00",
+    "disputed_amount": "3,510.00",
+    "_raw_forward": "0103SL00IPAY ICIC0DC0099 835029550625 20/06/2025 10:37:25 AM 3,510.00 3,510.00 \uf19c St Bank 44 38316797",
+    "_raw_backward": "24466220 20/06/2025 03:51:41 PM 4,000.00 4,000.00 \uf19c St Bank 43 3831679788 0 5212528497 73 ICICI Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Bank of India",
+    "txn_date": "21/06/2025",
+    "txn_amount": "5,000.00",
+    "disputed_amount": "4,575.64",
+    "_raw_forward": "4347101100013 39 BKID0004347 474980225301 21/06/2025 10:08:25 AM 5,000.00 4,575.64 \uf19c St Bank 45 3831",
+    "_raw_backward": "50625 20/06/2025 10:37:25 AM 3,510.00 3,510.00 \uf19c St Bank 44 3831679788 0 5212528497 73 Bank of India"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Yes Bank",
+    "txn_date": "17/06/2025",
+    "txn_amount": "15.00",
+    "disputed_amount": "15.00",
+    "_raw_forward": "0014250000000 51 YESB0PTMUPI 258663325599 17/06/2025 02:35:09 PM 815.00 815.00 \uf19c St Bank 46 91802011",
+    "_raw_backward": "4980225301 21/06/2025 10:08:25 AM 5,000.00 4,575.64 \uf19c St Bank 45 3831679788 0 5212528497 73 Yes Bank"
+  },
+  {
+    "layer": 5,
+    "to_bank": "Google Pay",
+    "txn_date": "18/06/2025",
+    "txn_amount": "9,240.00",
+    "disputed_amount": "9,240.00",
+    "_raw_forward": "9180201108720 63 463085241110 18/06/2025 04:33:47 PM 9,240.00 9,240.00 \uf19c Ax 47 0014250000 00051 2586",
+    "_raw_backward": "63325599 17/06/2025 02:35:09 PM 815.00 815.00 \uf19c St Bank 46 9180201108 72063 4630852411 10 Google Pay"
+  },
+  {
+    "layer": 5,
+    "to_bank": "Paytm",
+    "txn_date": "17/06/2025",
+    "txn_amount": "15.00",
+    "disputed_amount": "15.00",
+    "_raw_forward": "0014250000000 51 258663325599 17/06/2025 02:35:09 PM 815.00 815.00 \uf19c Ye 48 0014250000 00051 83425811",
+    "_raw_backward": "3 463085241110 18/06/2025 04:33:47 PM 9,240.00 9,240.00 \uf19c Ax 47 0014250000 00051 2586633255 99 Paytm"
+  },
+  {
+    "layer": 5,
+    "to_bank": "Paytm",
+    "txn_date": "17/06/2025",
+    "txn_amount": "2,549.00",
+    "disputed_amount": "2,549.00",
+    "_raw_forward": "0014250000000 51 834258111255 17/06/2025 11:51:11 AM 2,549.00 2,549.00 \uf19c Ye 49 0014250000 00051 3634",
+    "_raw_backward": "00 51 258663325599 17/06/2025 02:35:09 PM 815.00 815.00 \uf19c Ye 48 0014250000 00051 8342581112 55 Paytm"
+  },
+  {
+    "layer": 5,
+    "to_bank": "Paytm",
+    "txn_date": "18/06/2025",
+    "txn_amount": "1,458.00",
+    "disputed_amount": "1,458.00",
+    "_raw_forward": "0014250000000 51 363461157129 18/06/2025 11:22:23 AM 1,458.00 1,458.00 \uf19c Ye 50 6039634218 4 64402384",
+    "_raw_backward": "1 834258111255 17/06/2025 11:51:11 AM 2,549.00 2,549.00 \uf19c Ye 49 0014250000 00051 3634611571 29 Paytm"
+  },
+  {
+    "layer": 5,
+    "to_bank": "Bank of Maharashtra",
+    "txn_date": "18/06/2025",
+    "txn_amount": "50,000.00",
+    "disputed_amount": "16,000.00",
+    "_raw_forward": "60519636712 MAHB0002001 24743490 18/06/2025 06:07:41 PM 50,000.00 16,000.00 Intra Trans fer \uf19c Ba Mah",
+    "_raw_backward": "7129 18/06/2025 11:22:23 AM 1,458.00 1,458.00 \uf19c Ye 50 6039634218 4 6440238478 94 Bank of Maharashtra"
+  },
+  {
+    "layer": 6,
+    "to_bank": "State Bank of India",
+    "txn_date": "19/06/2025",
+    "txn_amount": "1,47,379.00",
+    "disputed_amount": "9,240.00",
+    "_raw_forward": "0000003192310 3101 sbin0000162 AXNGG17097295727 19/06/2025 02:01:00 AM 1,47,379.00 9,240.00 new Merc",
+    "_raw_backward": " 50,000.00 16,000.00 Intra Trans fer \uf19c Ba Maha 51 9180201108 72063 4630852411 10 State Bank of India"
+  },
+  {
+    "layer": 5,
+    "to_bank": "Yes Bank",
+    "txn_date": "20/06/2025",
+    "txn_amount": "90.00",
+    "disputed_amount": "90.00",
+    "_raw_forward": "0022611000000 25 YESB0YBLUPI 553768436897 20/06/2025 04:57:47 PM 890.00 890.00 UPI:DR:P 2M:N:MO BIN ",
+    "_raw_backward": "entAm ount_Provi ded Settle mentRRN _Given_N EFT \uf19c G Pay 52 0293201700 105918 7601244662 20 Yes Bank"
+  },
+  {
+    "layer": 5,
+    "to_bank": "Bank of Maharashtra",
+    "txn_date": "21/06/2025",
+    "txn_amount": "99.00",
+    "disputed_amount": "99.00",
+    "_raw_forward": "60534084590 mahb0001306 553884285969 21/06/2025 10:23:32 PM 699.00 699.00 UPI:DR:P 2A:N:MOB IN \uf19c Pu ",
+    "_raw_backward": " BIN \uf19c Pu Natio (inclu Orien of Co and U Bank 53 0293201700 105918 7601244662 20 Bank of Maharashtra"
+  },
+  {
+    "layer": 5,
+    "to_bank": "Union Bank of India",
+    "txn_date": "24/06/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "5496020100134 82 UBIN0554961 517512500613 24/06/2025 01:07:41 PM 500.00 500.00 UPI:DR:P 2V:N:MOB IN ",
+    "_raw_backward": "B IN \uf19c Pu Natio (inclu Orien of Co and U Bank 54 0293201700 105918 7601244662 20 Union Bank of India"
+  },
+  {
+    "layer": 5,
+    "to_bank": "Axis Bank",
+    "txn_date": "24/06/2025",
+    "txn_amount": "1,000.00",
+    "disputed_amount": "52.99",
+    "_raw_forward": "9170100542268 12 UTIB0000213 517513606270 24/06/2025 02:46:08 PM 1,000.00 452.99 UPI:DR:P 2V:N:MOB I",
+    "_raw_backward": ":P 2V:N:MOB IN \uf19c Pu Natio (inclu Orien of Co and U Bank 55 0293201700 105918 7601244662 20 Axis Bank"
+  },
+  {
+    "layer": 5,
+    "to_bank": "State Bank of India",
+    "txn_date": "20/06/2025",
+    "txn_amount": "1,500.00",
+    "disputed_amount": "1,427.37",
+    "_raw_forward": "0000003831679 7880 SBIN0005523 517149540138 20/06/2025 03:55:24 PM 1,500.00 1,427.37 UPI:DR:P 2V:N:M",
+    "_raw_backward": "B IN \uf19c Pu Natio (inclu Orien of Co and U Bank 56 0293201700 105918 7601244662 20 State Bank of India"
+  },
+  {
+    "layer": 6,
+    "to_bank": "PhonePe",
+    "txn_date": "20/06/2025",
+    "txn_amount": "90.00",
+    "disputed_amount": "90.00",
+    "_raw_forward": "0022611000000 25 553768436897 20/06/2025 04:57:47 PM 890.00 890.00 UPI:DR:P 2M:N:MO BIN \uf19c Ye 58 0108",
+    "_raw_backward": ":DR:P 2V:N:MOB IN \uf19c Pu Natio (inclu Orien of Co and U Bank 57 0022611000 00025 5537684368 97 PhonePe"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Yes Bank",
+    "txn_date": "17/05/2025",
+    "txn_amount": "82.00",
+    "disputed_amount": "65.56",
+    "_raw_forward": "0022611000000 25 YESB0YBLUPI 763106671510 17/05/2025 05:00:57 PM 582.00 165.56 UPI:DR:P 2M:N:MO BIN ",
+    "_raw_backward": "2025 04:57:47 PM 890.00 890.00 UPI:DR:P 2M:N:MO BIN \uf19c Ye 58 0108000102 437420 7945778728 19 Yes Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Yes Bank",
+    "txn_date": "19/05/2025",
+    "txn_amount": "50.00",
+    "disputed_amount": "50.00",
+    "_raw_forward": "0022611000000 25 YESB0YBLUPI 211706355292 19/05/2025 12:21:05 PM 850.00 850.00 UPI:DR:P 2M:N:MO BIN ",
+    "_raw_backward": "R:P 2M:N:MO BIN \uf19c Pu Natio (inclu Orien of Co and U Bank 59 0108000102 437420 7945778728 19 Yes Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Fino Payments Bank",
+    "txn_date": "17/05/2025",
+    "txn_amount": "1,870.00",
+    "disputed_amount": "1,870.00",
+    "_raw_forward": "20355329498 FINO0000001 093169829732 17/05/2025 07:01:12 PM 1,870.00 1,870.00 UPI:DR:P 2V:N:MOB IN \uf19c",
+    "_raw_backward": "O BIN \uf19c Pu Natio (inclu Orien of Co and U Bank 60 0108000102 437420 7945778728 19 Fino Payments Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "IDBI Bank",
+    "txn_date": "20/05/2025",
+    "txn_amount": "2,300.00",
+    "disputed_amount": "13.70",
+    "_raw_forward": "1836104000039 376 IBKL0001836 958054535255 20/05/2025 06:56:33 PM 2,300.00 713.70 UPI:DR:P 2V:N:MOB ",
+    "_raw_backward": ":P 2V:N:MOB IN \uf19c Pu Natio (inclu Orien of Co and U Bank 61 0108000102 437420 7945778728 19 IDBI Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "State Bank of India",
+    "txn_date": "18/05/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "0000004146704 1214 SBIN0006020 109067478868 18/05/2025 10:09:37 PM 500.00 500.00 UPI:DR:P 2V:N:MOB I",
+    "_raw_backward": "B IN \uf19c Pu Natio (inclu Orien of Co and U Bank 62 0108000102 437420 7945778728 19 State Bank of India"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Indian Bank",
+    "txn_date": "19/05/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "50489613065 IDIB000T578 148377156761 19/05/2025 11:50:58 AM 700.00 700.00 UPI:DR:P 2V:N:MOB IN \uf19c Pu ",
+    "_raw_backward": " 2V:N:MOB IN \uf19c Pu Natio (inclu Orien of Co and U Bank 63 0108000102 437420 7945778728 19 Indian Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "HDFC Bank",
+    "txn_date": "17/05/2025",
+    "txn_amount": "1,000.00",
+    "disputed_amount": "1,000.00",
+    "_raw_forward": "5010080901499 7 HDFC0004110 144252587594 17/05/2025 11:11:50 PM 1,000.00 1,000.00 UPI:DR:P 2V:N:MOB ",
+    "_raw_backward": ":P 2V:N:MOB IN \uf19c Pu Natio (inclu Orien of Co and U Bank 64 0108000102 437420 7945778728 19 HDFC Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Central Bank of India",
+    "txn_date": "17/05/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "0000000351158 3263 CBIN0281405 494833077319 17/05/2025 11:18:37 PM 500.00 500.00 UPI:DR:P 2V:N:MOB I",
+    "_raw_backward": "IN \uf19c Pu Natio (inclu Orien of Co and U Bank 65 0108000102 437420 7945778728 19 Central Bank of India"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Canara Bank",
+    "txn_date": "20/05/2025",
+    "txn_amount": "30.00",
+    "disputed_amount": "30.00",
+    "_raw_forward": "110210301603 CNRB0019192 427502632494 20/05/2025 11:05:27 AM 830.00 830.00 UPI:DR:P 2M:N:MO BIN \uf19c Pu",
+    "_raw_backward": " 2V:N:MOB IN \uf19c Pu Natio (inclu Orien of Co and U Bank 66 0108000102 437420 7945778728 19 Canara Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Airtel Payments Bank",
+    "txn_date": "18/05/2025",
+    "txn_amount": "1,000.00",
+    "disputed_amount": "1,000.00",
+    "_raw_forward": "9266334738 AIRP0000001 524039918550 18/05/2025 10:56:14 AM 1,000.00 1,000.00 UPI:DR:P 2V:N:MOB IN \uf19c ",
+    "_raw_backward": "BIN \uf19c Pu Natio (inclu Orien of Co and U Bank 67 0108000102 437420 7945778728 19 Airtel Payments Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Bank of Maharashtra",
+    "txn_date": "29/04/2025",
+    "txn_amount": "99,999.00",
+    "disputed_amount": "99,999.00",
+    "_raw_forward": "60407797256 MAHB0000001 139236101391 29/04/2025 12:00:00 AM 99,999.00 99,999.00 UPI/13923 6101391/ D",
+    "_raw_backward": "f Co and U Bank 68 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 1392361013 91 Bank of Maharashtra"
+  },
+  {
+    "layer": 3,
+    "to_bank": "PhonePe",
+    "txn_date": "19/05/2025",
+    "txn_amount": "50.00",
+    "disputed_amount": "50.00",
+    "_raw_forward": "0022611000000 25 211706355292 19/05/2025 12:21:05 PM 850.00 850.00 UPI:DR:P 2M:N:MO BIN \uf19c Ye 70 0022",
+    "_raw_backward": "00 UPI/13923 6101391/ DR/Bank/I NDB/6040 7797256 \uf19c In Bank 69 0022611000 00025 2117063552 92 PhonePe"
+  },
+  {
+    "layer": 3,
+    "to_bank": "PhonePe",
+    "txn_date": "17/05/2025",
+    "txn_amount": "82.00",
+    "disputed_amount": "65.56",
+    "_raw_forward": "0022611000000 25 763106671510 17/05/2025 05:00:57 PM 582.00 165.56 UPI:DR:P 2M:N:MO BIN \uf19c Ye 71 9266",
+    "_raw_backward": "5/2025 12:21:05 PM 850.00 850.00 UPI:DR:P 2M:N:MO BIN \uf19c Ye 70 0022611000 00025 7631066715 10 PhonePe"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Canara Bank",
+    "txn_date": "31/05/2025",
+    "txn_amount": "1,600.00",
+    "disputed_amount": "1,000.00",
+    "_raw_forward": "110042032744 CNRB0000033 404121232409 31/05/2025 10:31:00 AM 1,600.00 1,000.00 \uf19c Ai Paym Bank 72 917",
+    "_raw_backward": "/05/2025 05:00:57 PM 582.00 165.56 UPI:DR:P 2M:N:MO BIN \uf19c Ye 71 9266334738 5240399185 50 Canara Bank"
+  },
+  {
+    "layer": 6,
+    "to_bank": "State Bank of India",
+    "txn_date": "24/06/2025",
+    "txn_amount": "1,000.00",
+    "disputed_amount": "52.99",
+    "_raw_forward": "0000004172263 8584 SBIN0002074 554172674761 24/06/2025 02:51:00 PM 1,000.00 452.99 gavishek7 50-2@ok",
+    "_raw_backward": "5 10:31:00 AM 1,600.00 1,000.00 \uf19c Ai Paym Bank 72 9170100542 26812 5175136062 70 State Bank of India"
+  },
+  {
+    "layer": 3,
+    "to_bank": "State Bank of India",
+    "txn_date": "22/05/2025",
+    "txn_amount": "9,000.00",
+    "disputed_amount": "30.00",
+    "_raw_forward": "0000003755595 8730 SBIN0016238 172192312325 22/05/2025 01:46:06 PM 9,000.00 830.00 UPI/DR/17 2192312",
+    "_raw_backward": "0 PM 1,000.00 452.99 gavishek7 50-2@okic ici \uf19c Ax 73 1102103016 03 4275026324 94 State Bank of India"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Kotak Mahindra Bank",
+    "txn_date": "20/05/2025",
+    "txn_amount": "50.00",
+    "disputed_amount": "50.00",
+    "_raw_forward": "4346517406 KKBK0000199 YESPH51401705542 20/05/2025 05:29:00 AM 850.00 850.00 Merchant Name: SU RENDE",
+    "_raw_backward": "/05/20 25 13:46:0 6 \uf19c Ca Bank (inclu Synd Bank 74 0022611000 00025 2117063552 92 Kotak Mahindra Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Canara Bank",
+    "txn_date": "31/05/2025",
+    "txn_amount": "1,600.00",
+    "disputed_amount": "50.00",
+    "_raw_forward": "110042032744 CNRB0000033 404121232409 31/05/2025 10:31:03 AM 1,600.00 650.00 \uf19c Ai Paym Bank 76 20355",
+    "_raw_backward": "51912205 86627948 424, TXS CAN2505 19122043 95937707 92 \uf19c Ph 75 9266334738 5240399185 50 Canara Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Airtel Payments Bank",
+    "txn_date": "18/05/2025",
+    "txn_amount": "9,800.00",
+    "disputed_amount": "1,781.32",
+    "_raw_forward": "1000955658 AIRP0000001 921858860497 18/05/2025 01:34:50 PM 9,800.00 1,781.32 Statement Ending Bal an",
+    "_raw_backward": "5/2025 10:31:03 AM 1,600.00 650.00 \uf19c Ai Paym Bank 76 2035532949 8 0931698297 32 Airtel Payments Bank"
+  },
+  {
+    "layer": 5,
+    "to_bank": "PINE LABS",
+    "txn_date": "17/06/2025",
+    "txn_amount": "25.00",
+    "disputed_amount": "25.00",
+    "_raw_forward": "0103SL00IPAY 685559279819 17/06/2025 12:23:00 PM 825.00 825.00 pinelabs.1 950087@i cici \uf19c IC Bank 78",
+    "_raw_backward": "0 1,781.32 Statement Ending Bal ance =13. 43 \uf19c Fi Paym Bank 77 0103SL00IP AY 6855592798 19 PINE LABS"
+  },
+  {
+    "layer": 2,
+    "to_bank": "IndusInd Bank",
+    "txn_date": "13/06/2025",
+    "txn_amount": "32,100.00",
+    "disputed_amount": "9,100.00",
+    "_raw_forward": "159963813234 INDB0001771 516407672101 13/06/2025 07:48:00 AM 32,100.00 9,100.00 GADIPALL Y \uf19c Ax 79 6",
+    "_raw_backward": " PM 825.00 825.00 pinelabs.1 950087@i cici \uf19c IC Bank 78 9240200602 38677 5164052192 13 IndusInd Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Canara Bank",
+    "txn_date": "29/04/2025",
+    "txn_amount": "3,10,000.00",
+    "disputed_amount": "99,985.14",
+    "_raw_forward": "7586231000163 6 CNRB0001420 MAHBN72025042911482019 29/04/2025 06:18:53 AM 3,10,000.00 99,985.14 NEFT",
+    "_raw_backward": " 13/06/2025 07:48:00 AM 32,100.00 9,100.00 GADIPALL Y \uf19c Ax 79 6040779725 6 1392361013 91 Canara Bank"
+  },
+  {
+    "layer": 6,
+    "to_bank": "State Bank of India",
+    "txn_date": "18/06/2025",
+    "txn_amount": "28,300.00",
+    "disputed_amount": "16,000.00",
+    "_raw_forward": "11719988640 SBIN0007123 MAHBN72025061816220358 18/06/2025 06:09:46 PM 28,300.00 16,000.00 NEFT RT GS",
+    "_raw_backward": ",10,000.00 99,985.14 NEFT RT GS Transa ctions \uf19c Ba Maha 80 6051963671 2 24743490 State Bank of India"
+  },
+  {
+    "layer": 3,
+    "to_bank": "State Bank of India",
+    "txn_date": "20/05/2025",
+    "txn_amount": "85.00",
+    "disputed_amount": "05.60",
+    "_raw_forward": "0000003289577 7047 SBIN0012572 804483505779 20/05/2025 12:00:00 AM 985.00 505.60 UPI/80448 3505779/ ",
+    "_raw_backward": " 16,000.00 NEFT RT GS Transa ctions \uf19c Ba Maha 81 1836104000 039376 9580545352 55 State Bank of India"
+  },
+  {
+    "layer": 5,
+    "to_bank": "PINE LABS",
+    "txn_date": "20/06/2025",
+    "txn_amount": "3,510.00",
+    "disputed_amount": "3,510.00",
+    "_raw_forward": "0103SL00IPAY 835029550625 20/06/2025 12:25:00 PM 3,510.00 3,510.00 pinelabs.1 950087@i cici \uf19c IC Ban",
+    "_raw_backward": "0:00 AM 985.00 505.60 UPI/80448 3505779/ ASHISH K UMAR \uf19c ID 82 0103SL00IP AY 8350295506 25 PINE LABS"
+  },
+  {
+    "layer": 6,
+    "to_bank": "Bank of India",
+    "txn_date": "21/06/2025",
+    "txn_amount": "5,000.00",
+    "disputed_amount": "1,427.37",
+    "_raw_forward": "4347101100013 39 BKID0004347 474980225301 21/06/2025 10:08:25 AM 5,000.00 1,427.37 \uf19c St Bank 84 1100",
+    "_raw_backward": " PM 3,510.00 3,510.00 pinelabs.1 950087@i cici \uf19c IC Bank 83 3831679788 0 5171495401 38 Bank of India"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Canara Bank",
+    "txn_date": "27/06/2025",
+    "txn_amount": "7,785.00",
+    "disputed_amount": "19.49",
+    "_raw_forward": "110042301785 CNRB0000033 095659599312 27/06/2025 03:47:27 PM 7,785.00 19.49 UPI/DR/09 56595993 12/SA",
+    "_raw_backward": "225301 21/06/2025 10:08:25 AM 5,000.00 1,427.37 \uf19c St Bank 84 1100420327 44 4041212324 09 Canara Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "HDFC Bank",
+    "txn_date": "02/04/2025",
+    "txn_amount": "50,000.00",
+    "disputed_amount": "50,000.00",
+    "_raw_forward": "1343193001325 1 HDFC0001343 880984885538 02/04/2025 12:00:00 AM 50,000.00 50,000.00 \uf19c In Bank 86 434",
+    "_raw_backward": " Ca Bank (inclu Synd Bank 85 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 8809848855 38 HDFC Bank"
+  },
+  {
+    "layer": 7,
+    "to_bank": "ICICI Bank",
+    "txn_date": "23/06/2025",
+    "txn_amount": "1,890.00",
+    "disputed_amount": "1,890.00",
+    "_raw_forward": "0103SL00IPAY ICIC0DC0099 554092627338 23/06/2025 07:06:21 AM 1,890.00 1,890.00 Money Tra nsfer Thro ",
+    "_raw_backward": "38 02/04/2025 12:00:00 AM 50,000.00 50,000.00 \uf19c In Bank 86 4347101100 01339 4749802253 01 ICICI Bank"
+  },
+  {
+    "layer": 7,
+    "to_bank": "ICICI Bank",
+    "txn_date": "23/06/2025",
+    "txn_amount": "1,782.90",
+    "disputed_amount": "1,782.90",
+    "_raw_forward": "0103SL00IPAY ICIC0DC0099 554048705304 23/06/2025 05:06:43 AM 1,782.90 1,782.90 Money Tra nsfer Thro ",
+    "_raw_backward": "90.00 1,890.00 Money Tra nsfer Thro ugh UPI. \uf19c Ba India 87 4347101100 01339 4749802253 01 ICICI Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Indian Bank",
+    "txn_date": "04/07/2025",
+    "txn_amount": "15,000.00",
+    "disputed_amount": "10,000.00",
+    "_raw_forward": "50286047382 IDIB000P529 287656731900 04/07/2025 12:42:00 PM 15,000.00 10,000.00 UPI-MR S ALIM-964 31",
+    "_raw_backward": "82.90 1,782.90 Money Tra nsfer Thro ugh UPI. \uf19c Ba India 88 1343193001 3251 8809848855 38 Indian Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "State Bank of India",
+    "txn_date": "09/07/2025",
+    "txn_amount": "40,000.00",
+    "disputed_amount": "40,000.00",
+    "_raw_forward": "0000003790505 7219 SBIN0001785 687526882204 09/07/2025 12:41:00 PM 40,000.00 40,000.00 UPI-RIZW AN A",
+    "_raw_backward": "@ PTYES-ID IB000P52 9-2876567 31900-NA \uf19c H Bank 89 1343193001 3251 8809848855 38 State Bank of India"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Bank of Maharashtra",
+    "txn_date": "15/03/2025",
+    "txn_amount": "11,111.00",
+    "disputed_amount": "11,111.00",
+    "_raw_forward": "60446069934 MAHB0000001 786247034398 15/03/2025 12:00:00 AM 11,111.00 11,111.00 UPI/78624 7034398/ D",
+    "_raw_backward": "AYTM U \uf19c H Bank 90 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 7862470343 98 Bank of Maharashtra"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Kotak Mahindra Bank",
+    "txn_date": "24/02/2025",
+    "txn_amount": "85,000.00",
+    "disputed_amount": "85,000.00",
+    "_raw_forward": "1349570179 KKBK0000001 782052499431 24/02/2025 12:00:00 AM 85,000.00 85,000.00 UPI/78205 2499431/ DR",
+    "_raw_backward": "yment \uf19c In Bank 91 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 7820524994 31 Kotak Mahindra Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Airtel Payments Bank",
+    "txn_date": "05/07/2025",
+    "txn_amount": "5,000.00",
+    "disputed_amount": "5,000.00",
+    "_raw_forward": "8810357517 AIRP0000001 287675959842 05/07/2025 12:32:00 PM 5,000.00 5,000.00 AIRP0000 001/Tinku Kuma",
+    "_raw_backward": "1/ DR/Bank/ KKBK/134 9570179/ Payment f \uf19c In Bank 92 5028604738 2 2876567319 00 Airtel Payments Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "State Bank of India",
+    "txn_date": "15/03/2025",
+    "txn_amount": "25,000.00",
+    "disputed_amount": "11,111.00",
+    "_raw_forward": "61042261288 SBIN0031239 507404018522 15/03/2025 04:41:25 AM 25,000.00 11,111.00 IMPS Out wards \uf19c Ba ",
+    "_raw_backward": "ATM SE RVICE BR ANCH 0 \uf19c In Bank (inclu Allah Bank 93 6044606993 4 7862470343 98 State Bank of India"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Axis Bank",
+    "txn_date": "20/02/2025",
+    "txn_amount": "50,000.00",
+    "disputed_amount": "50,000.00",
+    "_raw_forward": "9180201108720 63 UTIB0000553 728339653383 20/02/2025 12:00:00 AM 50,000.00 50,000.00 UPI/72833 96533",
+    "_raw_backward": " IMPS Out wards \uf19c Ba Maha 94 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 7283396533 83 Axis Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Google Pay",
+    "txn_date": "20/02/2025",
+    "txn_amount": "50,000.00",
+    "disputed_amount": "50,000.00",
+    "_raw_forward": "9180201108720 63 UTIB0000553 728339653383 20/02/2025 12:00:00 AM 50,000.00 50,000.00 UPI/72833 96533",
+    "_raw_backward": "9653383/ DR/Ghan/ UTIB/4873 4@okbiza xis/Paym \uf19c In Bank 95 9180201108 72063 7283396533 83 Google Pay"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Bank Ltd.",
+    "txn_date": "02/08/2025",
+    "txn_amount": "50.00",
+    "disputed_amount": "50.00",
+    "_raw_forward": "0107122000000 68 UPCB00RAMPR 521469701748 02/08/2025 10:26:52 AM 850.00 850.00 \uf19c St Bank 97 37905057",
+    "_raw_backward": " UTIB/4873 4@okbiza xis/Paym \uf19c Ax 96 3790505721 9 6875268822 04 Uttar Pradesh Co-operative Bank Ltd."
+  },
+  {
+    "layer": 3,
+    "to_bank": "Yes Bank",
+    "txn_date": "01/08/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "0022611000000 25 YESB0YBLUPI 557958844334 01/08/2025 06:38:18 PM 500.00 500.00 \uf19c St Bank 98 37905057",
+    "_raw_backward": "R 521469701748 02/08/2025 10:26:52 AM 850.00 850.00 \uf19c St Bank 97 3790505721 9 6875268822 04 Yes Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Others",
+    "txn_date": "03/08/2025",
+    "txn_amount": "6,000.00",
+    "disputed_amount": "6,000.00",
+    "_raw_forward": "100038288418 ESFB0001001 457568329791 03/08/2025 11:29:32 PM 6,000.00 6,000.00 \uf19c St Bank 99 37905057",
+    "_raw_backward": "UPI 557958844334 01/08/2025 06:38:18 PM 500.00 500.00 \uf19c St Bank 98 3790505721 9 6875268822 04 Others"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Date 13/09/2025",
+    "txn_date": "03/08/2025",
+    "txn_amount": "1,100.00",
+    "disputed_amount": "1,100.00",
+    "_raw_forward": "5010078025510 1 HDFC0000808 558181274946 03/08/2025 11:56:32 AM 1,100.00 1,100.00 \uf19c St Bank 100 3790",
+    "_raw_backward": "St Bank 99 3790505721 9 6875268822 04 HDFC Bank Reassign Back To State Bank of India Date 13/09/2025"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Date 13/09/2025",
+    "txn_date": "03/08/2025",
+    "txn_amount": "1,100.00",
+    "disputed_amount": "1,100.00",
+    "_raw_forward": "5010078025510 1 HDFC0000808 558165358625 03/08/2025 11:57:00 AM 1,100.00 1,100.00 \uf19c St Bank 101 3790",
+    "_raw_backward": "t Bank 100 3790505721 9 6875268822 04 HDFC Bank Reassign Back To State Bank of India Date 13/09/2025"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Punjab National Bank",
+    "txn_date": "02/08/2025",
+    "txn_amount": "5,000.00",
+    "disputed_amount": "5,000.00",
+    "_raw_forward": "7328001700079 932 PUNB0732800 502225492385 02/08/2025 08:52:11 AM 5,000.00 5,000.00 \uf19c St Bank 102 37",
+    "_raw_backward": "/08/2025 11:57:00 AM 1,100.00 1,100.00 \uf19c St Bank 101 3790505721 9 6875268822 04 Punjab National Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Punjab National Bank",
+    "txn_date": "01/08/2025",
+    "txn_amount": "4,000.00",
+    "disputed_amount": "4,000.00",
+    "_raw_forward": "7328000100089 947 PUNB0732800 557970250267 01/08/2025 07:27:36 PM 4,000.00 4,000.00 \uf19c St Bank 103 37",
+    "_raw_backward": "/08/2025 08:52:11 AM 5,000.00 5,000.00 \uf19c St Bank 102 3790505721 9 6875268822 04 Punjab National Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Punjab National Bank",
+    "txn_date": "02/08/2025",
+    "txn_amount": "2,000.00",
+    "disputed_amount": "2,000.00",
+    "_raw_forward": "7769000100034 144 PUNB0776900 137778227137 02/08/2025 04:25:13 PM 2,000.00 2,000.00 \uf19c St Bank 104 37",
+    "_raw_backward": "/08/2025 07:27:36 PM 4,000.00 4,000.00 \uf19c St Bank 103 3790505721 9 6875268822 04 Punjab National Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "HDFC Bank",
+    "txn_date": "03/08/2025",
+    "txn_amount": "1,100.00",
+    "disputed_amount": "1,100.00",
+    "_raw_forward": "5020009199206 2 HDFC0004720 558150567890 03/08/2025 11:57:30 AM 1,100.00 1,100.00 \uf19c St Bank 105 3790",
+    "_raw_backward": "78227137 02/08/2025 04:25:13 PM 2,000.00 2,000.00 \uf19c St Bank 104 3790505721 9 6875268822 04 HDFC Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Kotak Mahindra Bank",
+    "txn_date": "06/08/2025",
+    "txn_amount": "10,000.00",
+    "disputed_amount": "8,231.73",
+    "_raw_forward": "8546845246 KKBK0005042 558489444064 06/08/2025 08:51:26 AM 10,000.00 8,231.73 \uf19c St Bank 106 37905057",
+    "_raw_backward": "3/08/2025 11:57:30 AM 1,100.00 1,100.00 \uf19c St Bank 105 3790505721 9 6875268822 04 Kotak Mahindra Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "State Bank of India",
+    "txn_date": "03/08/2025",
+    "txn_amount": "2,000.00",
+    "disputed_amount": "2,000.00",
+    "_raw_forward": "0000004358638 0799 SBIN0012516 521535173661 03/08/2025 08:01:51 AM 2,000.00 2,000.00 \uf19c St Bank 107 0",
+    "_raw_backward": "/08/2025 08:51:26 AM 10,000.00 8,231.73 \uf19c St Bank 106 3790505721 9 6875268822 04 State Bank of India"
+  },
+  {
+    "layer": 8,
+    "to_bank": "AbhiBus",
+    "txn_date": "23/06/2025",
+    "txn_amount": "1,782.90",
+    "disputed_amount": "1,782.90",
+    "_raw_forward": "0103SL00IPAY 554048705304 23/06/2025 12:56:00 PM 1,782.90 1,782.90 ixigo.abhib us@icici \uf19c IC Bank 10",
+    "_raw_backward": "61 03/08/2025 08:01:51 AM 2,000.00 2,000.00 \uf19c St Bank 107 0103SL00IP AY 5540487053 04 Others AbhiBus"
+  },
+  {
+    "layer": 4,
+    "to_bank": "PhonePe",
+    "txn_date": "01/08/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "0022611000000 25 557958844334 01/08/2025 06:38:18 PM 500.00 500.00 \uf19c Ye 109 0103SL00IP AY 5540926273",
+    "_raw_backward": "56:00 PM 1,782.90 1,782.90 ixigo.abhib us@icici \uf19c IC Bank 108 0022611000 00025 5579588443 34 PhonePe"
+  },
+  {
+    "layer": 8,
+    "to_bank": "AbhiBus",
+    "txn_date": "23/06/2025",
+    "txn_amount": "1,890.00",
+    "disputed_amount": "1,890.00",
+    "_raw_forward": "0103SL00IPAY 554092627338 23/06/2025 12:58:00 PM 1,890.00 1,890.00 ixigo.abhib us@icici \uf19c IC Bank 11",
+    "_raw_backward": "57958844334 01/08/2025 06:38:18 PM 500.00 500.00 \uf19c Ye 109 0103SL00IP AY 5540926273 38 Others AbhiBus"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Ltd",
+    "txn_date": "21/02/2025",
+    "txn_amount": "52,000.00",
+    "disputed_amount": "50,000.00",
+    "_raw_forward": "1102110120069 249 ujvn0004468 505201380043 21/02/2025 01:57:00 AM 52,000.00 50,000.00 new Merc hant ",
+    "_raw_backward": ".00 ixigo.abhib us@icici \uf19c IC Bank 110 9180201108 72063 7283396533 83 Ujjivan Small Finance Bank Ltd"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Bank of Baroda",
+    "txn_date": "05/07/2025",
+    "txn_amount": "4,000.00",
+    "disputed_amount": "4,000.00",
+    "_raw_forward": "4524010000347 9 BARB0DWADEL 384636362748 05/07/2025 01:35:33 PM 4,000.00 4,000.00 \uf19c Ai Paym Bank 112",
+    "_raw_backward": "ettle mentRRN _Given. Tr ansaction t ype : IMP S \uf19c G Pay 111 8810357517 2876759598 42 Bank of Baroda"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Canara Bank",
+    "txn_date": "02/08/2025",
+    "txn_amount": "18,000.00",
+    "disputed_amount": "3,813.86",
+    "_raw_forward": "3679101001246 CNRB0000033 779884167294 02/08/2025 12:57:54 PM 18,000.00 3,813.86 UPI:DR:P 2V:N:MOB I",
+    "_raw_backward": "07/2025 01:35:33 PM 4,000.00 4,000.00 \uf19c Ai Paym Bank 112 7328001700 079932 5022254923 85 Canara Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Kotak Mahindra Bank",
+    "txn_date": "12/07/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "4050424878 kkbk0000640 687679665154 12/07/2025 06:02:27 PM 500.00 200.00 \uf19c Ai Paym Bank 114 88103575",
+    "_raw_backward": "V:N:MOB IN \uf19c Pu Natio (inclu Orien of Co and U Bank 113 8810357517 2876759598 42 Kotak Mahindra Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "State Bank of India",
+    "txn_date": "05/07/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "0000004413528 9263 SBIN0000069 687355484253 05/07/2025 02:29:28 PM 500.00 500.00 \uf19c Ai Paym Bank 115 ",
+    "_raw_backward": "12/07/2025 06:02:27 PM 500.00 200.00 \uf19c Ai Paym Bank 114 8810357517 2876759598 42 State Bank of India"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Yes Bank",
+    "txn_date": "06/08/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "89.29",
+    "_raw_forward": "0022611000000 25 YESB0YBLUPI 521820681692 06/08/2025 10:34:18 PM 500.00 189.29 UPI/PHON EPE/5218 206",
+    "_raw_backward": "7355484253 05/07/2025 02:29:28 PM 500.00 500.00 \uf19c Ai Paym Bank 115 8546845246 5584894440 64 Yes Bank"
+  },
+  {
+    "layer": 5,
+    "to_bank": "PhonePe",
+    "txn_date": "06/08/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "89.29",
+    "_raw_forward": "0022611000000 25 521820681692 06/08/2025 10:34:18 PM 500.00 189.29 UPI/PHON EPE/5218 20681692/ Your ",
+    "_raw_backward": "I/PHON EPE/5218 20681692/ Your walle t wil \uf19c Ko Mahi Bank 116 0022611000 00025 5218206816 92 PhonePe"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Axis Bank",
+    "txn_date": "25/04/2025",
+    "txn_amount": "1,000.00",
+    "disputed_amount": "1,000.00",
+    "_raw_forward": "9180201108720 63 UTIB0000553 511572431256 25/04/2025 10:54:16 PM 1,000.00 1,000.00 \uf19c St Bank 118 610",
+    "_raw_backward": "00 189.29 UPI/PHON EPE/5218 20681692/ Your walle t wil \uf19c Ye 117 6104226128 8 5074040185 22 Axis Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Axis Bank",
+    "txn_date": "26/04/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "9180201108720 63 UTIB0000553 511679012684 26/04/2025 05:13:03 PM 500.00 500.00 \uf19c St Bank 119 6104226",
+    "_raw_backward": "72431256 25/04/2025 10:54:16 PM 1,000.00 1,000.00 \uf19c St Bank 118 6104226128 8 5074040185 22 Axis Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Axis Bank",
+    "txn_date": "25/04/2025",
+    "txn_amount": "2,000.00",
+    "disputed_amount": "2,000.00",
+    "_raw_forward": "9180201108720 63 UTIB0000553 511566297319 25/04/2025 03:16:00 PM 2,000.00 2,000.00 \uf19c St Bank 120 610",
+    "_raw_backward": "511679012684 26/04/2025 05:13:03 PM 500.00 500.00 \uf19c St Bank 119 6104226128 8 5074040185 22 Axis Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Axis Bank",
+    "txn_date": "25/04/2025",
+    "txn_amount": "1,000.00",
+    "disputed_amount": "1,000.00",
+    "_raw_forward": "9180201108720 63 UTIB0000553 511563864785 25/04/2025 11:41:22 AM 1,000.00 1,000.00 \uf19c St Bank 121 610",
+    "_raw_backward": "66297319 25/04/2025 03:16:00 PM 2,000.00 2,000.00 \uf19c St Bank 120 6104226128 8 5074040185 22 Axis Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Date 13/09/2025",
+    "txn_date": "15/03/2025",
+    "txn_amount": "2,000.00",
+    "disputed_amount": "43.13",
+    "_raw_forward": "211074071 YESB0YESUPI 507430137588 15/03/2025 11:33:02 PM 2,000.00 643.13 \uf19c St Bank 122 6104226128 8",
+    "_raw_backward": "St Bank 121 6104226128 8 5074040185 22 Yes Bank Reassign Back To State Bank of India Date 13/09/2025"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Axis Bank",
+    "txn_date": "25/04/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "9180201108720 63 UTIB0000553 511567411094 25/04/2025 05:01:48 PM 800.00 800.00 \uf19c St Bank 123 1597808",
+    "_raw_backward": "7430137588 15/03/2025 11:33:02 PM 2,000.00 643.13 \uf19c St Bank 122 6104226128 8 5074040185 22 Axis Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "HDFC Bank",
+    "txn_date": "16/06/2025",
+    "txn_amount": "10,000.00",
+    "disputed_amount": "10,000.00",
+    "_raw_forward": "5010064520808 2 HDFC0008598 553365847843 16/06/2025 12:00:00 AM 10,000.00 10,000.00 UPI/55336 584784",
+    "_raw_backward": "11567411094 25/04/2025 05:01:48 PM 800.00 800.00 \uf19c St Bank 123 1597808219 36 5167091285 65 HDFC Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Federal Bank",
+    "txn_date": "17/06/2025",
+    "txn_amount": "18,000.00",
+    "disputed_amount": "12,000.00",
+    "_raw_forward": "1382020007013 0 FDRL0001382 516846463548 17/06/2025 12:00:00 AM 18,000.00 12,000.00 UPI/51684 646354",
+    "_raw_backward": "5336 5847843/ DR/VASS/ HDFC/i39 3@okhdfc bank \uf19c In Bank 124 1597808219 36 5167091285 65 Federal Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Federal Bank",
+    "txn_date": "17/06/2025",
+    "txn_amount": "2,000.00",
+    "disputed_amount": "2,000.00",
+    "_raw_forward": "1382020007013 0 FDRL0001382 516823964058 17/06/2025 12:00:00 AM 2,000.00 2,000.00 UPI/51682 3964058/",
+    "_raw_backward": "1684 6463548/ DR/KISH/ FDRL/n8g 7j97458@ fbpe \uf19c In Bank 125 1597808219 36 5167091285 65 Federal Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Jammu and Kashmir Bank",
+    "txn_date": "22/02/2025",
+    "txn_amount": "31,195.00",
+    "disputed_amount": "15,800.00",
+    "_raw_forward": "1009041300000 041 JAKA0AJMERR 505301189155 22/02/2025 12:00:00 AM 31,195.00 15,800.00 MB/IMPS/ 50530",
+    "_raw_backward": "DR/KISH/ FDRL/n8g 7j97458@ fbpe \uf19c In Bank 126 1102110120 069249 5052013800 43 Jammu and Kashmir Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Bandhan Bank",
+    "txn_date": "21/02/2025",
+    "txn_amount": "19,200.00",
+    "disputed_amount": "19,200.00",
+    "_raw_forward": "5020002297363 4 bdbl0001470 505224945340 21/02/2025 12:00:00 AM 19,200.00 19,200.00 UPI/DR/50 522494",
+    "_raw_backward": "55/GHA NSHYA/JA KA/XX090 4/IMPS \uf19c Uj Smal Finan Ltd 127 1102110120 069249 5052013800 43 Bandhan Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "ICICI Bank",
+    "txn_date": "21/02/2025",
+    "txn_amount": "15,000.00",
+    "disputed_amount": "15,000.00",
+    "_raw_forward": "777701196382 icic0000051 505266747114 21/02/2025 12:00:00 AM 15,000.00 15,000.00 UPI/DR/50 52667471 ",
+    "_raw_backward": "49453 40/. /BDB L/0022973 634/UPI \uf19c Uj Smal Finan Ltd 128 1102110120 069249 5052013800 43 ICICI Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Google Pay",
+    "txn_date": "25/04/2025",
+    "txn_amount": "2,000.00",
+    "disputed_amount": "2,000.00",
+    "_raw_forward": "9180201108720 63 511566297319 25/04/2025 03:16:00 PM 2,000.00 2,000.00 \uf19c Ax 130 9180201108 72063 511",
+    "_raw_backward": "14/DUMM Y NA/ICI C/7701196 382/UPI \uf19c Uj Smal Finan Ltd 129 9180201108 72063 5115662973 19 Google Pay"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Google Pay",
+    "txn_date": "25/04/2025",
+    "txn_amount": "1,000.00",
+    "disputed_amount": "1,000.00",
+    "_raw_forward": "9180201108720 63 511563864785 25/04/2025 11:41:22 AM 1,000.00 1,000.00 \uf19c Ax 131 9180201108 72063 511",
+    "_raw_backward": "66297319 25/04/2025 03:16:00 PM 2,000.00 2,000.00 \uf19c Ax 130 9180201108 72063 5115638647 85 Google Pay"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Google Pay",
+    "txn_date": "25/04/2025",
+    "txn_amount": "1,000.00",
+    "disputed_amount": "1,000.00",
+    "_raw_forward": "9180201108720 63 511572431256 25/04/2025 10:54:16 PM 1,000.00 1,000.00 \uf19c Ax 132 9180201108 72063 511",
+    "_raw_backward": "63864785 25/04/2025 11:41:22 AM 1,000.00 1,000.00 \uf19c Ax 131 9180201108 72063 5115724312 56 Google Pay"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Google Pay",
+    "txn_date": "26/04/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "9180201108720 63 511679012684 26/04/2025 05:13:03 PM 500.00 500.00 \uf19c Ax 133 9180201108 72063 5115674",
+    "_raw_backward": "72431256 25/04/2025 10:54:16 PM 1,000.00 1,000.00 \uf19c Ax 132 9180201108 72063 5116790126 84 Google Pay"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Google Pay",
+    "txn_date": "25/04/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "9180201108720 63 511567411094 25/04/2025 05:01:48 PM 800.00 800.00 \uf19c Ax 134 1382020007 0130 51684646",
+    "_raw_backward": "511679012684 26/04/2025 05:13:03 PM 500.00 500.00 \uf19c Ax 133 9180201108 72063 5115674110 94 Google Pay"
+  },
+  {
+    "layer": 4,
+    "to_bank": "PVT LTD",
+    "txn_date": "17/06/2025",
+    "txn_amount": "18,000.00",
+    "disputed_amount": "12,000.00",
+    "_raw_forward": "1382020007013 0 FDRL0001382 516846463548 17/06/2025 12:00:00 AM 18,000.00 12,000.00 UPI/51684 646354",
+    "_raw_backward": "/2025 05:01:48 PM 800.00 800.00 \uf19c Ax 134 1382020007 0130 5168464635 48 RESILIENT INNOVATIONS PVT LTD"
+  },
+  {
+    "layer": 4,
+    "to_bank": "PVT LTD",
+    "txn_date": "17/06/2025",
+    "txn_amount": "2,000.00",
+    "disputed_amount": "2,000.00",
+    "_raw_forward": "1382020007013 0 FDRL0001382 516823964058 17/06/2025 12:00:00 AM 2,000.00 2,000.00 UPI/51682 3964058/",
+    "_raw_backward": "SH/ FDRL/n8g 7j97458@ fbpe \uf19c Fe Bank 135 1382020007 0130 5168239640 58 RESILIENT INNOVATIONS PVT LTD"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Axis Bank",
+    "txn_date": "13/06/2025",
+    "txn_amount": "56,000.00",
+    "disputed_amount": "9,100.00",
+    "_raw_forward": "9230100479266 25 UTIB0004856 439803572343 13/06/2025 12:00:00 AM 56,000.00 9,100.00 UPI/43980 357234",
+    "_raw_backward": "I/51682 3964058/ DR/KISH/ FDRL/n8g 7j97458@ fbpe \uf19c Fe Bank 136 1599638132 34 5164076721 01 Axis Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Bank of Maharashtra",
+    "txn_date": "16/06/2025",
+    "txn_amount": "8,499.00",
+    "disputed_amount": "8,499.00",
+    "_raw_forward": "60518506863 MAHB0000775 686537479087 16/06/2025 12:00:00 PM 8,499.00 8,499.00 UPI-Mr NI LESH SE N-62",
+    "_raw_backward": "343/ DR/ABBA/ UTIB/anda nanava1 @ibl \uf19c In Bank 137 5010064520 8082 5533658478 43 Bank of Maharashtra"
+  },
+  {
+    "layer": 4,
+    "to_bank": "State Bank of India",
+    "txn_date": "16/06/2025",
+    "txn_amount": "6,400.00",
+    "disputed_amount": "93.05",
+    "_raw_forward": "0000003865147 2392 SBIN0004122 385301984826 16/06/2025 12:00:00 PM 6,400.00 793.05 UPI-SRIS HTI SHAR",
+    "_raw_backward": " 75-686537 479087-S ent using Paytm U \uf19c H Bank 138 5010064520 8082 5533658478 43 State Bank of India"
+  },
+  {
+    "layer": 5,
+    "to_bank": "IDBI Bank",
+    "txn_date": "25/04/2025",
+    "txn_amount": "1,90,058.00",
+    "disputed_amount": "1,000.00",
+    "_raw_forward": "1500102000005 081 ibkl0001500 511523866028 25/04/2025 11:48:00 PM 1,90,058.00 1,000.00 new Merc hant",
+    "_raw_backward": "i-SBIN0 004122-38 53019848 26-Sent fr om Paytm \uf19c H Bank 139 9180201108 72063 5115724312 56 IDBI Bank"
+  },
+  {
+    "layer": 5,
+    "to_bank": "DCB Bank",
+    "txn_date": "26/04/2025",
+    "txn_amount": "2,57,111.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "12611100011158 dcbl0000126 511617581488 26/04/2025 05:36:00 PM 2,57,111.00 500.00 new Merc hant IN F",
+    "_raw_backward": "entAm ount_Provi ded Settle mentRRN _Given_IM PS \uf19c G Pay 140 9180201108 72063 5116790126 84 DCB Bank"
+  },
+  {
+    "layer": 5,
+    "to_bank": "DCB Bank",
+    "txn_date": "25/04/2025",
+    "txn_amount": "4,54,149.40",
+    "disputed_amount": "2,000.00",
+    "_raw_forward": "12611100011158 dcbl0000126 511516969034 25/04/2025 04:26:00 PM 4,54,149.40 2,000.00 new Merc hant IN",
+    "_raw_backward": "entAm ount_Provi ded Settle mentRRN _Given_IM PS \uf19c G Pay 141 9180201108 72063 5115662973 19 DCB Bank"
+  },
+  {
+    "layer": 5,
+    "to_bank": "DCB Bank",
+    "txn_date": "25/04/2025",
+    "txn_amount": "4,54,149.40",
+    "disputed_amount": "1,000.00",
+    "_raw_forward": "12611100011158 dcbl0000126 ReferreMarks 25/04/2025 04:26:00 PM 4,54,149.40 1,000.00 new Merc hant IN",
+    "_raw_backward": "entAm ount_Provi ded Settle mentRRN _Given_IM PS \uf19c G Pay 142 9180201108 72063 5115638647 85 DCB Bank"
+  },
+  {
+    "layer": 5,
+    "to_bank": "DCB Bank",
+    "txn_date": "25/04/2025",
+    "txn_amount": "2,87,989.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "12611100011158 dcbl0000126 511521473733 25/04/2025 09:43:00 PM 2,87,989.00 800.00 new Merc hant IN F",
+    "_raw_backward": " can not be duplicat e. Transac tion Type : IMPS \uf19c G Pay 143 9180201108 72063 5115674110 94 DCB Bank"
+  },
+  {
+    "layer": 6,
+    "to_bank": "Merchant : Others",
+    "txn_date": "01/09/2025",
+    "txn_amount": "47,000.00",
+    "disputed_amount": "28,578.92",
+    "_raw_forward": "NA NA 01/09/2025 01:58:00 PM 47,000.00 28,578.92 The whole amount of INR 4700 0/- was pai d to merch",
+    "_raw_backward": "M PS \uf19c G Pay 144 211071614 2909241478 46 Others Galgotias University Uttar Pradesh Merchant : Others"
+  },
+  {
+    "layer": 5,
+    "to_bank": "PhonePe",
+    "txn_date": "24/02/2025",
+    "txn_amount": "5,000.00",
+    "disputed_amount": "5,000.00",
+    "_raw_forward": "0014250000000 51 YESB0MCHUPI 023116592675 24/02/2025 07:16:00 PM 5,000.00 5,000.00 UPI/DR/D 02311659",
+    "_raw_backward": "p aytmpaym ents.com we shall b e glad to a ssist you. \uf19c Pa 145 5020002297 3634 5052249453 40 PhonePe"
+  },
+  {
+    "layer": 5,
+    "to_bank": "Bandhan Bank",
+    "txn_date": "25/02/2025",
+    "txn_amount": "5,500.00",
+    "disputed_amount": "5,500.00",
+    "_raw_forward": "2010003516363 8 BDBL0002377 527233691380 25/02/2025 07:31:00 PM 5,500.00 5,500.00 UPI/DR/D 52723369 ",
+    "_raw_backward": " FR/AXL64 4C2597BE C84CA09 A4180327 2AA462E \uf19c Ba Bank 146 5020002297 3634 5052249453 40 Bandhan Bank"
+  },
+  {
+    "layer": 6,
+    "to_bank": "Merchant : Others",
+    "txn_date": "16/08/2025",
+    "txn_amount": "4,822.00",
+    "disputed_amount": "4,822.00",
+    "_raw_forward": "NA RR 16/08/2025 08:20:00 AM 4,822.00 4,822.00 The whole amount w as paid to merchant against th e o",
+    "_raw_backward": "F 66C \uf19c Ba Bank 147 0014250000 00051 3634611571 29 Others MS JEEVEN REKHA MEDICINE Merchant : Others"
+  },
+  {
+    "layer": 6,
+    "to_bank": "Canara Bank",
+    "txn_date": "25/02/2025",
+    "txn_amount": "90,000.00",
+    "disputed_amount": "5,500.00",
+    "_raw_forward": "9320201004312 0 cnrb0000103 505632333495 25/02/2025 10:37:00 PM 90,000.00 5,500.00 UPI/DR/D 50563233",
+    "_raw_backward": "locl@p aytm.com we shall b e glad to a ssist you. \uf19c Pa 148 2010003516 3638 5272336913 80 Canara Bank"
+  },
+  {
+    "layer": 5,
+    "to_bank": "Axis Bank",
+    "txn_date": "23/02/2025",
+    "txn_amount": "4,000.00",
+    "disputed_amount": "4,000.00",
+    "_raw_forward": "9220100459233 95 UTIB0001377 973848478276 23/02/2025 02:19:00 PM 4,000.00 4,000.00 UPI/DR/D 97384847",
+    "_raw_backward": "3 3495/SHU BHAM SI/ CNRB/932 02010043 120/SENT \uf19c Ba Bank 149 5020002297 3634 5052249453 40 Axis Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Bank of Maharashtra",
+    "txn_date": "01/05/2025",
+    "txn_amount": "13,000.00",
+    "disputed_amount": "13,000.00",
+    "_raw_forward": "60528940936 MAHB0001415 INDBH01052171881 01/05/2025 12:00:00 AM 13,000.00 13,000.00 N/INDBH0 1052171",
+    "_raw_backward": " \uf19c Ba Bank 150 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 INDBH0105 2171881 Bank of Maharashtra"
+  },
+  {
+    "layer": 5,
+    "to_bank": "PhonePe",
+    "txn_date": "21/02/2025",
+    "txn_amount": "2,000.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "0014250000000 51 YESB0MCHUPI 288652589232 21/02/2025 07:30:00 PM 2,000.00 900.00 UPI/DR/D 28865258 9",
+    "_raw_backward": "0.00 13,000.00 N/INDBH0 10521718 81/MAHB/ RAJESH \uf19c In Bank 151 5020002297 3634 5052249453 40 PhonePe"
+  },
+  {
+    "layer": 7,
+    "to_bank": "State Bank of India",
+    "txn_date": "26/02/2025",
+    "txn_amount": "20,000.00",
+    "disputed_amount": "70.02",
+    "_raw_forward": "43767232838 sbin0011482 505793655253 26/02/2025 06:42:06 PM 20,000.00 870.02 UPI/DR/50 57936552 53/D",
+    "_raw_backward": "D7 703C99FF 5B4AFFA3 00B58577 3739E1 \uf19c Ba Bank 152 9320201004 3120 5056323334 95 State Bank of India"
+  },
+  {
+    "layer": 7,
+    "to_bank": "State Bank of India",
+    "txn_date": "25/02/2025",
+    "txn_amount": "30,000.00",
+    "disputed_amount": "3,419.98",
+    "_raw_forward": "0000003148032 2815 SBIN0004215 505649614888 25/02/2025 10:45:19 PM 30,000.00 3,419.98 UPI/DR/50 5649",
+    "_raw_backward": "/02/2 025 18:42: 06 \uf19c Ca Bank (inclu Synd Bank 153 9320201004 3120 5056323334 95 State Bank of India"
+  },
+  {
+    "layer": 1,
+    "to_bank": "UCO Bank",
+    "txn_date": "26/07/2025",
+    "txn_amount": "19,500.00",
+    "disputed_amount": "19,500.00",
+    "_raw_forward": "2007021000312 1 UCBA0002007 INDBH26073953313 26/07/2025 12:00:00 AM 19,500.00 19,500.00 N/INDBH2 607",
+    "_raw_backward": "Bank (inclu Synd Bank 154 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 INDBH2607 3953313 UCO Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Axis Bank",
+    "txn_date": "03/08/2025",
+    "txn_amount": "2,900.00",
+    "disputed_amount": "2,900.00",
+    "_raw_forward": "9240200602386 77 UTIB0003288 INDBH03085225608 03/08/2025 12:00:00 AM 2,900.00 2,900.00 N/INDBH0 3085",
+    "_raw_backward": "A/ HI TECH \uf19c In Bank 155 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 INDBH0308 5225608 Axis Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Bank of Maharashtra",
+    "txn_date": "14/08/2025",
+    "txn_amount": "74,999.00",
+    "disputed_amount": "74,999.00",
+    "_raw_forward": "60539453826 MAHB0000351 INDBH14086794537 14/08/2025 12:00:00 AM 74,999.00 74,999.00 N/INDBH1 4086794",
+    "_raw_backward": " \uf19c In Bank 156 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 INDBH1408 6794537 Bank of Maharashtra"
+  },
+  {
+    "layer": 2,
+    "to_bank": "State Bank of India",
+    "txn_date": "01/05/2025",
+    "txn_amount": "2,00,000.00",
+    "disputed_amount": "13,000.00",
+    "_raw_forward": "43887374885 SBIN0015542 MAHBN72025050111706511 01/05/2025 05:51:05 AM 2,00,000.00 13,000.00 NEFT RT ",
+    "_raw_backward": "N/INDBH1 40867945 37/MAHB/ MEHBOO B \uf19c In Bank 157 6052894093 6 INDBH0105 2171881 State Bank of India"
+  },
+  {
+    "layer": 2,
+    "to_bank": "IndusInd Bank",
+    "txn_date": "13/06/2025",
+    "txn_amount": "32,105.90",
+    "disputed_amount": "9,100.00",
+    "_raw_forward": "159963813234 INDB0001771 516407672101 13/06/2025 07:48:57 AM 32,105.90 9,100.00 GADIPALL Y RAJES H \uf19c",
+    "_raw_backward": "000.00 13,000.00 NEFT RT GS Transa ctions \uf19c Ba Maha 158 9240200602 38677 5164052192 13 IndusInd Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Canara Bank",
+    "txn_date": "24/02/2025",
+    "txn_amount": "41,000.00",
+    "disputed_amount": "41,000.00",
+    "_raw_forward": "110216608184 CNRB0006641 505503747037 24/02/2025 12:00:00 AM 41,000.00 41,000.00 IMPS/P2 A/505503 74",
+    "_raw_backward": "ADIPALL Y RAJES H \uf19c Ax 159 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5055037470 37 Canara Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Kotak Mahindra Bank",
+    "txn_date": "24/02/2025",
+    "txn_amount": "30,000.00",
+    "disputed_amount": "30,000.00",
+    "_raw_forward": "1349570179 KKBK0003726 505504747287 24/02/2025 12:00:00 AM 30,000.00 30,000.00 IMPS/P2 A/505504 7472",
+    "_raw_backward": "rita \uf19c In Bank 160 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5055047472 87 Kotak Mahindra Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Bank of Maharashtra",
+    "txn_date": "25/02/2025",
+    "txn_amount": "49,999.00",
+    "disputed_amount": "49,999.00",
+    "_raw_forward": "60526233500 MAHB0001307 505605989532 25/02/2025 12:00:00 AM 49,999.00 49,999.00 IMPS/P2 A/505605 989",
+    "_raw_backward": "es h \uf19c In Bank 161 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5056059895 32 Bank of Maharashtra"
+  },
+  {
+    "layer": 2,
+    "to_bank": "State Bank of India",
+    "txn_date": "14/08/2025",
+    "txn_amount": "9,000.00",
+    "disputed_amount": "5,794.49",
+    "_raw_forward": "32443166862 SBIN0000164 522609367397 14/08/2025 09:01:33 AM 9,000.00 5,794.49 IMPS Out wards \uf19c Ba Ma",
+    "_raw_backward": "S/P2 A/505605 989532/M AHB/dhori ya \uf19c In Bank 162 6053945382 6 INDBH1408 6794537 State Bank of India"
+  },
+  {
+    "layer": 2,
+    "to_bank": "State Bank of India",
+    "txn_date": "14/08/2025",
+    "txn_amount": "8,500.00",
+    "disputed_amount": "8,500.00",
+    "_raw_forward": "32443166862 SBIN0000164 522607363294 14/08/2025 07:33:10 AM 8,500.00 8,500.00 IMPS Out wards \uf19c Ba Ma",
+    "_raw_backward": "AM 9,000.00 5,794.49 IMPS Out wards \uf19c Ba Maha 163 6053945382 6 INDBH1408 6794537 State Bank of India"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Bank of Maharashtra",
+    "txn_date": "25/02/2025",
+    "txn_amount": "49,998.00",
+    "disputed_amount": "49,998.00",
+    "_raw_forward": "60526233500 MAHB0001307 505605989566 25/02/2025 12:00:00 AM 49,998.00 49,998.00 IMPS/P2 A/505605 989",
+    "_raw_backward": "ards \uf19c Ba Maha 164 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5056059895 66 Bank of Maharashtra"
+  },
+  {
+    "layer": 1,
+    "to_bank": "DCB Bank",
+    "txn_date": "27/02/2025",
+    "txn_amount": "38,000.00",
+    "disputed_amount": "38,000.00",
+    "_raw_forward": "1261110001175 0 DCBL0000126 505805380037 27/02/2025 12:00:00 AM 38,000.00 38,000.00 IMPS/P2 A/505805",
+    "_raw_backward": "66/M AHB/nikhil \uf19c In Bank 165 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5058053800 37 DCB Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Indian Bank",
+    "txn_date": "01/09/2025",
+    "txn_amount": "16,000.00",
+    "disputed_amount": "16,000.00",
+    "_raw_forward": "6558826154 IDIB000K183 524490763027 01/09/2025 04:02:00 AM 16,000.00 16,000.00 \uf19c Ye 167 1482690000 0",
+    "_raw_backward": ",000.00 IMPS/P2 A/505805 380037/D CBL/mano j \uf19c In Bank 166 1482690000 0263 5244037189 64 Indian Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "HDFC Bank",
+    "txn_date": "01/09/2025",
+    "txn_amount": "1,50,000.00",
+    "disputed_amount": "65,693.00",
+    "_raw_forward": "5020010204604 0 HDFC0000439 524490798923 01/09/2025 08:39:00 AM 1,50,000.00 65,693.00 \uf19c Ye 168 60526",
+    "_raw_backward": "90763027 01/09/2025 04:02:00 AM 16,000.00 16,000.00 \uf19c Ye 167 1482690000 0263 5244037189 64 HDFC Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Union Bank of India",
+    "txn_date": "25/02/2025",
+    "txn_amount": "10,200.00",
+    "disputed_amount": "10,200.00",
+    "_raw_forward": "3045021200025 58 UBIN0530450 505609366497 25/02/2025 09:53:10 AM 10,200.00 10,200.00 IMPS Out wards ",
+    "_raw_backward": "01/09/2025 08:39:00 AM 1,50,000.00 65,693.00 \uf19c Ye 168 6052623350 0 5056059895 32 Union Bank of India"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Indian Overseas Bank",
+    "txn_date": "25/02/2025",
+    "txn_amount": "1,500.00",
+    "disputed_amount": "1,500.00",
+    "_raw_forward": "0145010000762 03 IOBA0000145 505608361018 25/02/2025 08:51:06 AM 1,500.00 1,500.00 IMPS Out wards \uf19c ",
+    "_raw_backward": " AM 10,200.00 10,200.00 IMPS Out wards \uf19c Ba Maha 169 6052623350 0 5056059895 32 Indian Overseas Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Indian Overseas Bank",
+    "txn_date": "25/02/2025",
+    "txn_amount": "2,500.00",
+    "disputed_amount": "2,500.00",
+    "_raw_forward": "0145010000762 03 IOBA0000145 505610367290 25/02/2025 10:01:46 AM 2,500.00 2,500.00 IMPS Out wards \uf19c ",
+    "_raw_backward": "06 AM 1,500.00 1,500.00 IMPS Out wards \uf19c Ba Maha 170 6052623350 0 5056059895 32 Indian Overseas Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "HDFC Bank",
+    "txn_date": "25/02/2025",
+    "txn_amount": "14,000.00",
+    "disputed_amount": "14,000.00",
+    "_raw_forward": "5010054651262 2 HDFC0000642 505610371136 25/02/2025 10:41:58 AM 14,000.00 14,000.00 IMPS Out wards \uf19c",
+    "_raw_backward": "2025 10:01:46 AM 2,500.00 2,500.00 IMPS Out wards \uf19c Ba Maha 171 6052623350 0 5056059895 32 HDFC Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "State Bank of India",
+    "txn_date": "25/02/2025",
+    "txn_amount": "2,981.00",
+    "disputed_amount": "2,981.00",
+    "_raw_forward": "40820503424 SBIN0004579 505609363353 25/02/2025 09:18:36 AM 2,981.00 2,981.00 IMPS Out wards \uf19c Ba Ma",
+    "_raw_backward": "8 AM 14,000.00 14,000.00 IMPS Out wards \uf19c Ba Maha 172 6052623350 0 5056059895 32 State Bank of India"
+  },
+  {
+    "layer": 2,
+    "to_bank": "State Bank of India",
+    "txn_date": "25/02/2025",
+    "txn_amount": "4,170.00",
+    "disputed_amount": "4,170.00",
+    "_raw_forward": "35501592055 SBIN0004708 505609363643 25/02/2025 09:20:33 AM 4,170.00 4,170.00 IMPS Out wards \uf19c Ba Ma",
+    "_raw_backward": ":36 AM 2,981.00 2,981.00 IMPS Out wards \uf19c Ba Maha 173 6052623350 0 5056059895 32 State Bank of India"
+  },
+  {
+    "layer": 2,
+    "to_bank": "State Bank of India",
+    "txn_date": "25/02/2025",
+    "txn_amount": "11,000.00",
+    "disputed_amount": "2,448.00",
+    "_raw_forward": "38008587420 SBIN0007604 505610371767 25/02/2025 10:48:41 AM 11,000.00 2,448.00 IMPS Out wards \uf19c Ba M",
+    "_raw_backward": ":33 AM 4,170.00 4,170.00 IMPS Out wards \uf19c Ba Maha 174 6052623350 0 5056059895 32 State Bank of India"
+  },
+  {
+    "layer": 2,
+    "to_bank": "State Bank of India",
+    "txn_date": "25/02/2025",
+    "txn_amount": "11,000.00",
+    "disputed_amount": "2,447.00",
+    "_raw_forward": "38008587420 SBIN0007604 505610371767 25/02/2025 10:48:41 AM 11,000.00 2,447.00 IMPS Out wards \uf19c Ba M",
+    "_raw_backward": "41 AM 11,000.00 2,448.00 IMPS Out wards \uf19c Ba Maha 175 6052623350 0 5056059895 66 State Bank of India"
+  },
+  {
+    "layer": 2,
+    "to_bank": "IndusInd Bank",
+    "txn_date": "25/02/2025",
+    "txn_amount": "12,000.00",
+    "disputed_amount": "12,000.00",
+    "_raw_forward": "189738907080 INDB0000008 505606352854 25/02/2025 06:53:13 AM 12,000.00 12,000.00 IMPS Out wards \uf19c Ba",
+    "_raw_backward": "10:48:41 AM 11,000.00 2,447.00 IMPS Out wards \uf19c Ba Maha 176 6052623350 0 5056059895 32 IndusInd Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Bank of Maharashtra",
+    "txn_date": "28/02/2025",
+    "txn_amount": "49,999.00",
+    "disputed_amount": "49,999.00",
+    "_raw_forward": "60111824630 MAHB0000169 505901578942 28/02/2025 12:00:00 AM 49,999.00 49,999.00 IMPS/P2 A/505901 578",
+    "_raw_backward": "ards \uf19c Ba Maha 177 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5059015789 42 Bank of Maharashtra"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Karnataka Bank Ltd",
+    "txn_date": "25/02/2025",
+    "txn_amount": "15,000.00",
+    "disputed_amount": "12,000.00",
+    "_raw_forward": "1862500101100 601 KARB0000186 505614106718 25/02/2025 12:00:00 AM 15,000.00 12,000.00 \uf19c In Bank 179 ",
+    "_raw_backward": ".00 IMPS/P2 A/505901 578942/M AHB/ankit \uf19c In Bank 178 1897389070 80 5056063528 54 Karnataka Bank Ltd"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Equitas Bank",
+    "txn_date": "02/09/2025",
+    "txn_amount": "2,995.00",
+    "disputed_amount": "54.55",
+    "_raw_forward": "200002922454 ESFB0020002 524533962226 02/09/2025 12:01:00 AM 2,995.00 554.55 ESFB0020 002/KREO VIAH ",
+    "_raw_backward": "06718 25/02/2025 12:00:00 AM 15,000.00 12,000.00 \uf19c In Bank 179 6558826154 5244907630 27 Equitas Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Bank of Baroda",
+    "txn_date": "25/02/2025",
+    "txn_amount": "10,000.00",
+    "disputed_amount": "9,887.41",
+    "_raw_forward": "0067010003772 7 BARB0FAIZAB 042552941325 25/02/2025 09:56:24 AM 10,000.00 9,887.41 UPI, Avl. B al: 0",
+    "_raw_backward": "ATM SE RVICE BR ANCH 0 \uf19c In Bank (inclu Allah Bank 180 3045021200 02558 5056093664 97 Bank of Baroda"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Axis Bank",
+    "txn_date": "01/09/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "9180201108720 63 UTIB0000553 388707744898 01/09/2025 09:00:00 AM 500.00 500.00 UTIB0000 553/Bloom En",
+    "_raw_backward": ".41 UPI, Avl. B al: 0.00 \uf19c Un Bank includ Andh and Corpo Bank 181 6558826154 5244907630 27 Axis Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "State Bank of India",
+    "txn_date": "01/09/2025",
+    "txn_amount": "1,900.00",
+    "disputed_amount": "1,900.00",
+    "_raw_forward": "42348054584 SBIN0021404 689972970137 01/09/2025 05:28:00 AM 1,900.00 1,900.00 SBIN0021 404/BURA SHIV",
+    "_raw_backward": "AT M SERVIC E BRANC H 0 \uf19c In Bank (inclu Allah Bank 182 6558826154 5244907630 27 State Bank of India"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Axis Bank",
+    "txn_date": "01/09/2025",
+    "txn_amount": "2,000.00",
+    "disputed_amount": "2,000.00",
+    "_raw_forward": "9240200073309 61 UTIB0000022 689991834675 01/09/2025 02:50:00 PM 2,000.00 2,000.00 UTIB0000 022/FASH",
+    "_raw_backward": "/BRANC H : ATM S ERVICE B RANCH 0 \uf19c In Bank (inclu Allah Bank 183 6558826154 5244907630 27 Axis Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Equitas Bank",
+    "txn_date": "01/09/2025",
+    "txn_amount": "2,995.00",
+    "disputed_amount": "2,995.00",
+    "_raw_forward": "200002922454 ESFB0020002 689972848457 01/09/2025 04:19:00 AM 2,995.00 2,995.00 ESFB0020 002/KREO VIA",
+    "_raw_backward": "RANCH : ATM SER VICE BRA NCH 0 \uf19c In Bank (inclu Allah Bank 184 6558826154 5244907630 27 Equitas Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Equitas Bank",
+    "txn_date": "01/09/2025",
+    "txn_amount": "2,995.00",
+    "disputed_amount": "2,995.00",
+    "_raw_forward": "200002922454 ESFB0020002 689974769637 01/09/2025 08:02:00 AM 2,995.00 2,995.00 ESFB0020 002/KREO VIA",
+    "_raw_backward": " : ATM SE RVICE BR ANCH 0.9 50 \uf19c In Bank (inclu Allah Bank 185 6558826154 5244907630 27 Equitas Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Bank of India",
+    "txn_date": "01/09/2025",
+    "txn_amount": "3,000.00",
+    "disputed_amount": "3,000.00",
+    "_raw_forward": "1113101100125 11 BKID0001113 689972934039 01/09/2025 05:13:00 AM 3,000.00 3,000.00 BKID0001 113/RAYE",
+    "_raw_backward": "ANCH : ATM SE RVICE BR ANCH 0 \uf19c In Bank (inclu Allah Bank 186 6558826154 5244907630 27 Bank of India"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Axis Bank",
+    "txn_date": "01/09/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "9180201108720 63 UTIB0000553 290909337513 01/09/2025 09:02:00 AM 500.00 500.00 UTIB0000 553/Bloom En",
+    "_raw_backward": "aQ/BRAN CH : ATM SERVICE BRANCH 0 \uf19c In Bank (inclu Allah Bank 187 6558826154 5244907630 27 Axis Bank"
+  },
+  {
+    "layer": 5,
+    "to_bank": "Google Pay",
+    "txn_date": "01/09/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "9180201108720 63 388707744898 01/09/2025 09:00:00 AM 500.00 500.00 UTIB0000 553/Bloom Enterprise s/X",
+    "_raw_backward": " : AT M SERVIC E BRANC H 0 \uf19c In Bank (inclu Allah Bank 188 9180201108 72063 3887077448 98 Google Pay"
+  },
+  {
+    "layer": 5,
+    "to_bank": "Paytm",
+    "txn_date": "01/09/2025",
+    "txn_amount": "2,000.00",
+    "disputed_amount": "2,000.00",
+    "_raw_forward": "9240200073309 61 689991834675 01/09/2025 02:50:00 PM 2,000.00 2,000.00 UTIB0000 022/FASHI ONWORL D /",
+    "_raw_backward": "nt usi ng Paytm UPI /BRA NCH : AT M SERVIC E BRANC H 0 \uf19c Ax 189 9240200073 30961 6899918346 75 Paytm"
+  },
+  {
+    "layer": 5,
+    "to_bank": "Google Pay",
+    "txn_date": "01/09/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "9180201108720 63 290909337513 01/09/2025 09:02:00 AM 500.00 500.00 UTIB0000 553/Bloom Enterprise s/X",
+    "_raw_backward": "sing P aytm UPI / BRANCH : ATM SER VICE BRA NCH 0 \uf19c Ax 190 9180201108 72063 2909093375 13 Google Pay"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Indian Overseas Bank",
+    "txn_date": "01/03/2025",
+    "txn_amount": "49,999.00",
+    "disputed_amount": "49,999.00",
+    "_raw_forward": "3216010000091 10 IOBA0003216 506005840322 01/03/2025 12:00:00 AM 49,999.00 49,999.00 IMPS/P2 A/50600",
+    "_raw_backward": "RANC H 0 \uf19c Ax 191 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5060058403 22 Indian Overseas Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Union Bank of India",
+    "txn_date": "11/03/2025",
+    "txn_amount": "2,000.00",
+    "disputed_amount": "1,439.62",
+    "_raw_forward": "5915020100144 83 UBIN0559156 507065028384 11/03/2025 08:46:39 PM 2,000.00 1,439.62 \uf19c St Bank 193 380",
+    "_raw_backward": " IMPS/P2 A/506005 840322/IO BA/prahla d \uf19c In Bank 192 3550159205 5 5056093636 43 Union Bank of India"
+  },
+  {
+    "layer": 3,
+    "to_bank": "State Bank of India",
+    "txn_date": "20/03/2025",
+    "txn_amount": "81.00",
+    "disputed_amount": "29.00",
+    "_raw_forward": "0000004366535 0132 SBIN0003623 507997332365 20/03/2025 11:38:06 AM 981.00 529.00 \uf19c St Bank 194 38008",
+    "_raw_backward": "1/03/2025 08:46:39 PM 2,000.00 1,439.62 \uf19c St Bank 193 3800858742 0 5056103717 67 State Bank of India"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Federal Bank",
+    "txn_date": "10/04/2025",
+    "txn_amount": "2,000.00",
+    "disputed_amount": "2,000.00",
+    "_raw_forward": "1382020007013 0 FDRL0001382 510076093102 10/04/2025 06:38:29 PM 2,000.00 2,000.00 \uf19c St Bank 195 1382",
+    "_raw_backward": "997332365 20/03/2025 11:38:06 AM 981.00 529.00 \uf19c St Bank 194 3800858742 0 5056103717 67 Federal Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "PVT LTD",
+    "txn_date": "10/04/2025",
+    "txn_amount": "2,000.00",
+    "disputed_amount": "2,000.00",
+    "_raw_forward": "1382020007013 0 510076093102 10/04/2025 06:38:29 PM 2,000.00 2,000.00 \uf19c Fe Bank 196 PHI COMM ERCE PR",
+    "_raw_backward": "38:29 PM 2,000.00 2,000.00 \uf19c St Bank 195 1382020007 0130 5100760931 02 RESILIENT INNOVATIONS PVT LTD"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Bank of Maharashtra",
+    "txn_date": "03/03/2025",
+    "txn_amount": "49,999.00",
+    "disputed_amount": "49,999.00",
+    "_raw_forward": "60446069934 MAHB0000810 506201267977 03/03/2025 12:00:00 AM 49,999.00 49,999.00 IMPS/P2 A/506201 267",
+    "_raw_backward": "0.00 \uf19c Fe Bank 196 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5062012679 77 Bank of Maharashtra"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Date 13/09/2025",
+    "txn_date": "11/03/2025",
+    "txn_amount": "2,615.00",
+    "disputed_amount": "70.54",
+    "_raw_forward": "2310001619509 9 AUBL0002011 826033450671 11/03/2025 11:50:11 PM 2,615.00 370.54 UPI, Avl. B al: 0.00",
+    "_raw_backward": "nk Reassign Back To Union Bank of India( including Andhra Bank and Corporation Bank) Date 13/09/2025"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Bandhan Bank",
+    "txn_date": "11/03/2025",
+    "txn_amount": "1,000.00",
+    "disputed_amount": "1,000.00",
+    "_raw_forward": "5018001835160 9 BDBL0001910 507023326545 11/03/2025 11:43:23 PM 1,000.00 1,000.00 Avl. Bal: 0. 00 \uf19c ",
+    "_raw_backward": "Avl. B al: 0.00 \uf19c Un Bank includ Andh and Corpo Bank 198 5915020100 14483 5070650283 84 Bandhan Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Bank of India",
+    "txn_date": "25/03/2025",
+    "txn_amount": "49,999.00",
+    "disputed_amount": "49,999.00",
+    "_raw_forward": "6056201100011 03 BKID0006056 508404211209 25/03/2025 12:00:00 AM 49,999.00 49,999.00 IMPS/P2 A/50840",
+    "_raw_backward": " Andh and Corpo Bank 199 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5084042112 09 Bank of India"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Axis Bank",
+    "txn_date": "25/03/2025",
+    "txn_amount": "49,998.00",
+    "disputed_amount": "49,998.00",
+    "_raw_forward": "9240200602386 44 UTIB0003288 508405212370 25/03/2025 12:00:00 AM 49,998.00 49,998.00 IMPS/P2 A/50840",
+    "_raw_backward": "9/B KID/sanjay \uf19c In Bank 200 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5084052123 70 Axis Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Axis Bank",
+    "txn_date": "06/04/2025",
+    "txn_amount": "22,000.00",
+    "disputed_amount": "22,000.00",
+    "_raw_forward": "9240200731870 45 UTIB0001361 509601182145 06/04/2025 12:00:00 AM 22,000.00 22,000.00 IMPS/P2 A/50960",
+    "_raw_backward": "70/U TIB/shree \uf19c In Bank 201 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5096011821 45 Axis Bank"
+  },
+  {
+    "layer": 6,
+    "to_bank": "Tamilnad Mercantile Bank Ltd.",
+    "txn_date": "01/09/2025",
+    "txn_amount": "2,03,754.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "1621503108752 62 tmbl0000162 524402956427 01/09/2025 11:10:00 AM 2,03,754.00 500.00 new Merc hant IN",
+    "_raw_backward": "096011 82145/UTI B/UNIPIN \uf19c In Bank 202 9180201108 72063 2909093375 13 Tamilnad Mercantile Bank Ltd."
+  },
+  {
+    "layer": 1,
+    "to_bank": "AU Bank",
+    "txn_date": "09/04/2025",
+    "txn_amount": "15,000.00",
+    "disputed_amount": "15,000.00",
+    "_raw_forward": "2502415264941 760 AUBL0002104 509902986754 09/04/2025 12:00:00 AM 15,000.00 15,000.00 IMPS/P2 A/5099",
+    "_raw_backward": " ion Type : (IMPS) \uf19c G Pay 203 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5099029867 54 AU Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Kotak Mahindra Bank",
+    "txn_date": "26/04/2025",
+    "txn_amount": "49,999.00",
+    "disputed_amount": "49,999.00",
+    "_raw_forward": "5949540440 KKBK0004465 511604953894 26/04/2025 12:00:00 AM 49,999.00 49,999.00 IMPS/P2 A/5116049 538",
+    "_raw_backward": "J AY \uf19c In Bank 204 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5116049538 94 Kotak Mahindra Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Bank of Maharashtra",
+    "txn_date": "26/04/2025",
+    "txn_amount": "1,99,999.00",
+    "disputed_amount": "1,99,999.00",
+    "_raw_forward": "60407797256 MAHB0000877 511605954362 26/04/2025 12:00:00 AM 1,99,999.00 1,99,999.00 IMPS/P2 A/511605",
+    "_raw_backward": "upta \uf19c In Bank 205 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5116059543 62 Bank of Maharashtra"
+  },
+  {
+    "layer": 6,
+    "to_bank": "Tamilnad Mercantile Bank Ltd.",
+    "txn_date": "01/09/2025",
+    "txn_amount": "2,03,754.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "1621503108752 62 tmbl0000162 referremark 01/09/2025 11:10:00 AM 2,03,754.00 500.00 new Merc hant IN ",
+    "_raw_backward": "/5116059 54362/MA HB/AMOL \uf19c In Bank 206 9180201108 72063 3887077448 98 Tamilnad Mercantile Bank Ltd."
+  },
+  {
+    "layer": 2,
+    "to_bank": "ICICI Bank",
+    "txn_date": "03/03/2025",
+    "txn_amount": "75,000.00",
+    "disputed_amount": "49,999.00",
+    "_raw_forward": "726505000742 ICIC0007265 506201964628 03/03/2025 03:36:47 AM 75,000.00 49,999.00 IMPS Out wards \uf19c Ba",
+    "_raw_backward": "r - Tr ansaction I D can not be duplicat e. (IMPS) \uf19c G Pay 207 6044606993 4 5062012679 77 ICICI Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Kotak Mahindra Bank",
+    "txn_date": "26/04/2025",
+    "txn_amount": "49,651.00",
+    "disputed_amount": "49,651.00",
+    "_raw_forward": "4650842393 KKBK0004625 511606958699 26/04/2025 12:00:00 AM 49,651.00 49,651.00 IMPS/P2 A/5116069 586",
+    "_raw_backward": "ards \uf19c Ba Maha 208 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5116069586 99 Kotak Mahindra Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Kotak Mahindra Bank",
+    "txn_date": "28/04/2025",
+    "txn_amount": "7,000.00",
+    "disputed_amount": "7,000.00",
+    "_raw_forward": "5949540440 KKBK0004625 511803513041 28/04/2025 12:00:00 AM 7,000.00 7,000.00 IMPS/P2 A/5118035 13041",
+    "_raw_backward": "/uni \uf19c In Bank 209 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5118035130 41 Kotak Mahindra Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "HDFC Bank",
+    "txn_date": "30/04/2025",
+    "txn_amount": "49,998.00",
+    "disputed_amount": "49,998.00",
+    "_raw_forward": "5020009757629 0 HDFC0007673 512023342702 30/04/2025 12:00:00 AM 49,998.00 49,998.00 IMPS/P2 A/512023",
+    "_raw_backward": "41/KK BK/gupta \uf19c In Bank 210 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5120233427 02 HDFC Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "ICICI Bank",
+    "txn_date": "14/06/2025",
+    "txn_amount": "6,000.00",
+    "disputed_amount": "1,000.00",
+    "_raw_forward": "789501000094 ICIC0007895 168755804067 14/06/2025 12:00:00 AM 6,000.00 1,000.00 upi txn \uf19c In Paym Ban",
+    "_raw_backward": " 49,998.00 IMPS/P2 A/512023 342702/H DFC/soha m \uf19c In Bank 211 0293101945 13 3737391629 06 ICICI Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "State Bank of India",
+    "txn_date": "14/06/2025",
+    "txn_amount": "6,000.00",
+    "disputed_amount": "6,000.00",
+    "_raw_forward": "0000004323316 2989 SBIN0010844 515422183162 14/06/2025 12:00:00 AM 6,000.00 6,000.00 upi tnx \uf19c In Pa",
+    "_raw_backward": "0:00 AM 6,000.00 1,000.00 upi txn \uf19c In Paym Bank 212 0293101945 13 3737391629 06 State Bank of India"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Bandhan Bank",
+    "txn_date": "08/05/2025",
+    "txn_amount": "49,994.00",
+    "disputed_amount": "49,994.00",
+    "_raw_forward": "2020008017076 7 BDBL0001987 512806081364 08/05/2025 12:00:00 AM 49,994.00 49,994.00 IMPS/P2 A/512806",
+    "_raw_backward": "pi tnx \uf19c In Paym Bank 213 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5128060813 64 Bandhan Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Axis Bank",
+    "txn_date": "26/04/2025",
+    "txn_amount": "4,88,888.00",
+    "disputed_amount": "49,999.00",
+    "_raw_forward": "9250200127049 14 UTIB0003288 511617226835 26/04/2025 05:54:53 PM 4,88,888.00 49,999.00 SentIMPS 5116",
+    "_raw_backward": "0 49,994.00 IMPS/P2 A/512806 081364/B DBL/pratib ha \uf19c In Bank 214 5949540440 5116049538 94 Axis Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "HDFC Bank",
+    "txn_date": "26/04/2025",
+    "txn_amount": "90,000.00",
+    "disputed_amount": "90,000.00",
+    "_raw_forward": "5010063971921 0 HDFC0000590 511606551463 26/04/2025 06:01:07 AM 90,000.00 90,000.00 IMPS Out wards \uf19c",
+    "_raw_backward": "1161722 6835Jasm er foo/UTI BX4914/IB IMPS T \uf19c Ko Mahi Bank 215 6040779725 6 5116059543 62 HDFC Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "State Bank of India",
+    "txn_date": "03/03/2025",
+    "txn_amount": "2,00,000.00",
+    "disputed_amount": "47,652.75",
+    "_raw_forward": "SVPL86L33704 SBIN0070248 506210474520 03/03/2025 10:03:05 AM 2,00,000.00 47,652.75 NA \uf19c IC Bank 217 ",
+    "_raw_backward": " AM 90,000.00 90,000.00 IMPS Out wards \uf19c Ba Maha 216 7265050007 42 5062019646 28 State Bank of India"
+  },
+  {
+    "layer": 2,
+    "to_bank": "HDFC Bank",
+    "txn_date": "26/04/2025",
+    "txn_amount": "51,600.00",
+    "disputed_amount": "9,999.00",
+    "_raw_forward": "5010075769732 0 HDFC0000590 511606551522 26/04/2025 06:04:01 AM 51,600.00 9,999.00 IMPS Out wards \uf19c ",
+    "_raw_backward": "0 03/03/2025 10:03:05 AM 2,00,000.00 47,652.75 NA \uf19c IC Bank 217 6040779725 6 5116059543 62 HDFC Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "State Bank of India",
+    "txn_date": "26/04/2025",
+    "txn_amount": "1,00,000.00",
+    "disputed_amount": "1,00,000.00",
+    "_raw_forward": "38779348097 SBIN0040552 511605550970 26/04/2025 05:20:48 AM 1,00,000.00 1,00,000.00 IMPS Out wards \uf19c",
+    "_raw_backward": "01 AM 51,600.00 9,999.00 IMPS Out wards \uf19c Ba Maha 218 6040779725 6 5116059543 62 State Bank of India"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Indian Bank",
+    "txn_date": "08/05/2025",
+    "txn_amount": "49,856.00",
+    "disputed_amount": "49,856.00",
+    "_raw_forward": "8018913399 IDIB000H598 512806083778 08/05/2025 12:00:00 AM 49,856.00 49,856.00 IMPS/P2 A/512806 0837",
+    "_raw_backward": "PS Out wards \uf19c Ba Maha 219 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5128060837 78 Indian Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "IDBI Bank",
+    "txn_date": "08/05/2025",
+    "txn_amount": "1,00,019.00",
+    "disputed_amount": "49,799.21",
+    "_raw_forward": "1296104000195 218 IBKL0001296 512806176167 08/05/2025 06:58:00 AM 1,00,019.00 49,799.21 TRANSFE R TO",
+    "_raw_backward": "00 49,856.00 IMPS/P2 A/512806 083778/ID IB/shahza d \uf19c In Bank 220 8018913399 5128060837 78 IDBI Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "103836333959-Pay",
+    "txn_date": "27/04/2025",
+    "txn_amount": "45,600.00",
+    "disputed_amount": "34.70",
+    "_raw_forward": "5020002786407 6 HDFC0MERUPI 103836333959 27/04/2025 12:00:00 PM 45,600.00 934.70 UPI-AME RICAN EX PR",
+    "_raw_backward": "6065515 22 Others UPI-AMERICAN EXPRESS CR- billdeskpg.amexcc@hdfcbank- HDFC0MERUPI- 103836333959-Pay"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Axis Bank",
+    "txn_date": "15/05/2025",
+    "txn_amount": "49,998.00",
+    "disputed_amount": "49,998.00",
+    "_raw_forward": "9250200107525 11 UTIB0003288 513507488740 15/05/2025 12:00:00 AM 49,998.00 49,998.00 IMPS/P2 A/51350",
+    "_raw_backward": "3836333 959-Pay \uf19c H Bank 222 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5135074887 40 Axis Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Bank of Maharashtra",
+    "txn_date": "23/05/2025",
+    "txn_amount": "1,85,000.00",
+    "disputed_amount": "1,85,000.00",
+    "_raw_forward": "60531894723 MAHB0000262 514307321405 23/05/2025 12:00:00 AM 1,85,000.00 1,85,000.00 IMPS/P2 A/514307",
+    "_raw_backward": "dh u \uf19c In Bank 223 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5143073214 05 Bank of Maharashtra"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Bank of Maharashtra",
+    "txn_date": "24/05/2025",
+    "txn_amount": "5,555.00",
+    "disputed_amount": "5,555.00",
+    "_raw_forward": "60531445836 MAHB0000262 514404781268 24/05/2025 12:00:00 AM 5,555.00 5,555.00 IMPS/P2 A/514404 78126",
+    "_raw_backward": "T TU \uf19c In Bank 224 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5144047812 68 Bank of Maharashtra"
+  },
+  {
+    "layer": 3,
+    "to_bank": "City Union Bank",
+    "txn_date": "01/05/2025",
+    "txn_amount": "20,000.00",
+    "disputed_amount": "20,000.00",
+    "_raw_forward": "5001010139905 68 CIUB0000688 031572177373 01/05/2025 05:29:56 PM 20,000.00 20,000.00 \uf19c St Bank 226 3",
+    "_raw_backward": "555.00 IMPS/P2 A/514404 781268/M AHB/VIKA S \uf19c In Bank 225 3877934809 7 5116055509 70 City Union Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Axis Bank",
+    "txn_date": "01/05/2025",
+    "txn_amount": "1,000.00",
+    "disputed_amount": "1,000.00",
+    "_raw_forward": "9220200592019 49 UTIB0001231 592209410671 01/05/2025 08:19:16 PM 1,000.00 1,000.00 \uf19c St Bank 227 387",
+    "_raw_backward": "177373 01/05/2025 05:29:56 PM 20,000.00 20,000.00 \uf19c St Bank 226 3877934809 7 5116055509 70 Axis Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Union Bank of India",
+    "txn_date": "01/05/2025",
+    "txn_amount": "00.00",
+    "disputed_amount": "00.00",
+    "_raw_forward": "2841101000081 33 UBIN0828416 702125332602 01/05/2025 06:26:09 PM 700.00 700.00 \uf19c St Bank 228 3877934",
+    "_raw_backward": "1/05/2025 08:19:16 PM 1,000.00 1,000.00 \uf19c St Bank 227 3877934809 7 5116055509 70 Union Bank of India"
+  },
+  {
+    "layer": 3,
+    "to_bank": "City Union Bank",
+    "txn_date": "01/05/2025",
+    "txn_amount": "30,000.00",
+    "disputed_amount": "30,000.00",
+    "_raw_forward": "5001010139905 68 CIUB0000688 478207428758 01/05/2025 05:20:17 PM 30,000.00 30,000.00 \uf19c St Bank 229 3",
+    "_raw_backward": "332602 01/05/2025 06:26:09 PM 700.00 700.00 \uf19c St Bank 228 3877934809 7 5116055509 70 City Union Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Canara Bank",
+    "txn_date": "01/05/2025",
+    "txn_amount": "50,000.00",
+    "disputed_amount": "48,104.59",
+    "_raw_forward": "110224430897 CNRB0017156 512120567800 01/05/2025 08:40:58 PM 50,000.00 48,104.59 \uf19c St Bank 230 PHI C",
+    "_raw_backward": "8758 01/05/2025 05:20:17 PM 30,000.00 30,000.00 \uf19c St Bank 229 3877934809 7 5116055509 70 Canara Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Bandhan Bank",
+    "txn_date": "25/05/2025",
+    "txn_amount": "9,700.00",
+    "disputed_amount": "9,700.00",
+    "_raw_forward": "2010004406220 2 BDBL0001517 514505057807 25/05/2025 12:00:00 AM 9,700.00 9,700.00 IMPS/P2 A/514505 0",
+    "_raw_backward": "0 48,104.59 \uf19c St Bank 230 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5145050578 07 Bandhan Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Axis Bank",
+    "txn_date": "30/05/2025",
+    "txn_amount": "15,000.00",
+    "disputed_amount": "15,000.00",
+    "_raw_forward": "9140100067766 29 UTIB0000776 515017131198 30/05/2025 12:00:00 AM 15,000.00 15,000.00 IMPS/P2 A/51501",
+    "_raw_backward": " DBL/HS E NTER \uf19c In Bank 231 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5150171311 98 Axis Bank"
+  },
+  {
+    "layer": 4,
+    "to_bank": "Bank of Baroda",
+    "txn_date": "02/05/2025",
+    "txn_amount": "5,000.00",
+    "disputed_amount": "4,820.92",
+    "_raw_forward": "4118010001567 7 BARB0BRGBXX 512222081796 02/05/2025 10:52:49 PM 5,000.00 4,820.92 MB-IMPS- DR/AIFA/B",
+    "_raw_backward": ".00 IMPS/P2 A/515017 131198/U TIB/manis hta \uf19c In Bank 232 1102244308 97 5121205678 00 Bank of Baroda"
+  },
+  {
+    "layer": 4,
+    "to_bank": "HDFC Bank",
+    "txn_date": "02/05/2025",
+    "txn_amount": "2,100.00",
+    "disputed_amount": "2,100.00",
+    "_raw_forward": "242009000098 HDFC0CNUCBL 354673721225 02/05/2025 10:44:57 PM 2,100.00 2,100.00 UPI/DR/35 46737212 25",
+    "_raw_backward": "5/ 2025 22:5 2:49/5122 22081796 \uf19c Ca Bank (inclu Synd Bank 233 1102244308 97 5121205678 00 HDFC Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Union Bank of India",
+    "txn_date": "23/05/2025",
+    "txn_amount": "1,83,000.00",
+    "disputed_amount": "1,45,000.00",
+    "_raw_forward": "1668120100015 24 UBIN0816680 514314524098 23/05/2025 02:29:23 PM 1,83,000.00 1,45,000.00 IMPS Out wa",
+    "_raw_backward": "/02/ 05/2025 2 2:44:57 \uf19c Ca Bank (inclu Synd Bank 234 6053189472 3 5143073214 05 Union Bank of India"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Punjab National Bank",
+    "txn_date": "23/05/2025",
+    "txn_amount": "40,000.00",
+    "disputed_amount": "40,000.00",
+    "_raw_forward": "9819000100105 383 PUNB0981900 514308504403 23/05/2025 08:53:31 AM 40,000.00 40,000.00 IMPS Out wards",
+    "_raw_backward": "1,83,000.00 1,45,000.00 IMPS Out wards \uf19c Ba Maha 235 6053189472 3 5143073214 05 Punjab National Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Bank of Baroda",
+    "txn_date": "24/05/2025",
+    "txn_amount": "35,400.00",
+    "disputed_amount": "5,509.54",
+    "_raw_forward": "1715010000874 5 BARB0HALDHA 514406578429 24/05/2025 06:58:13 AM 35,400.00 5,509.54 IMPS Out wards \uf19c ",
+    "_raw_backward": ":53:31 AM 40,000.00 40,000.00 IMPS Out wards \uf19c Ba Maha 236 6053144583 6 5144047812 68 Bank of Baroda"
+  },
+  {
+    "layer": 1,
+    "to_bank": "HDFC Bank",
+    "txn_date": "31/05/2025",
+    "txn_amount": "9,000.00",
+    "disputed_amount": "9,000.00",
+    "_raw_forward": "5020008569630 1 HDFC0009408 515106219346 31/05/2025 12:00:00 AM 9,000.00 9,000.00 IMPS/P2 A/515106 2",
+    "_raw_backward": "IMPS Out wards \uf19c Ba Maha 237 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5151062193 46 HDFC Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Axis Bank",
+    "txn_date": "26/03/2025",
+    "txn_amount": "4,99,999.00",
+    "disputed_amount": "49,999.00",
+    "_raw_forward": "9240200602386 44 UTIB0003288 508500816072 26/03/2025 12:03:08 PM 4,99,999.00 49,999.00 Money Tra nsf",
+    "_raw_backward": "9,000.00 IMPS/P2 A/515106 219346/H DFC/STO RE \uf19c In Bank 238 6056201100 01103 5084042112 09 Axis Bank"
+  },
+  {
+    "layer": 2,
+    "to_bank": "Axis Bank",
+    "txn_date": "26/05/2025",
+    "txn_amount": "4,00,000.00",
+    "disputed_amount": "9,700.00",
+    "_raw_forward": "9250200107525 11 UTIB0003288 BDBLR62025052618734432 26/05/2025 01:07:00 AM 4,00,000.00 9,700.00 RTGS",
+    "_raw_backward": "9.00 49,999.00 Money Tra nsfer Thro ugh IMPS. \uf19c Ba India 239 2010004406 2202 5145050578 07 Axis Bank"
+  },
+  {
+    "layer": 1,
+    "to_bank": "Kotak Mahindra Bank",
+    "txn_date": "03/06/2025",
+    "txn_amount": "8,999.00",
+    "disputed_amount": "8,999.00",
+    "_raw_forward": "8848091945 KKBK0000287 515403993428 03/06/2025 12:00:00 AM 8,999.00 8,999.00 IMPS/P2 A/515403 993428",
+    "_raw_backward": " OWA \uf19c Ba Bank 240 PHI COMM ERCE PRIV ATE LIMITE D -:1695993 37971 5154039934 28 Kotak Mahindra Bank"
+  },
+  {
+    "layer": 3,
+    "to_bank": "Catholic Syrian Bank LTD.",
+    "txn_date": "08/05/2025",
+    "txn_amount": "1,02,001.00",
+    "disputed_amount": "49,799.21",
+    "_raw_forward": "1218050782161 95001 CSBK0001218 512808119455 08/05/2025 12:00:00 AM 1,02,001.00 49,799.21 IMPS/512 8",
+    "_raw_backward": "/515403 993428/K KBK/CHE TAN \uf19c In Bank 241 1296104000 195218 5128061761 67 Catholic Syrian Bank LTD."
+  }
+]

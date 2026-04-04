@@ -1,0 +1,726 @@
+
+
+
+
+
+
+SYSTEM DESIGN
+&
+BUILD CHECKLIST
+Financial Fraud Analysis Tool
+Reverse-engineered from: Cling Digital Innovation Private Limited
+Rebuilt using: Python, CrewAI, Modern Web Stack
+Date: 05 April 2026
+
+Table of Contents
+1. Executive Summary
+2. How the Original Tool Works (Reverse Engineering)
+3. Input File Analysis
+4. Output File Analysis
+5. Complete System Architecture
+6. Tech Stack Decision
+7. Module-by-Module Design
+8. Data Models & Schema
+9. Build Checklist (Phase-wise)
+10. Edge Cases & Gotchas
+11. Testing Strategy
+12. Future Enhancements
+
+1. Executive Summary
+This document provides the complete system design and build checklist for recreating the Financial Fraud Analysis Tool originally built by Cling Digital Innovation Private Limited (CDIPL). The tool parses NCRP complaint reports from India’s cybercrime portal, extracts multi-layered money trail data, reconstructs the fraud graph, and renders it as an interactive tree visualization.
+
+KEY INSIGHT:
+The tool does NOT discover the money trail independently. The NCRP portal (cybercrime.gov.in) already provides the complete fund trace data — including account-to-account transfers across 10+ layers — as part of the complaint report. The tool’s real job is parsing this messy data and visualizing it.
+
+Input: NCRP Complaint Report (HTML/PDF, 27 pages, converted via pdf2htmlEX)
+Output: Interactive React tree chart with 418 nodes across 10 layers
+Scale: 48 banks, 520+ account numbers, 370+ transactions, 241 traced fund-flow rows
+
+2. How the Original Tool Works (Reverse Engineering)
+2.1 The Two Tables in the Input
+The NCRP complaint report contains two distinct data sections that the tool must parse:
+
+Table 1: Victim Transactions
+Pages 1-2 of the report
+Contains: 7 transactions from victim’s account (169599337971) to PHI COMMERCE PVT LTD
+Fields: S.No, Account/Wallet ID, Transaction ID, Amount, Date, Bank Name
+This is ONLY the starting point — who the victim paid.
+Table 2: Fund Trace (Money Trail)
+Pages 3-27 of the report
+Contains: 241 rows with FROM → TO account mapping + Layer number (1-8)
+Fields: FROM Account, FROM Txn ID, TO Bank, Layer, TO Account, TO IFSC, Txn Date, Amount, Disputed Amount, Remarks
+This IS the full money trail — already traced by RBI/NPCI/Banks.
+
+2.2 How Layers Connect (The Linking Logic)
+The fundamental mechanism is simple: the TO account of Layer N becomes the FROM account of Layer N+1. Example from the actual data:
+
+Layer 1 Row: FROM 169599337971 (Victim, IndusInd) → TO 50200102046040 (HDFC Bank) — Rs. 39,999
+Layer 2 Row: FROM 50200102046040 (HDFC) → TO 38820619787 (SBI) — Rs. 36,060
+Layer 3 Row: FROM 38820619787 (SBI) → TO 00000039006623374 (SBI) — Rs. 35,730
+
+The graph algorithm matches these account numbers to build parent-child relationships and construct the tree.
+
+2.3 Where Does the Trace Data Come From?
+The NCRP portal has backend integrations with India’s banking infrastructure. When a complaint is filed, banks are notified via RBI’s reporting systems and NPCI (for UPI/IMPS). Each bank reports where the money went next. The system assembles the chain layer by layer. This is why 48 different banks appear in one case — it’s a collaborative reporting mechanism.
+
+3. Input File Analysis
+3.1 File Format
+Original format: PDF from cybercrime.gov.in portal
+Converted to HTML using pdf2htmlEX (CSS-positioned text rendering)
+Total size: 27 pages, ~15,592 lines of text content, 7,207 lines of HTML
+Text is split across CSS-positioned <div> and <span> elements with class-based positioning
+Words are frequently broken: e.g., "T" + "ransaction", "PRIV" + "A" + "TE"
+
+3.2 Document Sections (in order)
+Acknowledgement Details — Complaint ID, Category (Online Financial Fraud), Sub-category (Internet Banking)
+Complainant/Victim Details — Name, DOB, Mobile, Address, Police Station, District, State
+Suspect Details — Mobile numbers, ID type, Country code
+Complaint Narrative (Additional Info) — Free text describing the fraud in Hindi/Hinglish
+Victim Account Transactions Table — 7 rows with basic transaction info
+Summary Amounts — Total Fraudulent Amount (Rs. 23,75,437) and Total Lien Amount (Rs. 6,90,691.65)
+Extended Victim Transactions — Additional transactions (rows 8-72)
+Bank Action Summaries — "Reassign Back To Police", "Reassign Received" markers from multiple banks
+Aggregated Summary Table — Transaction on hold, Other, ATM withdrawal, Others <=500 amounts
+Fund Trace Table ("Money Transfer to") — 241 rows, the core data with Layer, FROM, TO, Amount, Disputed Amount
+
+3.3 Parsing Challenges
+pdf2htmlEX splits text by visual position, not logical structure — "PHI COMMERCE PRIVATE LIMITED" becomes 6+ fragments
+Numbers are split: account "169599337971" may appear as "1695993" + "37971"
+No semantic HTML tags — everything is <div class="t"> with CSS positioning
+Table rows are not in <table> tags — they’re CSS-positioned div clusters per page
+Pages overlap visually — each page is an independent coordinate space
+Some Unicode zero-width characters and special spans between letters
+
+4. Output File Analysis
+4.1 Tech Stack of Original Output
+Component
+Technology
+Purpose
+Rendering
+React + ReactDOM
+SPA framework for interactive UI
+UI Library
+Material UI (MUI)
+Component library for cards, buttons, icons
+Tree Layout
+Custom CSS tree
+ul/li with CSS connectors (css-d20hi5, css-1vs3jbz)
+Date Picker
+react-datepicker
+Date range filtering
+Notifications
+react-hot-toast
+Toast notifications for actions
+Icons
+FontAwesome (fa-eye)
+370 "See Remarks" eye icons
+File Preview
+mammoth.js
+Document preview in modal
+
+4.2 Output Statistics
+Total nodes in tree: 418 (including on-hold and terminal nodes)
+Layer depth: 10 layers maximum
+Banks involved: 48 unique banks/wallets/payment providers
+Transaction types: Transfer (308), On Hold (86), Other (10), ATM (3), Cheque (2), AEPS (1), Old Transaction (2), Others <=500 (5)
+Eye/Remarks icons: 370 clickable remark viewers
+
+4.3 Tree Node Structure
+Root Node contains: Complaint ID, FIR Number, Victim Name, Fraud Amount, Total Recovered, Total Withdrawal, Total On Hold
+Each child node contains: Layer number, To Account Number, Bank Name, Total Amount, Total Recovered Amount, and 1+ transactions with Transaction ID, Type, Amount, Disputed Amount, Date, and a See Remarks button
+
+4.4 UI Features
+Sidebar with navigation menu and dropdown filters
+Search functionality across nodes
+Date range picker for filtering transactions
+Dropdown filters for fraud type and amount range
+Zoom control (CSS zoom: 0.8 default)
+File preview modal (backdrop overlay)
+Print support
+Export/Download functionality
+Loading indicators with spinner animation
+Color coding: Blue for nodes, Red for fraud headings, Green for success states
+
+5. Complete System Architecture
+The system is divided into 5 major modules that form a pipeline:
+
+MODULE 1: FILE INGESTION & PRE-PROCESSING
+Accepts HTML (pdf2htmlEX) or raw PDF. Converts PDF to HTML if needed. Normalizes the document for parsing.
+
+MODULE 2: DATA EXTRACTION ENGINE (PARSER)
+The hardest engineering challenge. Parses CSS-positioned HTML to extract structured data from all 10 sections of the complaint report. Handles fragmented text, split numbers, and multi-page tables.
+
+MODULE 3: GRAPH BUILDER
+Takes the flat fund-trace table (241 rows) and reconstructs the tree graph by matching FROM accounts (Layer N) to TO accounts (Layer N-1 destinations). Handles edge cases: same account appearing in multiple layers, on-hold nodes as leaf terminals, transactions with missing account numbers.
+
+MODULE 4: ANALYSIS ENGINE
+Computes aggregate statistics: total fraud amount, recovery rates, on-hold amounts, withdrawal tracking. Identifies terminal nodes (money endpoints). Flags suspicious patterns. Can be enhanced with CrewAI agents for AI-powered analysis.
+
+MODULE 5: VISUALIZATION LAYER
+Renders the graph as an interactive tree chart. Must support: expand/collapse nodes, transaction detail views, remarks modal, search, filtering by date/amount/type, zoom, print, and export.
+
+6. Tech Stack Decision
+6.1 Backend (Python)
+Component
+Technology
+Purpose
+PDF Parsing
+pdfplumber / PyMuPDF
+Extract text and tables from raw PDF (bypasses pdf2htmlEX dependency)
+HTML Parsing
+BeautifulSoup4 + lxml
+Parse pdf2htmlEX HTML, handle CSS-positioned elements
+Data Processing
+pandas
+Tabular data manipulation, aggregation, pivot tables
+Graph Engine
+NetworkX
+Build directed graph, traverse layers, detect cycles
+AI Analysis
+CrewAI + LangChain
+Multi-agent system: Parser Agent, Analyst Agent, Reporter Agent
+LLM Provider
+Anthropic Claude API
+Power CrewAI agents for intelligent analysis
+API Server
+FastAPI
+REST API for frontend, file upload, async processing
+Database
+SQLite / PostgreSQL
+Store parsed complaints, graph data, analysis results
+File Storage
+Local / S3
+Store uploaded PDFs and generated reports
+
+6.2 Frontend (React)
+Component
+Technology
+Purpose
+Framework
+React 18 + Vite
+Fast SPA with hot reload
+UI Library
+Ant Design / Shadcn
+Professional component library
+Tree Visualization
+D3.js / react-d3-tree
+Interactive tree with zoom, pan, expand/collapse
+Charts
+Recharts
+Summary statistics, pie charts, bar graphs
+State Management
+Zustand / Redux Toolkit
+Global state for graph data and filters
+Styling
+Tailwind CSS
+Utility-first, responsive design
+
+6.3 CrewAI Agent Design
+Three specialized agents working in sequence:
+
+Agent 1 — Document Parser Agent: Reads the raw complaint text, identifies sections, extracts structured fields. Uses Claude to handle messy/fragmented text intelligently.
+Agent 2 — Fund Trace Analyst Agent: Takes the parsed fund trace table, validates account linkages, detects anomalies (amount mismatches, circular flows, unusual patterns).
+Agent 3 — Report Generator Agent: Produces summary reports: total fraud, recovery status, key suspects, recommended actions. Can generate natural language case summaries.
+
+7. Module-by-Module Design
+7.1 Parser Module — Detailed Design
+This is the most critical and complex module. Two parsing strategies:
+
+Strategy A — Direct PDF Parsing (Recommended): Use pdfplumber to extract tables directly from the PDF. Bypasses the pdf2htmlEX HTML entirely. pdfplumber can detect table structures using line detection and extract rows/columns with proper cell boundaries.
+
+Strategy B — HTML Parsing (Fallback): If only HTML is available, use BeautifulSoup to parse CSS-positioned divs. Group elements by Y-coordinate (same row) and X-coordinate (column). Merge fragmented text spans. This is harder and more error-prone.
+
+Parsing pipeline for either strategy:
+Read file → detect format (PDF vs HTML)
+Extract complaint metadata (Acknowledgement No, Category, etc.)
+Extract victim details (Name, DOB, Mobile, Address)
+Extract suspect details (Mobile numbers, IDs)
+Extract complaint narrative text
+Extract victim transaction table (7+ rows)
+Extract summary amounts (Total Fraudulent, Total Lien)
+Extract bank action statuses (Reassign events)
+Extract fund trace table (241+ rows with FROM, TO, Layer, Amount)
+Validate extracted data: check account number formats, amount consistency, layer sequence
+
+7.2 Graph Builder Module
+Converts the flat fund-trace table into a directed graph:
+
+Create root node from complaint metadata (Complaint ID, Victim Name, Fraud Amount)
+Create victim account node (account 169599337971, IndusInd Bank)
+For each row in the fund trace table, create an edge: FROM account → TO account with transaction details as edge attributes
+Handle Layer 1 separately: FROM is always the victim’s account or a closely related source account
+For Layer 2+: find the parent node by matching the FROM account to a TO account in the previous layer
+Group multiple transactions to the same TO account under one node (aggregated total)
+Mark terminal nodes: On Hold transactions (leaf nodes where money is frozen), ATM withdrawals, final transfers
+Validate: ensure every Layer N+1 node has a parent in Layer N (orphan detection)
+
+EDGE CASE:
+Some rows have empty TO Account Numbers but still have a Bank Name and "On Hold" status. These represent frozen funds at the same account — create them as leaf child nodes of their parent with a special "frozen" flag.
+
+7.3 Analysis Engine Module
+Computes analytics from the constructed graph:
+Total fraud amount (sum of all Layer 1 transfers out of victim account)
+Total on-hold amount (sum of all On Hold transaction amounts)
+Total recovered amount (sum of recovered funds, if any)
+Total withdrawal amount (ATM + cheque + AEPS withdrawals — money gone)
+Recovery rate percentage = (On Hold + Recovered) / Total Fraud
+Layer-wise breakdown: how much money at each depth level
+Bank-wise breakdown: which banks have the most exposure
+Terminal node analysis: where did the money ultimately end up
+Time analysis: how quickly was money moved (velocity)
+
+7.4 Visualization Module
+React frontend with interactive tree chart:
+Tree rendering using D3.js or react-d3-tree with horizontal/vertical layout toggle
+Each node is a card showing: Account Number, Bank Name, Layer, Total Amount, Recovery Status
+Click to expand: shows individual transactions with ID, Type, Amount, Date
+Color coding: Green = Recovered, Orange = On Hold, Red = Withdrawn/Lost, Blue = Transferred further
+"See Remarks" modal for each transaction (eye icon)
+Search bar: search by account number, bank name, transaction ID
+Filters: date range, transaction type, amount range, bank name
+Zoom/Pan: mouse wheel zoom, drag to pan
+Export: PNG image of tree, CSV of all transactions, PDF report
+Print: print-friendly layout with all nodes expanded
+
+8. Data Models & Schema
+8.1 Core Data Models
+
+COMPLAINT MODEL
+complaint_id: string (e.g., "30809250075896")
+fir_number: string (e.g., "60000034080/2025")
+category: string ("Online Financial Fraud")
+sub_category: string ("Internet Banking Related Fraud")
+incident_date: datetime
+complaint_date: datetime
+total_fraud_amount: decimal
+total_lien_amount: decimal
+narrative: text (free-text complaint description)
+
+VICTIM MODEL
+name: string, gender: string, dob: date
+mobile: string, email: string
+address: object (street, house, colony, village, tehsil, pincode, district, state)
+police_station: string
+
+SUSPECT MODEL
+suspect_name: string (nullable)
+id_type: string (e.g., "Mobile Number")
+country_code: string (e.g., "+91")
+id_number: string (e.g., "8015323673")
+
+ACCOUNT NODE MODEL
+account_number: string
+bank_name: string
+ifsc_code: string (nullable)
+layer: integer (0 = victim, 1-10 = traced)
+total_amount: decimal (sum of all transactions to this account)
+total_recovered: decimal
+is_terminal: boolean (true if no outgoing transfers)
+status: enum (ACTIVE, ON_HOLD, WITHDRAWN, RECOVERED)
+
+TRANSACTION EDGE MODEL
+transaction_id: string (UTR/IMPS/NEFT number)
+from_account: FK to Account Node
+to_account: FK to Account Node
+transaction_type: enum (TRANSFER, ON_HOLD, ATM, CHEQUE, AEPS, OTHER)
+amount: decimal
+disputed_amount: decimal
+transaction_date: datetime
+remarks: text
+reference_number: string
+
+9. Build Checklist (Phase-wise)
+Phase 1: Foundation (Week 1-2)
+#
+Task
+Priority
+Status
+1
+Set up Python project structure (src/, tests/, data/, configs/)
+P0
+Pending
+2
+Set up virtual environment with dependencies (pdfplumber, beautifulsoup4, pandas, networkx)
+P0
+Pending
+3
+Create data models (Complaint, Victim, Suspect, Account, Transaction) using Pydantic
+P0
+Pending
+4
+Build PDF parser using pdfplumber: extract all text and tables from sample PDF
+P0
+Pending
+5
+Build HTML parser using BeautifulSoup: handle pdf2htmlEX format as fallback
+P1
+Pending
+6
+Create unit tests with the provided sample file
+P0
+Pending
+7
+Set up FastAPI project with file upload endpoint
+P1
+Pending
+8
+Set up SQLite database with SQLAlchemy ORM
+P1
+Pending
+
+Phase 2: Parser Engine (Week 2-3)
+#
+Task
+Priority
+Status
+1
+Parse Section 1: Complaint metadata (Ack No, Category, Sub-category, UserID)
+P0
+Pending
+2
+Parse Section 2: Victim details (Name, DOB, Mobile, Address fields)
+P0
+Pending
+3
+Parse Section 3: Suspect details (Mobile numbers, IDs)
+P0
+Pending
+4
+Parse Section 4: Complaint narrative text (handle Hindi/Hinglish mixed text)
+P1
+Pending
+5
+Parse Section 5: Victim transaction table (handle split column values)
+P0
+Pending
+6
+Parse Section 6: Summary amounts (Total Fraudulent, Total Lien)
+P0
+Pending
+7
+Parse Section 7: Bank action statuses (Reassign events)
+P2
+Pending
+8
+Parse Section 8: Fund Trace Table — extract all 241+ rows with FROM, TO, Layer, Amount, Date
+P0
+Pending
+9
+Handle text fragmentation: merge split words ("T" + "ransaction" → "Transaction")
+P0
+Pending
+10
+Handle number fragmentation: merge split numbers ("1695993" + "37971" → "169599337971")
+P0
+Pending
+11
+Validate parsed data: account number formats (10-18 digits), amount parsing (handle commas)
+P0
+Pending
+12
+Test with 3+ different complaint files to ensure parser generalizability
+P1
+Pending
+
+Phase 3: Graph Builder (Week 3-4)
+#
+Task
+Priority
+Status
+1
+Build graph from parsed fund trace data using NetworkX
+P0
+Pending
+2
+Implement layer linking: match FROM account (Layer N+1) to TO account (Layer N)
+P0
+Pending
+3
+Handle multi-transaction nodes: group transactions to same TO account
+P0
+Pending
+4
+Handle On Hold nodes: create as leaf terminals with frozen status
+P0
+Pending
+5
+Handle empty TO Account numbers (On Hold at same account)
+P0
+Pending
+6
+Detect orphan nodes (Layer N+1 nodes without matching Layer N parent)
+P1
+Pending
+7
+Detect circular references (money flowing back to a previously seen account)
+P1
+Pending
+8
+Compute aggregate stats per node: total_amount, total_recovered, transaction_count
+P0
+Pending
+9
+Serialize graph to JSON for frontend consumption
+P0
+Pending
+10
+API endpoint: POST /analyze → returns graph JSON + statistics
+P0
+Pending
+
+Phase 4: Analysis Engine (Week 4-5)
+#
+Task
+Priority
+Status
+1
+Compute summary statistics: fraud total, on-hold total, recovered total, withdrawal total
+P0
+Pending
+2
+Layer-wise amount breakdown (how much at each depth)
+P0
+Pending
+3
+Bank-wise exposure analysis (which banks hold most money)
+P1
+Pending
+4
+Terminal node analysis (where money trail ends: on-hold, ATM, cheque, final transfer)
+P1
+Pending
+5
+Time velocity analysis (how quickly money moved through layers)
+P2
+Pending
+6
+Recovery rate computation (On Hold + Recovered / Total Fraud)
+P0
+Pending
+7
+Set up CrewAI with 3 agents (Parser, Analyst, Reporter)
+P2
+Pending
+8
+Integrate Claude API as LLM backbone for CrewAI agents
+P2
+Pending
+9
+AI Agent: generate natural language case summary from graph data
+P2
+Pending
+10
+AI Agent: detect anomalies (unusual patterns, amount spikes, rapid layering)
+P2
+Pending
+
+Phase 5: Frontend Visualization (Week 5-7)
+#
+Task
+Priority
+Status
+1
+Set up React project with Vite, Tailwind CSS, Ant Design
+P0
+Pending
+2
+Create file upload page with drag-and-drop PDF/HTML upload
+P0
+Pending
+3
+Build processing status page with loading indicators
+P1
+Pending
+4
+Build interactive tree visualization using D3.js or react-d3-tree
+P0
+Pending
+5
+Tree node card: show Account, Bank, Layer, Amount, Recovery Status
+P0
+Pending
+6
+Tree node expand: show individual transactions on click
+P0
+Pending
+7
+Color coding: Green=Recovered, Orange=On Hold, Red=Lost, Blue=Transferred
+P0
+Pending
+8
+Root node: Complaint ID, FIR, Victim Name, Fraud Amount, Recovered, On Hold
+P0
+Pending
+9
+"See Remarks" modal with eye icon for each transaction
+P1
+Pending
+10
+Search functionality: search by account number, bank, transaction ID
+P1
+Pending
+11
+Date range filter using date picker component
+P1
+Pending
+12
+Transaction type filter dropdown
+P1
+Pending
+13
+Amount range filter
+P2
+Pending
+14
+Bank name filter
+P2
+Pending
+15
+Zoom and Pan controls
+P1
+Pending
+16
+Summary statistics dashboard above tree (cards for Total, On Hold, Recovered, Lost)
+P0
+Pending
+17
+Export to PNG (tree snapshot)
+P2
+Pending
+18
+Export to CSV (all transactions)
+P1
+Pending
+19
+Export to PDF report
+P2
+Pending
+20
+Print-friendly layout
+P2
+Pending
+21
+Responsive design for desktop and tablet
+P1
+Pending
+
+Phase 6: Integration & Deployment (Week 7-8)
+#
+Task
+Priority
+Status
+1
+Connect frontend to FastAPI backend
+P0
+Pending
+2
+End-to-end test: upload PDF → parse → graph → visualize
+P0
+Pending
+3
+Error handling: invalid files, parsing failures, corrupt data
+P0
+Pending
+4
+Dockerize backend (Python) and frontend (React)
+P1
+Pending
+5
+Set up docker-compose for local development
+P1
+Pending
+6
+Add authentication (basic auth or JWT for multi-user)
+P2
+Pending
+7
+Deploy to cloud (AWS/GCP/Azure or Railway/Render)
+P2
+Pending
+8
+Set up CI/CD pipeline
+P2
+Pending
+9
+Write API documentation (Swagger/OpenAPI auto-generated by FastAPI)
+P1
+Pending
+10
+Create user guide / README with screenshots
+P1
+Pending
+
+10. Edge Cases & Gotchas
+10.1 Parser Edge Cases
+Fragmented text: "PHI COMM" + "ERCE PRIV" + "A" + "TE LIMITE" + "D" must become "PHI COMMERCE PRIVATE LIMITED"
+Account numbers split across lines: "1695993" + "37971" must merge to "169599337971"
+Amount formatting: "1,00,000.00" (Indian number system) must parse correctly to 100000.00
+IFSC codes embedded in transaction remarks: "IMPS/P2A/524404523732/HDFC/Kreo"
+Multi-line transaction IDs: "KKBKN6" + "2025022460358944" spanning multiple lines
+Missing fields: some rows have empty TO Account Number (On Hold at same account)
+Hindi/Hinglish text in narrative: must preserve but not try to parse as structured data
+Multiple complaint sections: some reports have "Reassign" markers that split the data flow
+
+10.2 Graph Edge Cases
+Same account appearing in multiple layers (money returning to a previously seen account)
+Multiple FROM accounts feeding into one TO account (convergence)
+One FROM account splitting to many TO accounts (divergence — common in money laundering)
+Transaction amount > disputed amount (partial dispute, track both)
+Transaction amount in Layer 2 > amount received in Layer 1 (account had other funds mixed in)
+Layer gaps: Layer 1 → Layer 3 with no Layer 2 (data missing or skipped)
+On Hold nodes with Rs. 0 disputed amount (frozen but not yet claimed)
+"Others <=500" transaction type with very small amounts (micro-transfers for testing)
+
+10.3 Visualization Edge Cases
+Very wide trees: Layer 1 has 55 nodes — horizontal scrolling required
+Very deep trees: 10 layers deep — vertical scrolling or collapsible branches
+Nodes with 5+ transactions: expandable detail panel, not inline
+Long account numbers: truncate in node card, full on hover/click
+Bank name variations: "State Bank of India", "SBI", "SBIN" — normalize
+
+11. Testing Strategy
+11.1 Unit Tests
+Parser: test each section extractor independently with known input → expected output
+Text merger: test fragmented text reconstruction ("T" + "ransaction" → "Transaction")
+Amount parser: test Indian number formatting ("1,00,000.00" → 100000)
+Account number validator: test 10-18 digit numbers, reject invalid formats
+Graph builder: test tree construction with mock fund-trace data
+Layer linker: test FROM-TO matching across layers
+Statistics calculator: test sum, average, and rate computations
+
+11.2 Integration Tests
+End-to-end: upload the actual Manish Tandon complaint file → verify 418 nodes, 48 banks
+API test: POST /analyze with file → verify JSON response matches expected schema
+Frontend test: render tree from known JSON → verify node count, expand/collapse
+
+11.3 Validation Checks
+Total amount validation: sum of Layer 1 transactions should match reported fraud amount
+Conservation of flow: money leaving a node = money entering its children (within tolerance)
+Layer continuity: no orphan nodes (every Layer N+1 must have a Layer N parent)
+No duplicate transaction IDs within the same complaint
+
+12. Future Enhancements
+12.1 AI-Powered Features (CrewAI)
+Natural language case summary generation from graph data
+Anomaly detection: unusual transfer patterns, rapid layering, time-of-day analysis
+Suspect profiling: link suspect mobile numbers to UPI IDs, social media
+Cross-complaint correlation: identify same accounts/suspects across multiple complaints
+Predictive analysis: estimate recovery probability based on historical patterns
+
+12.2 Advanced Visualization
+Sankey diagram view: show money flow volumes between banks
+Geographic map overlay: plot bank branches on India map
+Timeline view: animate money flow chronologically
+Heatmap: bank-wise fraud exposure heatmap
+Comparison view: overlay multiple complaints to find common patterns
+
+12.3 Platform Features
+Multi-user authentication with role-based access (investigator, supervisor, auditor)
+Case management: assign complaints, track investigation status, add notes
+Batch processing: upload multiple complaint files, process in parallel
+API integrations: connect to bank reporting APIs for real-time updates
+Notification system: alert when on-hold amounts change or new layers are traced
+Audit trail: log all user actions for compliance
+
+
+End of System Design Document
